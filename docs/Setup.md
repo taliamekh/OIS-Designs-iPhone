@@ -108,7 +108,7 @@ Use this option on **Windows or Mac** to run OIS in the editor or change the app
 
 ### Mirror OIS on your iPhone with Unity Remote 5
 
-OIS runs on your computer. Your iPhone shows the same screen and sends your taps and swipes back to Unity. The only app you need on the phone is **Unity Remote 5**. You can skip the OIS iPhone download, Sideloadly and Xcode.
+Using this method you can run OIS runs on your computer on unity, and have the app mirror onto your phone so you can test it without downloading it to your phone. Note that scanner won't work through this method. The only app you need on the phone is **Unity Remote 5**. You can skip the OIS iPhone download, Sideloadly and Xcode.
 
 1. **On your computer**, [open the OIS project in Unity](#open-the-source-in-unity) and double-click **MeasuredRoom** as shown in step 9 above. If OIS is running, click **Play** to stop it.
 2. **On Windows**, [install iTunes](https://www.apple.com/itunes/download/win64) if you don’t already have it. On a Mac, skip this step.
@@ -116,7 +116,7 @@ OIS runs on your computer. Your iPhone shows the same screen and sends your taps
 4. Connect the unlocked iPhone to your computer with a USB cable that transfers data. If asked, tap **Trust** on the phone and enter your passcode.
 5. **In Unity on the computer**, choose **Edit → Project Settings → Editor**. Scroll to **Unity Remote**, open **Device** and select your iPhone by name. Close Project Settings.
 6. From the top menu, choose **OIS → Unity Remote → Enable input compatibility for this session**. Repeat this step each time you reopen the editor.
-7. Click **▶ Play** and select the **Game** tab. When **Projects** appears on both screens, tap the **Six-room house demo** picture on your phone. Drag across the room to look around.
+7. Click **▶ Play** and select the **Game** tab. When **Projects** appears on both screens, and you can now test the app on your phone.
 8. When you’re finished, save any changes in OIS, click **Play** on the computer to stop, then unplug the phone. Projects you save during this preview stay on the computer.
 
 **If your iPhone is missing from Device**, leave Unity Remote 5 open, reconnect the cable and check the list again. If the picture looks blurry, set **Unity Remote → Resolution** to **Normal**. [Unity Remote setup and troubleshooting](https://docs.unity3d.com/6000.6/Documentation/Manual/UnityRemote5.html)
