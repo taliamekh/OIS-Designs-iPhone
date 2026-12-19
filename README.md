@@ -10,7 +10,7 @@ Use OIS to see how your furniture will fit before you move it. Draw a room, uplo
   <img src="docs/images/orbit.png" width="29%" alt="See the same room in 3D">
 </p>
 
-The Windows and iPhone downloads are version 0.1.3 (4). To try the updated floor plan reader, [open the project in Unity](#open-the-project-in-unity).
+
 
 ## Try OIS on a Windows laptop
 
