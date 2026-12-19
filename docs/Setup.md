@@ -5,6 +5,7 @@ Choose **one** option. If you want to try OIS on a Windows computer, start with 
 - [**Windows app**](#try-it-on-a-windows-laptop) — Open the app and explore a furnished house. No Unity installation needed.
 - [**iPhone from Windows**](#install-on-iphone-from-windows) — Install OIS on your phone to scan a real room.
 - [**Unity on Windows or Mac**](#open-the-source-in-unity) — Run the editable project and try the newer floor plan reader.
+- [**Mirror Unity on your iPhone**](#mirror-ois-on-your-iphone-with-unity-remote-5) — Try OIS by touch over USB without installing OIS on the phone.
 - [**iPhone from a Mac**](#run-on-iphone) — Put your own Unity changes on an iPhone.
 
 If a download opens a **404** page, sign in to GitHub with an account that has access to OIS Designs, then click the link again.
@@ -104,6 +105,23 @@ Use this option on **Windows or Mac** to run OIS in the editor or change the app
 ![Save and close is circled on the left. The saved room appears at the top of Projects on the right.](images/project-steps/steps-47.png)
 
 [Walk through the house](#walk-through-the-house) · [Try the scanner](#try-the-scanner-on-your-computer) · [Import a floor plan](Walkthrough.md#import-a-plan)
+
+### Mirror OIS on your iPhone with Unity Remote 5
+
+OIS runs on your computer. Your iPhone shows the same screen and sends your taps and swipes back to Unity. The only app you need on the phone is **Unity Remote 5**. You can skip the OIS iPhone download, Sideloadly and Xcode.
+
+1. **On your computer**, [open the OIS project in Unity](#open-the-source-in-unity) and double-click **MeasuredRoom** as shown in step 9 above. If OIS is running, click **Play** to stop it.
+2. **On Windows**, [install iTunes](https://www.apple.com/itunes/download/win64) if you don’t already have it. On a Mac, skip this step.
+3. **On your iPhone**, [get Unity Remote 5 from the App Store](https://apps.apple.com/ca/app/unity-remote-5/id871767552). Open it and leave it on screen.
+4. Connect the unlocked iPhone to your computer with a USB cable that transfers data. If asked, tap **Trust** on the phone and enter your passcode.
+5. **In Unity on the computer**, choose **Edit → Project Settings → Editor**. Scroll to **Unity Remote**, open **Device** and select your iPhone by name. Close Project Settings.
+6. From the top menu, choose **OIS → Unity Remote → Enable input compatibility for this session**. Repeat this step each time you reopen the editor.
+7. Click **▶ Play** and select the **Game** tab. When **Projects** appears on both screens, tap the **Six-room house demo** picture on your phone. Drag across the room to look around.
+8. When you’re finished, save any changes in OIS, click **Play** on the computer to stop, then unplug the phone. Projects you save during this preview stay on the computer.
+
+**If your iPhone is missing from Device**, leave Unity Remote 5 open, reconnect the cable and check the list again. If the picture looks blurry, set **Unity Remote → Resolution** to **Normal**. [Unity Remote setup and troubleshooting](https://docs.unity3d.com/6000.6/Documentation/Manual/UnityRemote5.html)
+
+**To try scanning**, choose **+ New project → Scan Room → Preview scanner**. This opens a [virtual room](#try-the-scanner-on-your-computer). To measure a real room with the iPhone camera, [install OIS on the phone](#install-on-iphone-from-windows).
 
 <details>
 <summary>Optional · Set up Python to add your own furniture</summary>
