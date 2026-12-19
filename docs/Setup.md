@@ -29,21 +29,40 @@ Click a picture to enlarge it. Red circles show where to tap in OIS. The diagram
 
 ## Install on iPhone from Windows
 
-![Schematic with separate actions and expected results for backup, IPA download, USB trust, Sideloadly device selection, Apple ID signing and Start.](images/setup-steps/iphone-sign.png)
+Start on your **Windows PC**. Have your iPhone **(iOS 17 or later)**, a USB data cable and your Apple Account ready. A free account works. You can skip Unity and Xcode.
 
-- Back up important projects before updating. Keep the existing app, signing account and app identifier.
-- Download [OIS-iPhone-4.ipa](https://github.com/taliamekh/OIS-Designs-iPhone/releases/download/iphone-4/OIS-iPhone-4.ipa). The unsigned app needs signing.
-- Connect an unlocked iPhone with **iOS 17 or later** by USB → **Trust** → select it in [Sideloadly](https://sideloadly.io/).
-- Drag in the IPA → choose **Apple ID signing** → enter your Apple Account in Sideloadly → **Start** → complete verification.
-- Stop if asked to revoke an unrelated certificate or replace another app.
-- OIS installs without Unity or Xcode.
+### Download the iPhone app to your PC
 
-![Schematic shows developer account trust, Developer Mode, restart and confirmation, camera access and profile renewal with results.](images/setup-steps/iphone-trust.png)
+1. Sign in to GitHub with access to this project. [Download **OIS-iPhone-4.ipa**](https://github.com/taliamekh/OIS-Designs-iPhone/releases/download/iphone-4/OIS-iPhone-4.ipa). Leave it in **Downloads**. You’ll drag this file into Sideloadly in step 7.
 
-- If prompted, trust the developer account in **Settings → General → VPN & Device Management**.
-- Enable [Developer Mode](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device) in **Settings → Privacy & Security** → restart → confirm.
-- Open OIS → allow camera access → [scan a room](Walkthrough.md#scan-a-room). Live capture requires ARKit world tracking.
-- Repeat signing before the profile expires to keep OIS available. Check saved projects after updates.
+### Install three programs on Windows
+
+Sideloadly installs OIS on your phone. It needs the [web versions of iTunes and iCloud](https://sideloadly.io/). If you installed either from the Microsoft Store, let your files finish syncing and uninstall the Store version first. Skip any programs you already installed from the links below.
+
+2. [Download iTunes](https://www.apple.com/itunes/download/win64). Double-click **iTunes64Setup.exe** and follow the prompts.
+3. [Download iCloud](https://updates.cdn-apple.com/2020/windows/001-39935-20200911-1A70AA56-F448-11EA-8CC0-99D41950005E/iCloudSetup.exe). Run **iCloudSetup.exe**. Restart the PC if asked.
+4. [Download Sideloadly](https://sideloadly.io/SideloadlySetup64.exe). Run **SideloadlySetup64.exe**, then open **Sideloadly**.
+
+These links are for 64-bit Windows. For 32-bit Windows, use [iTunes 32-bit](https://www.apple.com/itunes/download/win32) and [Sideloadly’s 32-bit option](https://sideloadly.io/).
+
+### Transfer OIS to your iPhone
+
+5. Unlock your iPhone and connect it to the PC by USB. If prompted, click **Continue** in iTunes, then tap **Trust** on your iPhone and enter your passcode.
+6. Select your iPhone in Sideloadly’s device list. If it’s missing, [check the USB connection and trust settings](https://support.apple.com/en-ca/109054).
+7. Open **File Explorer → Downloads**. Drag **OIS-iPhone-4.ipa** into Sideloadly.
+8. Enter your Apple Account email in **Apple ID** and click **Start**. Complete any password and verification prompts. Wait for **Done** before unplugging. Stop if asked to revoke another app’s certificate.
+
+### Open OIS for the first time
+
+9. Tap **OIS Room Preview** on your iPhone. If **Projects** opens, you’re ready. Follow steps 10 and 11 only if you see those messages.
+10. **Untrusted Developer** — Go to **Settings → General → VPN & Device Management**. Under **Developer App**, tap the email from step 8, tap **Trust** and confirm. Open OIS again.
+11. **Developer Mode Required** — Go to **Settings → Privacy & Security → [Developer Mode](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device)**. Turn it on and tap **Restart**. Unlock your phone, confirm and enter your passcode. Reopen OIS.
+
+Allow camera access when you first [scan a room](Walkthrough.md#scan-a-room).
+
+### Renew without deleting your projects
+
+With a free Apple Account, OIS needs [renewal every seven days](https://sideloadly.io/faq). If it doesn’t refresh automatically, back up important projects and repeat steps **5–8**. **Keep OIS installed**, use the same Apple Account and leave the app identifier unchanged.
 
 ## Open the source in Unity
 
