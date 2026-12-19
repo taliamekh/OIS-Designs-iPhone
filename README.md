@@ -30,8 +30,3 @@ The [iPhone download](https://github.com/taliamekh/OIS-Designs-iPhone/releases/d
 
 Choose this if you want to change how OIS works or [add a new 3D model to the furniture library](docs/Custom-inventory.md). [Set up the project and furniture](docs/Setup.md#open-the-source-in-unity) with **Unity 6000.6.5f1**, the version used to build OIS. Open **MeasuredRoom.unity** and press **Play**.
 
-## Assets and licences
-
-The [original decor](Assets/StreamingAssets/OisDecor/NOTICE.md) and furniture retain their project-specific terms. The [ML Kit notice](Assets/StreamingAssets/ThirdParty/MLKit/NOTICE.md) applies to the Android text recognition component.
-
-[Version 0.1.3 (4)](https://github.com/taliamekh/OIS-Designs-iPhone/releases/tag/iphone-4)
