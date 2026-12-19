@@ -1,31 +1,41 @@
-# Install OIS or open the Unity project
+# Set up OIS Designs
 
-[User guide](Guide.md) · [Windows](#try-it-on-a-windows-laptop) · [iPhone](#install-on-iphone-from-windows) · [Unity](#open-the-source-in-unity) · [Build on Mac](#run-on-iphone) · [Testing](#check-that-a-new-build-works)
+Choose **one** option. If you want to try OIS on a Windows computer, start with the first link.
 
-Click a picture to enlarge it. Red circles show where to tap in OIS. The diagrams for signing and installation show the steps outside OIS.
+- [**Windows app**](#try-it-on-a-windows-laptop) — Open the app and explore a furnished house. No Unity installation needed.
+- [**iPhone from Windows**](#install-on-iphone-from-windows) — Install OIS on your phone to scan a real room.
+- [**Unity on Windows or Mac**](#open-the-source-in-unity) — Run the editable project and try the newer floor plan reader.
+- [**iPhone from a Mac**](#run-on-iphone) — Put your own Unity changes on an iPhone.
+
+If a download opens a **404** page, sign in to GitHub with an account that has access to OIS Designs, then click the link again.
 
 ## Try it on a Windows laptop
 
-![Download the Windows ZIP, extract all files and run Open OIS.cmd. Expected result for each action appears on the right.](images/setup-steps/windows.png)
+### Download and open the app
 
-- Download [OIS-Windows-Preview.zip](https://github.com/taliamekh/OIS-Designs-iPhone/releases/download/iphone-4/OIS-Windows-Preview.zip). Sign in with repository access if prompted.
-- Right-click the ZIP → **Extract All** → open the extracted folder → run **Open OIS.cmd**. Keep the files together.
-- **Projects** opens. You can run this preview without installing Unity.
+1. [Download **OIS-Windows-Preview.zip**](https://github.com/taliamekh/OIS-Designs-iPhone/releases/download/iphone-4/OIS-Windows-Preview.zip).
+2. In **File Explorer → Downloads**, right-click **OIS-Windows-Preview.zip**. Choose **Extract All**, then **Extract**.
+3. Open the extracted folder and double-click **Open OIS.cmd**. Windows may show the name as **Open OIS**. Keep it in the folder with **OisScan.exe** and the other files.
+4. When **Projects** appears, click the **picture** of **Six-room house demo**. Clicking the name lets you rename it.
 
-![Demo arrow circled on Projects. A separate example plan shows the circled 3D button and expected outcome.](images/setup-steps/open-demo.png)
+![The circled picture opens the six-room demo. The view on the right shows the house in 3D.](images/project-steps/steps-60.png)
 
-- Open **Six-room house demo** with its arrow.
-- If a plan appears, click **3D**. The plan picture is a separate T-shaped demo example.
+### Walk through the house
 
-![The same T-shaped example before and after switching from plan to 3D, with 3D and the round camera control circled.](images/setup-steps/look-around.png)
+5. If you see a floor plan, click **3D** in the lower left. If you already see the walls in 3D, drag an empty area to look around.
+6. Click the round control marked **Free** at the bottom. When it says **Walk**, drag the black dot to move through the room. Click the control again to return to **Free**.
 
-- Drag empty space to look around.
-- Click the round camera control to switch **Free → Walk**. Drag the control to move.
-![The same living room viewed in Free and Walk. The round movement control switches modes.](images/inventory/walk-table.png)
+![The bottom centre control is circled in both views. Click it to enter Walk, then drag the dot to move.](images/inventory/walk-table.png)
 
-- In **Walk**, the camera moves inside the room.
-- Continue with [placing a desk](Walkthrough.md#make-a-home-office). Click wherever the walkthrough says to tap.
-- **Scan Room → Preview scanner** uses a virtual room. Camera measurement needs a compatible iPhone. See the [scan review example](#check-that-a-new-build-works).
+### Try the scanner on your computer
+
+1. Click **All rooms** to return to **Projects**. If OIS asks about changes you want to keep, choose **Save and close**.
+2. Click **+ New project → Scan Room → Preview scanner**.
+3. Click a floor corner in the virtual room to aim the grid. Click the green **+** to place your first point. [Follow the scanner walkthrough](controls/Capture.md#preview-scanner-on-desktop) to finish the room.
+
+![Preview scanner is circled on the left. The virtual room opens with the floor grid and green plus button.](images/capture-steps/action-321-before-Preview-scanner.png)
+
+To start your own design, [draw a room](Walkthrough.md#draw-walls), [upload a floor plan](controls/Capture.md#upload-floor-plan) or [choose a task in the illustrated guide](Guide.md).
 
 ## Install on iPhone from Windows
 
@@ -66,118 +76,91 @@ With a free Apple Account, OIS needs [renewal every seven days](https://sideload
 
 ## Open the source in Unity
 
-- For editing and library development, use [Custom inventory](Custom-inventory.md#add-a-new-design-to-the-library). To try OIS, use the [Windows preview](#try-it-on-a-windows-laptop).
+Use this option on **Windows or Mac** to run OIS in the editor or change the app. If you only want to try the [Windows app](#try-it-on-a-windows-laptop), you can skip this section.
 
-![Schematic covers Hub and Python installation, editor version selection, iOS Build Support and source extraction, each with an expected result.](images/setup-steps/unity-install.png)
+### Download OIS with the furniture included
 
-- Install [Unity Hub](https://unity.com/download) and **Python 3.12**.
-- Install **Unity 6000.6.5f1** through the [Unity archive](https://unity.com/releases/editor/archive). Include **iOS Build Support** for iPhone export.
-- If Unity Hub suggests a newer version, choose **6000.6.5f1** to match this project.
-- [Download the project with the example files](https://github.com/taliamekh/OIS-Designs-iPhone/archive/refs/heads/main.zip) → extract → find `Assets`, `Packages`, `ProjectSettings` and `Tools`. Their parent folder is the project root.
+1. [Download **OIS-Designs-Unity-Project.zip**](https://github.com/taliamekh/OIS-Designs-iPhone/releases/download/iphone-4/OIS-Designs-Unity-Project.zip). This ZIP includes all 439 furniture models and previews. GitHub’s **Source code** ZIP leaves them out.
+2. On Windows, right-click the ZIP and choose **Extract All → Extract**. On Mac, double-click the ZIP in **Finder**.
+3. Open the extracted folder. Find **Assets**, **Packages** and **ProjectSettings** side by side. Keep this folder open so you can select it in Unity Hub.
 
-![Schematic pairs virtual environment creation, Pillow installation, furniture hydration and optional local source with their expected results.](images/setup-steps/furniture.png)
+### Install the matching Unity editor
 
-- Before opening Unity, open a terminal in the root. Run the commands for your system.
+4. Download **Unity Hub** for your computer. Open the downloaded file, install Unity Hub and sign in.
 
-**Windows PowerShell**
+   - **Windows** — Choose [Windows x64](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup-x64.exe) for an Intel or AMD computer. For a Snapdragon computer, choose [Windows ARM64](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup-arm64.exe). You can check **Settings → System → About → System type**.
+   - **Mac** — Open **Apple menu → About This Mac**. If you see an Apple M-series chip, choose [Mac with Apple silicon](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup-arm64.dmg). If you see Intel, choose [Mac with Intel](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup-x64.dmg). Drag Unity Hub into **Applications**.
+5. Open the [Unity 6000.6.5f1 download page](https://unity.com/releases/editor/whats-new/6000.6.5f1). Click **Install** and allow your browser to open Unity Hub. If this version is already installed, go to step 7.
+6. For a computer preview, keep the default selections and click **Install**. If you plan to build for iPhone on a Mac, also select **iOS Build Support**. Wait for the installation to finish.
+
+### Start OIS inside Unity
+
+7. In Unity Hub, click **Projects → Add → Add project from disk**. Choose the folder from step 3 that contains **Assets**, **Packages** and **ProjectSettings**. Selecting **Assets** itself won’t open the project.
+8. If the editor hasn’t opened yet, click the project in Unity Hub. Choose **6000.6.5f1** if prompted. Stay online while Unity downloads packages and imports the project for the first time.
+9. In the editor’s **Project** panel, open **Assets → OIS → Scenes**. Double-click **MeasuredRoom**. If the panel is hidden, choose **Window → General → Project**.
+10. Click **▶ Play** at the top of the editor, then select the **Game** tab. On **Projects**, click **Six-room house demo** or **+ New project**.
+11. To keep your edits, choose **All rooms → Save and close** inside OIS. Click **Play** again to stop the preview.
+
+![Save and close is circled on the left. The saved room appears at the top of Projects on the right.](images/project-steps/steps-47.png)
+
+[Walk through the house](#walk-through-the-house) · [Try the scanner](#try-the-scanner-on-your-computer) · [Import a floor plan](Walkthrough.md#import-a-plan)
+
+<details>
+<summary>Optional · Set up Python to add your own furniture</summary>
+
+The included furniture works without Python. Follow these steps only if you want to add your own 3D files.
+
+1. Close Unity and work in a copy of the project. Install [Python 3.12](https://www.python.org/downloads/release/python-31210/) using the Windows or macOS installer for your computer.
+2. Open the folder from step 3 above. On Windows, type `powershell` in the File Explorer address bar and press **Enter**. On Mac, right-click the folder in Finder and choose **New Terminal at Folder**.
+3. Run the two lines for your computer, one at a time.
+
+**Windows**
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install Pillow==12.3.0
-.\.venv\Scripts\python.exe Tools/hydrate-furniture.py
+.\.venv\Scripts\Activate.ps1
 ```
 
-**macOS Terminal**
+**Mac**
 
 ```sh
 python3.12 -m venv .venv
-.venv/bin/python -m pip install Pillow==12.3.0
-.venv/bin/python Tools/hydrate-furniture.py
+source .venv/bin/activate
 ```
 
-- Wait for **346 designs and 93 additional variants** to download and verify from the [pinned library](https://github.com/taliamekh/OIS-Designs/tree/8608f9c94039874ba1cd6fe99f26af7fc1580b5c).
-- For a local library, append `--source /path/to/OIS-Designs` to the last command. Match the linked revision and download its Git LFS files first.
-- The furniture library is ready. [Add your own GLB](Custom-inventory.md#add-a-new-design-to-the-library).
+Keep that window open and follow [Add your own 3D furniture](Custom-inventory.md).
 
-### Open the room scene and press Play
+</details>
 
-![Schematic shows Hub Add project from disk, import completion, MeasuredRoom scene selection, Play, Game and stopping Play, with results.](images/setup-steps/unity-play.png)
+<a id="run-on-iphone"></a>
 
-- **Hub → Projects → Add → Add project from disk** → select root → open with **6000.6.5f1**.
-- Wait for package and asset imports.
-- In the Project window, open [MeasuredRoom.unity](../Assets/OIS/Scenes/MeasuredRoom.unity).
-- Press **Play** → select **Game**. **Projects** and the demo appear, as in the [real Projects capture](images/setup-steps/open-demo.png).
-- Press **Play** again. Play mode stops.
+## Install your own Unity build on iPhone from a Mac
 
-## Run on iPhone
+Use this route if you changed the project and want to try those changes on your phone. To install the ready-made app from a PC, follow [Install on iPhone from Windows](#install-on-iphone-from-windows).
 
-- Build from source on a **Mac** after the Unity setup above.
+### Set up the Mac
 
-![Schematic shows Xcode and Node prerequisites, iOS platform switching, OIS export to an empty Xcode folder and scanner preparation results.](images/setup-steps/mac-export.png)
+1. [Open the project in Unity](#open-the-source-in-unity) on your Mac. If you skipped **iOS Build Support**, close the editor. In Unity Hub, go to **Installs**, click the gear beside **6000.6.5f1**, choose **Add modules** and install **iOS Build Support**. Reopen the project.
+2. [Install Xcode](https://apps.apple.com/ca/app/xcode/id497799835). Open it once and finish installing the iOS components. In **Xcode → Settings → Apple Accounts**, sign in with your Apple Account.
+3. [Download Node.js](https://nodejs.org/en/download) for macOS. Choose the **LTS** installer, version 22 or later, and run it. You’ll use it to connect the room scanner to the app.
 
-- Install **Xcode with iOS SDK**, **Node.js 22 or later**, and connect a compatible iPhone.
-- **File → Build Profiles → iOS** → switch platform.
-- **OIS → Export measured room Xcode project** → choose a new empty `Xcode` folder in the project root.
-- Run this command once from the project folder after each new export.
+### Export the app and connect the scanner
+
+4. In Unity, stop Play mode. Choose **File → Build Profiles**, select **iOS** and click **Switch Platform**. If you’re using an iOS build profile, click **Switch Profile**. Wait until iOS is active.
+5. Choose **OIS → Export measured room Xcode project**. In the folder containing **Assets** and **Packages**, create an empty folder named **Xcode** and select it. Wait for Unity to finish exporting.
+6. Open **Terminal** on the Mac. Type `cd` followed by a space. Drag the folder containing **Assets**, **Tools** and **Xcode** from Finder into Terminal. Press **Return**.
+7. Paste this command and press **Return**. Run it once per fresh export.
 
 ```sh
 node Tools/Scanning/prepare-iphone.mjs Xcode
 ```
 
-- The script checks the catalogue and camera permission, then adds the scanner.
+Wait for **Prepared iOS 17 project** before continuing.
 
-![Schematic shows opening the Xcode project, selecting the app target, signing, team, bundle identifier, phone, scheme and Product Run, with results.](images/setup-steps/xcode.png)
+### Run OIS on the phone
 
-- Open `Xcode/Unity-iPhone.xcodeproj` → **Unity-iPhone** app target.
-- **Signing & Capabilities → automatic signing** → development team → bundle identifier registered to that team. Keep credentials outside the project.
-- Connect and trust the unlocked phone → choose **Unity-iPhone** scheme → phone destination.
-- Enable Developer Mode if prompted → **Product → Run**.
-- OIS installs and opens on the selected phone.
-
-![Schematic shows the prepared clean root, unsigned build command, OIS.ipa output and signing before installation.](images/setup-steps/unsigned.png)
-
-- To create an unsigned package, run this in the clean project folder after preparing the scanner.
-
-```sh
-bash Tools/Scanning/build-iphone.sh
-```
-
-- Native checks run and `OIS.ipa` is created when the build succeeds. [Sign before installing](#install-on-iphone-from-windows).
-
-## Check that a new build works
-
-![Visual checklist pairs scanning, independent measurements, tracking, editing, Undo and Redo, saving and reopening with expected outcomes.](images/setup-steps/build-check.png)
-
-- On iPhone, [scan a room](Walkthrough.md#scan-a-room). Compare outline, wall lengths and height with independent measurements before creating it.
-- Test camera tracking and gestures on the phone. The desktop preview cannot verify them.
-
-![Tap Create room in the scanner preview. The same room appears in the editable 2D plan.](images/capture-steps/action-390-before-Create-room.png)
-
-- **Create room** accepts the review. **Choose another capture** retries. An editable room opens after creation.
-- [Add a table](Custom-inventory.md#find-your-object-in-a-room) or choose an existing piece from **+ Add**.
-
-![The new table before and after the selection controls close.](images/inventory/see-table.png)
-
-![Undo removes the oak table. Redo puts the table back in its original position.](images/inventory/undo-table.png)
-
-- Tap **Undo**. The piece disappears. Tap **Redo** and check that it returns to the same spot.
-
-![Undo, Redo and All rooms circled in the room, followed by the actual Close room prompt with Save and close circled.](images/setup-steps/save-check.png)
-
-- **All rooms → Save and close** → quit OIS → reopen the saved project.
-![Save the room and use the project arrow to open it. The same table is still beside the sofa.](images/inventory/reopen-table.png)
-
-- The measurements, furniture and its finish should stay the same. **Cancel** returns to editing. **Discard changes** closes without saving those edits.
-
-![Schematic shows Edit Mode and Play Mode test suites plus the three command checks, each with the result to inspect.](images/setup-steps/automated-checks.png)
-
-- After catalogue setup, run **Edit Mode** and **Play Mode** suites in **Unity Test Runner**. Review failures before release.
-- Run these checks in the project folder with Unity closed.
-
-```sh
-node Native/RoomScanner/Checks/check-source.mjs
-node Tools/ScanFixtures/verify-fixtures.mjs
-node --test Tools/PhoneScan/test.mjs
-```
-
-- Check the exit code after each command. Open any failed test in Test Runner to read its error.
+8. Connect your unlocked iPhone by USB. Tap **Trust** if asked. On the Mac, open the **Xcode** folder from step 5 and double-click **Unity-iPhone.xcodeproj**.
+9. Click the blue **Unity-iPhone** project in the left sidebar. Under **Targets**, select **Unity-iPhone → Signing & Capabilities**. Check **Automatically manage signing** and select your team. For a free account, choose your **Personal Team**. If Xcode says the **Bundle Identifier** is unavailable, enter a unique name such as `com.yourname.oispreview`, replacing `yourname` with your own letters. This installs a separate copy with its own projects.
+10. In the top toolbar, select **Unity-iPhone** and choose your connected iPhone as the destination. Click **Product → Run**.
+11. If your phone asks for [Developer Mode](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device), open **Settings → Privacy & Security → Developer Mode**. Turn it on, restart and confirm. Click **Product → Run** again.
+12. When OIS opens, tap **+ New project → Scan Room**. Allow camera access and [follow the room scanning guide](Walkthrough.md#scan-a-room).
