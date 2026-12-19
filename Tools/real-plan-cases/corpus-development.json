@@ -1,0 +1,4681 @@
+{
+  "schemaVersion": 1,
+  "coordinateConvention": "top-left normalized [0,1]; floor spans and room boxes are relative to exact floor raster after sourceRect crop; sourceRect is page/image normalized",
+  "createdUtc": "2026-11-19T08:06:24.456492+00:00",
+  "cases": [
+    {
+      "id": "norwich-h",
+      "split": "development",
+      "publisher": "Norwich City Council / Stolon Studio",
+      "sourcePageUrl": "https://www.norwich.gov.uk/planning/planning-applications/major-planning-applications-norwich/deal-ground-planning-application-2300774rm/house-types",
+      "files": [
+        {
+          "relativePath": "originals/norwich-h/01.pdf",
+          "sourceUrl": "https://www.norwich.gov.uk/download/downloads/id/9185/house_type_h.pdf",
+          "resolvedUrl": "https://www.norwich.gov.uk/download/downloads/id/9185/house_type_h.pdf",
+          "retrievedUtc": "2026-11-19T08:05:59.133768+00:00",
+          "byteLength": 2472964,
+          "sha256": "8d7f5226137974dd1d15be35b11f6531e9bc37f9bd390c9ae8b8f883a52ead02",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 2383.93994140625,
+              "heightPoints": 1683.780029296875,
+              "embeddedImageCount": 81,
+              "textCharacterCount": 3340
+            }
+          ]
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor",
+          "file": "originals/norwich-h/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.03888888888888889,
+            0.48742138364779874,
+            0.2238888888888889,
+            0.9064465408805031
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/norwich-h-ground.png",
+          "widthPx": 1324,
+          "heightPx": 2117,
+          "rasterSha256": "176ffd2dbaa6120f84725d836f93c88416379871232c306663aaf01872e2f76d",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.18618618618618618,
+                0.1951219512195122
+              ],
+              "p2Normalized": [
+                0.8918918918918919,
+                0.1951219512195122
+              ],
+              "lengthMetres": 5.5,
+              "evidenceText": "5500 mm overall width (dimension above ground-floor plan)",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.18618618618618618,
+                0.1951219512195122
+              ],
+              "p2Normalized": [
+                0.18618618618618618,
+                0.9174484052532833
+              ],
+              "lengthMetres": 9.0,
+              "evidenceText": "9000 mm main footprint depth (left dimension; excludes rear bay projection)",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "Living/Dining",
+              "labelBoxNormalized": [
+                0.33633633633633636,
+                0.27392120075046905,
+                0.6336336336336337,
+                0.3320825515947467
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Shower Room",
+              "labelBoxNormalized": [
+                0.3303303303303303,
+                0.4915572232645403,
+                0.6426426426426426,
+                0.5590994371482176
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Hall",
+              "labelBoxNormalized": [
+                0.6366366366366366,
+                0.6060037523452158,
+                0.7537537537537538,
+                0.6641651031894934
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "Kitchen",
+              "labelBoxNormalized": [
+                0.5135135135135135,
+                0.7129455909943715,
+                0.6906906906906907,
+                0.7804878048780488
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Store",
+              "labelBoxNormalized": [
+                0.7477477477477478,
+                0.5140712945590994,
+                0.8678678678678678,
+                0.575984990619137
+              ],
+              "spatialKind": "storage"
+            }
+          ],
+          "caveats": [
+            "Colour-filled architect plan with red dashed end-terrace window annotations. Overall main footprint excludes rear living/dining bay. One source drawing has three floors; counted as one distinct house."
+          ],
+          "expectedNamedSpaceCount": 5,
+          "expectedEnclosedLabelledRoomCount": 3,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": 5,
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        },
+        {
+          "id": "first",
+          "name": "First floor",
+          "file": "originals/norwich-h/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.23,
+            0.5385220125786163,
+            0.39611111111111114,
+            0.9064465408805031
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/norwich-h-first.png",
+          "widthPx": 1189,
+          "heightPx": 1859,
+          "rasterSha256": "4893dcc9273e869cd0e6a739a6696eb458b0f94121daea1981627256e9247607",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.10367892976588629,
+                0.08333333333333333
+              ],
+              "p2Normalized": [
+                0.8896321070234113,
+                0.08333333333333333
+              ],
+              "lengthMetres": 5.5,
+              "evidenceText": "5500 mm main width shared with dimensioned ground-floor footprint",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.10367892976588629,
+                0.08333333333333333
+              ],
+              "p2Normalized": [
+                0.10367892976588629,
+                0.905982905982906
+              ],
+              "lengthMetres": 9.0,
+              "evidenceText": "9000 mm main depth shared with dimensioned ground-floor footprint",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "Principal Bedroom",
+              "labelBoxNormalized": [
+                0.2040133779264214,
+                0.24358974358974358,
+                0.46153846153846156,
+                0.36324786324786323
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Ensuite",
+              "labelBoxNormalized": [
+                0.6588628762541806,
+                0.2222222222222222,
+                0.8695652173913043,
+                0.2948717948717949
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Store",
+              "labelBoxNormalized": [
+                0.6889632107023411,
+                0.44017094017094016,
+                0.8461538461538461,
+                0.5064102564102564
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "Bedroom",
+              "labelBoxNormalized": [
+                0.28762541806020064,
+                0.7051282051282052,
+                0.5250836120401338,
+                0.7756410256410257
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Bathroom",
+              "labelBoxNormalized": [
+                0.6020066889632107,
+                0.6581196581196581,
+                0.8595317725752508,
+                0.7371794871794872
+              ],
+              "spatialKind": "room"
+            }
+          ],
+          "caveats": [
+            "Two bedrooms and two washrooms; unlabelled landing/stairs are circulation. Same-house shared main perimeter dimensions are printed at ground-floor view."
+          ],
+          "expectedNamedSpaceCount": 5,
+          "expectedEnclosedLabelledRoomCount": 4,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": 6,
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        },
+        {
+          "id": "second",
+          "name": "Second floor",
+          "file": "originals/norwich-h/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.4033333333333333,
+            0.5385220125786163,
+            0.5638888888888889,
+            0.9064465408805031
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/norwich-h-second.png",
+          "widthPx": 1149,
+          "heightPx": 1859,
+          "rasterSha256": "a3a6206d0ad48696811c0fec27d136faf7ca771943bd556bd8ff4060f3f5e726",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.09688581314878893,
+                0.08333333333333333
+              ],
+              "p2Normalized": [
+                0.9100346020761245,
+                0.08333333333333333
+              ],
+              "lengthMetres": 5.5,
+              "evidenceText": "5500 mm main width shared with dimensioned ground-floor footprint",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.09688581314878893,
+                0.08333333333333333
+              ],
+              "p2Normalized": [
+                0.09688581314878893,
+                0.905982905982906
+              ],
+              "lengthMetres": 9.0,
+              "evidenceText": "9000 mm main depth shared with dimensioned ground-floor footprint",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "Bedroom",
+              "labelBoxNormalized": [
+                0.3633217993079585,
+                0.28205128205128205,
+                0.6505190311418685,
+                0.35683760683760685
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Store",
+              "labelBoxNormalized": [
+                0.6505190311418685,
+                0.5085470085470085,
+                0.7993079584775087,
+                0.5769230769230769
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "Study",
+              "labelBoxNormalized": [
+                0.42214532871972316,
+                0.717948717948718,
+                0.615916955017301,
+                0.7905982905982906
+              ],
+              "spatialKind": "room"
+            }
+          ],
+          "caveats": [
+            "Bedroom/study plus storage; landing/stair void is not a bedroom. Same-house shared main perimeter dimensions."
+          ],
+          "expectedNamedSpaceCount": 3,
+          "expectedEnclosedLabelledRoomCount": 2,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": 4,
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "stroud-bronte-240",
+      "split": "development",
+      "publisher": "Stroud Homes",
+      "sourcePageUrl": "https://www.stroudhomes.com.au/home-builder-designs/bronte-240/",
+      "files": [
+        {
+          "relativePath": "originals/stroud-bronte-240/01.pdf",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/240-bronte-240-the-book-of-dreams-qld.pdf",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/240-bronte-240-the-book-of-dreams-qld.pdf",
+          "retrievedUtc": "2026-11-19T08:06:05.778901+00:00",
+          "byteLength": 3306247,
+          "sha256": "137bf7be41667cad7fcc89ef7715d3d1ee207a8f6d16f783515522c178e428db",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 595.2760009765625,
+              "heightPoints": 841.8900146484375,
+              "embeddedImageCount": 5,
+              "textCharacterCount": 326
+            }
+          ]
+        },
+        {
+          "relativePath": "originals/stroud-bronte-240/02.jpg",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/images/bronte-240-classic-floor-plan-no-flyout-high-res.jpg",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/images/bronte-240-classic-floor-plan-no-flyout-high-res.jpg",
+          "retrievedUtc": "2026-11-19T08:06:09.079222+00:00",
+          "byteLength": 1306431,
+          "sha256": "5a6e9b9d0c0f61cbf50729de084ab92c97f16f5c35ca508849543310ed97785e",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 3518,
+          "heightPx": 2038,
+          "mode": "RGB"
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor",
+          "file": "originals/stroud-bronte-240/02.jpg",
+          "fileIndex": 1,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/stroud-bronte-240-ground.png",
+          "widthPx": 3518,
+          "heightPx": 2038,
+          "rasterSha256": "7c3047968f8fbcf4f7ab692337e97f8b3ba7e543ee7edbf1b83d56ccad6ac6df",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.1563388288800455,
+                0.1619234543670265
+              ],
+              "p2Normalized": [
+                0.9061967026719727,
+                0.1619234543670265
+              ],
+              "lengthMetres": 22.35,
+              "evidenceText": "22350 OVERALL mm, top dimension line, porch post to rear wall",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.1563388288800455,
+                0.1619234543670265
+              ],
+              "p2Normalized": [
+                0.1563388288800455,
+                0.880765456329735
+              ],
+              "lengthMetres": 12.4,
+              "evidenceText": "12400 OVERALL mm, left dimension line, garage wall to opposite house wall",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "GARAGE",
+              "labelBoxNormalized": [
+                0.2785673678226265,
+                0.32139352306182534,
+                0.3342808413871518,
+                0.36849852796859667
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "MEDIA",
+              "labelBoxNormalized": [
+                0.4738487777146106,
+                0.3567222767419038,
+                0.5292779988629903,
+                0.4052993130520118
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BATH",
+              "labelBoxNormalized": [
+                0.5605457646389994,
+                0.32433758586849853,
+                0.5960773166571915,
+                0.3488714425907753
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "LAUNDRY",
+              "labelBoxNormalized": [
+                0.6205230244457078,
+                0.26840039254170756,
+                0.6364411597498578,
+                0.4052993130520118
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "WC",
+              "labelBoxNormalized": [
+                0.5437748720864127,
+                0.4391560353287537,
+                0.5648095508811825,
+                0.4646712463199215
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BED 2",
+              "labelBoxNormalized": [
+                0.6827743035815804,
+                0.3729146221786065,
+                0.7313814667424673,
+                0.4210009813542689
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BED 3",
+              "labelBoxNormalized": [
+                0.8149516770892553,
+                0.37242394504416093,
+                0.8678226264923252,
+                0.4205103042198234
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BED 4",
+              "labelBoxNormalized": [
+                0.8075611142694713,
+                0.49607458292443574,
+                0.8706651506537806,
+                0.5446516192345436
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "WIR",
+              "labelBoxNormalized": [
+                0.8433769187038089,
+                0.4602551521099117,
+                0.8791927231381467,
+                0.4847890088321884
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "STUDY NOOK",
+              "labelBoxNormalized": [
+                0.6679931779420125,
+                0.5112855740922473,
+                0.744457077885162,
+                0.5372914622178606
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "BED 1",
+              "labelBoxNormalized": [
+                0.23194997157475838,
+                0.6918547595682041,
+                0.29277998862990334,
+                0.7414131501472031
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "HER WIR",
+              "labelBoxNormalized": [
+                0.20096645821489484,
+                0.5858684985279686,
+                0.24218305855599773,
+                0.6408243375858685
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "HIS WIR",
+              "labelBoxNormalized": [
+                0.2893689596361569,
+                0.585377821393523,
+                0.31495167708925526,
+                0.6408243375858685
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "ENSUITE",
+              "labelBoxNormalized": [
+                0.34081864695849917,
+                0.7752698724239451,
+                0.39909039226833426,
+                0.8022571148184494
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "WC",
+              "labelBoxNormalized": [
+                0.36014781125639567,
+                0.6030421982335623,
+                0.3860147811256396,
+                0.6295387634936211
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BUTLERS PANTRY",
+              "labelBoxNormalized": [
+                0.44741330301307564,
+                0.7782139352306182,
+                0.49204093234792495,
+                0.8263002944062807
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.4442865264354747,
+                0.5942100098135427,
+                0.46020466173962477,
+                0.6854759568204122
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING",
+              "labelBoxNormalized": [
+                0.5523024445707788,
+                0.5966633954857704,
+                0.6020466173962479,
+                0.6452404317958783
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "FAMILY",
+              "labelBoxNormalized": [
+                0.6759522455940875,
+                0.7590775269872424,
+                0.7345082433200683,
+                0.8110893032384691
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "ALFRESCO",
+              "labelBoxNormalized": [
+                0.8388288800454804,
+                0.6722276741903828,
+                0.9059124502558272,
+                0.718351324828263
+              ],
+              "spatialKind": "outdoor"
+            },
+            {
+              "name": "PORCH",
+              "labelBoxNormalized": [
+                0.1716884593519045,
+                0.5063788027477919,
+                0.2222853894258101,
+                0.5309126594700687
+              ],
+              "spatialKind": "outdoor"
+            }
+          ],
+          "caveats": [
+            "Landscape metric raster; fixed furniture, tiled hatching and neon green beds are original. Kitchen/dining/family/study nook are named zones in one connected open interior. Built-in robes/linen cupboards are additional storage, not bedrooms."
+          ],
+          "expectedNamedSpaceCount": 21,
+          "expectedEnclosedLabelledRoomCount": 12,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "expectedEnclosedRoomsRange": [
+            16,
+            21
+          ],
+          "topologyReviewReason": "Joinery/partition and doorless transition ambiguity: independent count range; do not score an exact topology count or silently treat every named zone as a room.",
+          "topologyGroups": [
+            [
+              "KITCHEN",
+              "DINING",
+              "FAMILY",
+              "STUDY NOOK"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "redrow-oxford",
+      "split": "development",
+      "publisher": "Redrow",
+      "sourcePageUrl": "https://www.redrow.co.uk/collections/heritage/four-bedroom-homes/the-oxford/",
+      "files": [
+        {
+          "relativePath": "originals/redrow-oxford/01.pdf",
+          "sourceUrl": "https://www.redrow.co.uk/-/media/redrow/group/collections/heritage-collection/four-bedroom-homes/the-oxford/redrow---the-oxford-floor-plan---g-series---eco-electric.pdf",
+          "resolvedUrl": "https://www.redrow.co.uk/-/media/redrow/group/collections/heritage-collection/four-bedroom-homes/the-oxford/redrow---the-oxford-floor-plan---g-series---eco-electric.pdf",
+          "retrievedUtc": "2026-11-19T08:05:59.603272+00:00",
+          "byteLength": 228601,
+          "sha256": "f49e45503c058281f1b87b3ad5beb69eac7fea40257005bb353b478ba8f34fcc",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 1920.0,
+              "heightPoints": 1080.0,
+              "embeddedImageCount": 2,
+              "textCharacterCount": 1670
+            }
+          ]
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor cutaway",
+          "file": "originals/redrow-oxford/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.022222222222222223,
+            0.1727541954590326,
+            0.3527777777777778,
+            0.7798617966436328
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/redrow-oxford-ground.png",
+          "widthPx": 1904,
+          "heightPx": 1968,
+          "rasterSha256": "ea941468c2c709ffcd772d93a8dc9cd15c9e602a01833ddc654277bfaf4ea07c",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.07058823529411765,
+                0.791869918699187
+              ],
+              "p2Normalized": [
+                0.39663865546218485,
+                0.791869918699187
+              ],
+              "lengthMetres": 3.23,
+              "evidenceText": "Legend 1 Lounge 4.85 x 3.23 m; white width arrows inside lounge",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.18823529411764706,
+                0.4666666666666667
+              ],
+              "p2Normalized": [
+                0.18823529411764706,
+                0.926829268292683
+              ],
+              "lengthMetres": 4.85,
+              "evidenceText": "Legend 1 Lounge 4.85 x 3.23 m; white length arrows, bay included",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "Lounge",
+              "labelBoxNormalized": [
+                0.23865546218487396,
+                0.5723577235772358,
+                0.2823529411764706,
+                0.616260162601626
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Kitchen/Dining",
+              "labelBoxNormalized": [
+                0.5663865546218487,
+                0.21951219512195122,
+                0.6134453781512605,
+                0.2634146341463415
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Utility",
+              "labelBoxNormalized": [
+                0.7647058823529411,
+                0.17073170731707318,
+                0.8117647058823529,
+                0.216260162601626
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Cloaks",
+              "labelBoxNormalized": [
+                0.8151260504201681,
+                0.2991869918699187,
+                0.8638655462184874,
+                0.34471544715447155
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Garage",
+              "labelBoxNormalized": [
+                0.7243697478991596,
+                0.6032520325203252,
+                0.773109243697479,
+                0.6504065040650406
+              ],
+              "spatialKind": "room"
+            }
+          ],
+          "caveats": [
+            "Intentionally difficult/review case: 3D furnished cutaway, numeric room markers, room names/dimensions are in legend outside floor crop. Stylized wall perspective makes dimension endpoints approximate; automatic label recovery is not expected from cropped numeric markers."
+          ],
+          "expectedNamedSpaceCount": 5,
+          "expectedEnclosedLabelledRoomCount": 5,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "topologyReviewReason": "Stylized 3D cutaway: exact wall-centerline region count is not independently reliable from this projection.",
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "benton-sample",
+      "split": "development",
+      "publisher": "Benton County Oregon",
+      "sourcePageUrl": "https://cd.bentoncountyor.gov/wp-content/uploads/2024/08/2024-Sample-Plans.pdf",
+      "files": [
+        {
+          "relativePath": "originals/benton-sample/01.pdf",
+          "sourceUrl": "https://cd.bentoncountyor.gov/wp-content/uploads/2024/08/2024-Sample-Plans.pdf",
+          "resolvedUrl": "https://cd.bentoncountyor.gov/wp-content/uploads/2024/08/2024-Sample-Plans.pdf",
+          "retrievedUtc": "2026-11-19T08:05:57.539600+00:00",
+          "byteLength": 462597,
+          "sha256": "bba634df1d8854fdd0ef45b8c36c9567bc0742847356c9e9c090b3aba83b9455",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 6,
+              "textCharacterCount": 153
+            },
+            {
+              "index": 1,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 2,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 2,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 5,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 3,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 5,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 4,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 5,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 5,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 2,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 6,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 6,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 7,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 2,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 8,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 10,
+              "textCharacterCount": 0
+            }
+          ]
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Scanned ground floor",
+          "file": "originals/benton-sample/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 5,
+          "sourceRectNormalized": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "clockwiseQuarterTurns": 1,
+          "rasterPath": "floors/benton-sample-ground.png",
+          "widthPx": 2376,
+          "heightPx": 1836,
+          "rasterSha256": "ff64db25436f77d8442e00b24ced910e52969e857b0b0e30b701319390ebc365",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.3148148148148148,
+                0.20152505446623092
+              ],
+              "p2Normalized": [
+                0.5984848484848485,
+                0.20152505446623092
+              ],
+              "lengthMetres": 7.0104,
+              "evidenceText": "23 ft 0 in top dimension between kitchen/dining segment ends",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.09848484848484848,
+                0.20152505446623092
+              ],
+              "p2Normalized": [
+                0.09848484848484848,
+                0.6579520697167756
+              ],
+              "lengthMetres": 7.3152,
+              "evidenceText": "24 ft 0 in left dwelling depth dimension",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "BEDROOM #2",
+              "labelBoxNormalized": [
+                0.12878787878787878,
+                0.24727668845315903,
+                0.1919191919191919,
+                0.28649237472766886
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BATH",
+              "labelBoxNormalized": [
+                0.22727272727272727,
+                0.30501089324618735,
+                0.25673400673400676,
+                0.3366013071895425
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.4074074074074074,
+                0.2690631808278867,
+                0.46380471380471383,
+                0.30718954248366015
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING",
+              "labelBoxNormalized": [
+                0.5210437710437711,
+                0.27342047930283225,
+                0.5606060606060606,
+                0.3093681917211329
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "GARAGE",
+              "labelBoxNormalized": [
+                0.7365319865319865,
+                0.37363834422657954,
+                0.7836700336700336,
+                0.40631808278867104
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "LIVING ROOM",
+              "labelBoxNormalized": [
+                0.4377104377104377,
+                0.5479302832244008,
+                0.51010101010101,
+                0.5893246187363834
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "BEDROOM #1",
+              "labelBoxNormalized": [
+                0.1271043771043771,
+                0.5490196078431373,
+                0.19107744107744107,
+                0.5904139433551199
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BEDROOM #3",
+              "labelBoxNormalized": [
+                0.24074074074074073,
+                0.5522875816993464,
+                0.3047138047138047,
+                0.5925925925925926
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "CLOSET",
+              "labelBoxNormalized": [
+                0.117003367003367,
+                0.3877995642701525,
+                0.1691919191919192,
+                0.4117647058823529
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "CLOSET",
+              "labelBoxNormalized": [
+                0.11616161616161616,
+                0.42810457516339867,
+                0.1691919191919192,
+                0.45098039215686275
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "CLOSET",
+              "labelBoxNormalized": [
+                0.23905723905723905,
+                0.477124183006536,
+                0.2828282828282828,
+                0.5
+              ],
+              "spatialKind": "storage"
+            }
+          ],
+          "caveats": [
+            "Image-only scanned PDF page 6 requires 90-degree clockwise rotation. Heavy annotations and dimension strings. Horizontal and vertical pixel scales differ in the scan; preserve the two perpendicular calibrations independently. Kitchen/dining/living are open zones.",
+            "Replay explicitly exercises the user-facing Correct drawing proportions action using the frozen independent perpendicular spans. Preserve/report the initial check-span error before the action."
+          ],
+          "expectedNamedSpaceCount": 11,
+          "expectedEnclosedLabelledRoomCount": 5,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": 9,
+          "topologyGroups": [
+            [
+              "KITCHEN",
+              "DINING",
+              "LIVING ROOM"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric.",
+          "correctAnisotropyFromSpans": true,
+          "anisotropyEvidence": "Original scan has 337 pixels / 7.0104 m horizontally and 419 pixels / 7.3152 m vertically in the upright reference; different pixels-per-metre verified independently before app replay."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "clark-sample",
+      "split": "development",
+      "publisher": "Clark County Washington",
+      "sourcePageUrl": "https://clark.wa.gov/sites/default/files/media/document/2022-05/residential-sample-plan.pdf",
+      "files": [
+        {
+          "relativePath": "originals/clark-sample/01.pdf",
+          "sourceUrl": "https://clark.wa.gov/sites/default/files/media/document/2022-05/residential-sample-plan.pdf",
+          "resolvedUrl": "https://clark.wa.gov/sites/default/files/media/document/2022-05/residential-sample-plan.pdf",
+          "retrievedUtc": "2026-11-19T08:05:59.855118+00:00",
+          "byteLength": 5085324,
+          "sha256": "8798dfdf839185952f8707522b6eadff282cc8ea17803f9401f858d63cdf1352",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2384
+            },
+            {
+              "index": 1,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2494
+            },
+            {
+              "index": 2,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2356
+            },
+            {
+              "index": 3,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2088
+            },
+            {
+              "index": 4,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 1236
+            },
+            {
+              "index": 5,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 3230
+            },
+            {
+              "index": 6,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 1139
+            },
+            {
+              "index": 7,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 1276
+            },
+            {
+              "index": 8,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 1432
+            },
+            {
+              "index": 9,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2146
+            },
+            {
+              "index": 10,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2097
+            },
+            {
+              "index": 11,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 1446
+            },
+            {
+              "index": 12,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2629
+            },
+            {
+              "index": 13,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2994
+            },
+            {
+              "index": 14,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 4271
+            },
+            {
+              "index": 15,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 1009
+            },
+            {
+              "index": 16,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 3,
+              "textCharacterCount": 55
+            },
+            {
+              "index": 17,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 3,
+              "textCharacterCount": 55
+            }
+          ]
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Annotated ground floor",
+          "file": "originals/clark-sample/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 2,
+          "sourceRectNormalized": [
+            0.13055555555555556,
+            0.07381974248927038,
+            0.7844444444444445,
+            0.8154506437768241
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/clark-sample-ground.png",
+          "widthPx": 2401,
+          "heightPx": 1762,
+          "rasterSha256": "d6cd459e94305280d6749c27a46e888323a2b5c58823244d81242e3115a108d5",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.13423959218351741,
+                0.1724537037037037
+              ],
+              "p2Normalized": [
+                0.8903993203058623,
+                0.1724537037037037
+              ],
+              "lengthMetres": 20.4724,
+              "evidenceText": "67 ft 2 in overall width, top and bottom dimension strings",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.8903993203058623,
+                0.1724537037037037
+              ],
+              "p2Normalized": [
+                0.8903993203058623,
+                0.8460648148148148
+              ],
+              "lengthMetres": 13.4112,
+              "evidenceText": "44 ft 0 in overall main depth, right exterior dimension",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "M. BEDROOM",
+              "labelBoxNormalized": [
+                0.1937128292268479,
+                0.26967592592592593,
+                0.27102803738317754,
+                0.29282407407407407
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BATH",
+              "labelBoxNormalized": [
+                0.16822429906542055,
+                0.4074074074074074,
+                0.19966015293118097,
+                0.42824074074074076
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "CLOSET",
+              "labelBoxNormalized": [
+                0.22344944774851316,
+                0.38425925925925924,
+                0.2625318606627018,
+                0.40625
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "BEDROOM #2",
+              "labelBoxNormalized": [
+                0.1826677994902294,
+                0.6469907407407407,
+                0.2659303313508921,
+                0.6701388888888888
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BATH",
+              "labelBoxNormalized": [
+                0.308411214953271,
+                0.6435185185185185,
+                0.3338997451146984,
+                0.6608796296296297
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BEDROOM #3",
+              "labelBoxNormalized": [
+                0.3695836873406967,
+                0.6481481481481481,
+                0.4460492778249788,
+                0.6712962962962963
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "FAMILY ROOM",
+              "labelBoxNormalized": [
+                0.3857264231096007,
+                0.3020833333333333,
+                0.46983857264231094,
+                0.3263888888888889
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING AREA",
+              "labelBoxNormalized": [
+                0.5310110450297366,
+                0.25925925925925924,
+                0.6091758708581139,
+                0.2824074074074074
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.7060322854715378,
+                0.24768518518518517,
+                0.7629566694987255,
+                0.2708333333333333
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "OFFICE",
+              "labelBoxNormalized": [
+                0.5395072217502124,
+                0.4537037037037037,
+                0.5828377230246389,
+                0.47685185185185186
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "LAUNDRY",
+              "labelBoxNormalized": [
+                0.7179269328802039,
+                0.3912037037037037,
+                0.7629566694987255,
+                0.41087962962962965
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "GARAGE",
+              "labelBoxNormalized": [
+                0.7909940526762956,
+                0.6273148148148148,
+                0.8411214953271028,
+                0.6516203703703703
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "PORCH",
+              "labelBoxNormalized": [
+                0.5344095157179269,
+                0.6087962962962963,
+                0.5768903993203058,
+                0.6342592592592593
+              ],
+              "spatialKind": "outdoor"
+            }
+          ],
+          "caveats": [
+            "Dense permit-example PDF, room labels intermixed with construction/electrical notes and large diagonal information-only watermark. Family/dining/kitchen form an open zone. Linen and pantry labels are storage."
+          ],
+          "expectedNamedSpaceCount": 13,
+          "expectedEnclosedLabelledRoomCount": 8,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "expectedEnclosedRoomsRange": [
+            12,
+            14
+          ],
+          "topologyReviewReason": "Joinery/partition and doorless transition ambiguity: independent count range; do not score an exact topology count or silently treat every named zone as a room.",
+          "topologyGroups": [
+            [
+              "FAMILY ROOM",
+              "DINING AREA",
+              "KITCHEN"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "stroud-lennox-325",
+      "split": "development",
+      "publisher": "Stroud Homes",
+      "sourcePageUrl": "https://www.stroudhomes.com.au/home-builder-designs/lennox-325/",
+      "files": [
+        {
+          "relativePath": "originals/stroud-lennox-325/01.pdf",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/325-lennox-325-the-book-of-dreams-qld.pdf",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/325-lennox-325-the-book-of-dreams-qld.pdf",
+          "retrievedUtc": "2026-11-19T08:06:05.133718+00:00",
+          "byteLength": 3922689,
+          "sha256": "b7f7bfc9fb094cd3565b311954b163003f56a612c675b09daca54c924b29eade",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 595.2760009765625,
+              "heightPoints": 841.8900146484375,
+              "embeddedImageCount": 7,
+              "textCharacterCount": 405
+            }
+          ]
+        },
+        {
+          "relativePath": "originals/stroud-lennox-325/02.jpg",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/images/lennox-325-classic-floor-plan-high-res-1.jpg",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/images/lennox-325-classic-floor-plan-high-res-1.jpg",
+          "retrievedUtc": "2026-11-19T08:06:09.344212+00:00",
+          "byteLength": 1368744,
+          "sha256": "e884393b68166c3ec06b94a6fe0f86f502a5a8e545d5fbefca97d3417f366fb9",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 3429,
+          "heightPx": 2988,
+          "mode": "RGB"
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor",
+          "file": "originals/stroud-lennox-325/02.jpg",
+          "fileIndex": 1,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.02666666666666667,
+            0.030604437643458302,
+            0.9733333333333334,
+            0.4973221117061974
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/stroud-lennox-325-ground.png",
+          "widthPx": 3247,
+          "heightPx": 1395,
+          "rasterSha256": "dbff9369104156c230c9a0af27c5b53a67e61731d9e22717295b8cf4e0d08bb6",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.6788732394366197,
+                0.5901639344262295
+              ],
+              "p2Normalized": [
+                0.9,
+                0.5901639344262295
+              ],
+              "lengthMetres": 6.0,
+              "evidenceText": "GARAGE 6000x6000 mm, interior clear horizontal span",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.8169014084507042,
+                0.36065573770491804
+              ],
+              "p2Normalized": [
+                0.8169014084507042,
+                0.8688524590163934
+              ],
+              "lengthMetres": 6.0,
+              "evidenceText": "GARAGE 6000x6000 mm, interior clear vertical span",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.352112676056338,
+                0.27377049180327867,
+                0.4140845070422535,
+                0.32131147540983607
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING",
+              "labelBoxNormalized": [
+                0.22746478873239437,
+                0.319672131147541,
+                0.2774647887323944,
+                0.380327868852459
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "LIVING",
+              "labelBoxNormalized": [
+                0.28169014084507044,
+                0.6967213114754098,
+                0.31690140845070425,
+                0.7721311475409836
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "BUTLER'S PANTRY",
+              "labelBoxNormalized": [
+                0.44084507042253523,
+                0.260655737704918,
+                0.4823943661971831,
+                0.31475409836065577
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "STORE",
+              "labelBoxNormalized": [
+                0.502112676056338,
+                0.3557377049180328,
+                0.528169014084507,
+                0.39672131147540984
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "STUDY",
+              "labelBoxNormalized": [
+                0.6492957746478873,
+                0.10983606557377049,
+                0.7056338028169014,
+                0.17868852459016393
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "ENTRY",
+              "labelBoxNormalized": [
+                0.6683098591549296,
+                0.25081967213114753,
+                0.7161971830985916,
+                0.29508196721311475
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "PWD",
+              "labelBoxNormalized": [
+                0.6056338028169014,
+                0.4672131147540984,
+                0.6415492957746479,
+                0.5163934426229508
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "L'DRY",
+              "labelBoxNormalized": [
+                0.5929577464788732,
+                0.6622950819672131,
+                0.6302816901408451,
+                0.7049180327868853
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "MEDIA ROOM",
+              "labelBoxNormalized": [
+                0.4880281690140845,
+                0.6655737704918033,
+                0.5408450704225352,
+                0.7786885245901639
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "GARAGE",
+              "labelBoxNormalized": [
+                0.7535211267605634,
+                0.580327868852459,
+                0.8161971830985916,
+                0.6573770491803279
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "PORCH",
+              "labelBoxNormalized": [
+                0.7605633802816901,
+                0.18032786885245902,
+                0.8098591549295775,
+                0.21967213114754097
+              ],
+              "spatialKind": "outdoor"
+            },
+            {
+              "name": "ALFRESCO",
+              "labelBoxNormalized": [
+                0.09647887323943662,
+                0.17704918032786884,
+                0.1732394366197183,
+                0.2459016393442623
+              ],
+              "spatialKind": "outdoor"
+            }
+          ],
+          "caveats": [
+            "Matched house floors from a single frozen publisher JPEG and PDF. Grey dashed LINE OF FLOOR ABOVE is annotation, not a wall. Study is an open entry-side nook. Living/dining/kitchen share one open interior."
+          ],
+          "expectedNamedSpaceCount": 13,
+          "expectedEnclosedLabelledRoomCount": 5,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "expectedEnclosedRoomsRange": [
+            6,
+            8
+          ],
+          "topologyReviewReason": "Joinery/partition and doorless transition ambiguity: independent count range; do not score an exact topology count or silently treat every named zone as a room.",
+          "topologyGroups": [
+            [
+              "KITCHEN",
+              "DINING",
+              "LIVING",
+              "ENTRY",
+              "STUDY"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        },
+        {
+          "id": "first",
+          "name": "First floor",
+          "file": "originals/stroud-lennox-325/02.jpg",
+          "fileIndex": 1,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.26,
+            0.5355776587605203,
+            0.9633333333333334,
+            0.9257842387146136
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/stroud-lennox-325-first.png",
+          "widthPx": 2411,
+          "heightPx": 1166,
+          "rasterSha256": "b813602760abc71447c6a0f59362438081fe450f583361d4ed36297ffdc49e6e",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.05687203791469194,
+                0.6764705882352942
+              ],
+              "p2Normalized": [
+                0.23127962085308057,
+                0.6764705882352942
+              ],
+              "lengthMetres": 3.6,
+              "evidenceText": "BED 3 3400x3600 mm, horizontal interior span is 3600 mm",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.08530805687203792,
+                0.5843137254901961
+              ],
+              "p2Normalized": [
+                0.08530805687203792,
+                0.9294117647058824
+              ],
+              "lengthMetres": 3.4,
+              "evidenceText": "BED 3 3400x3600 mm, vertical interior span is 3400 mm",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "BED 4",
+              "labelBoxNormalized": [
+                0.0985781990521327,
+                0.3176470588235294,
+                0.17061611374407584,
+                0.41568627450980394
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "CHILD'S RETREAT",
+              "labelBoxNormalized": [
+                0.23127962085308057,
+                0.14901960784313725,
+                0.3071090047393365,
+                0.27647058823529413
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "BED 3",
+              "labelBoxNormalized": [
+                0.11184834123222749,
+                0.6372549019607843,
+                0.1734597156398104,
+                0.7196078431372549
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BATH",
+              "labelBoxNormalized": [
+                0.3042654028436019,
+                0.7215686274509804,
+                0.35165876777251187,
+                0.788235294117647
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "WC",
+              "labelBoxNormalized": [
+                0.24170616113744076,
+                0.807843137254902,
+                0.27582938388625594,
+                0.8725490196078431
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BED 2",
+              "labelBoxNormalized": [
+                0.4322274881516588,
+                0.6235294117647059,
+                0.5014218009478673,
+                0.7176470588235294
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "W.I.R.",
+              "labelBoxNormalized": [
+                0.5355450236966824,
+                0.6352941176470588,
+                0.5819905213270142,
+                0.6980392156862745
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "PARENTS' RETREAT",
+              "labelBoxNormalized": [
+                0.5184834123222749,
+                0.43137254901960786,
+                0.6635071090047393,
+                0.5176470588235295
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "BED 1",
+              "labelBoxNormalized": [
+                0.7488151658767772,
+                0.5450980392156862,
+                0.818957345971564,
+                0.6294117647058823
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "ENS",
+              "labelBoxNormalized": [
+                0.6085308056872037,
+                0.7450980392156863,
+                0.6530805687203791,
+                0.8019607843137255
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "W.I.R.",
+              "labelBoxNormalized": [
+                0.7516587677725118,
+                0.7862745098039216,
+                0.8161137440758294,
+                0.8607843137254902
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "BALCONY",
+              "labelBoxNormalized": [
+                0.8843601895734597,
+                0.5431372549019607,
+                0.976303317535545,
+                0.6313725490196078
+              ],
+              "spatialKind": "outdoor"
+            },
+            {
+              "name": "LINEN",
+              "labelBoxNormalized": [
+                0.31469194312796206,
+                0.5196078431372549,
+                0.3630331753554502,
+                0.5705882352941176
+              ],
+              "spatialKind": "storage"
+            }
+          ],
+          "caveats": [
+            "VOID is a floor opening, not a room. Child retreat shares landing; parent retreat connects openly to Bedroom 1. Separate toilet in ensuite is a physically enclosed unlabelled compartment."
+          ],
+          "expectedNamedSpaceCount": 13,
+          "expectedEnclosedLabelledRoomCount": 7,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "expectedEnclosedRoomsRange": [
+            12,
+            15
+          ],
+          "topologyReviewReason": "Joinery/partition and doorless transition ambiguity: independent count range; do not score an exact topology count or silently treat every named zone as a room.",
+          "topologyGroups": [
+            [
+              "CHILD'S RETREAT"
+            ],
+            [
+              "PARENTS' RETREAT",
+              "BED 1"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "stroud-alfred-190",
+      "split": "development",
+      "publisher": "Stroud Homes",
+      "sourcePageUrl": "https://www.stroudhomes.com.au/home-builder-designs/alfred-190/",
+      "files": [
+        {
+          "relativePath": "originals/stroud-alfred-190/01.pdf",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/190-alfred-190-the-book-of-dreams-qld.pdf",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/190-alfred-190-the-book-of-dreams-qld.pdf",
+          "retrievedUtc": "2026-11-19T08:06:07.750514+00:00",
+          "byteLength": 1896583,
+          "sha256": "0ba06f2489a28dba014d54b008324fe02958c5bbd96b21922940056f032a36be",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 595.2760009765625,
+              "heightPoints": 841.8900146484375,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 678
+            }
+          ]
+        },
+        {
+          "relativePath": "originals/stroud-alfred-190/02.jpg",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/images/alfred-190-classic-floor-plan-no-flyout-high-res-3.jpg",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/images/alfred-190-classic-floor-plan-no-flyout-high-res-3.jpg",
+          "retrievedUtc": "2026-11-19T08:06:10.896551+00:00",
+          "byteLength": 949342,
+          "sha256": "dd3bc6baba3f019e98a9b0b957e7cfd7db75b85adbfe5090466e9200287f3945",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 3107,
+          "heightPx": 1886,
+          "mode": "RGB"
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor",
+          "file": "originals/stroud-alfred-190/02.jpg",
+          "fileIndex": 1,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/stroud-alfred-190-ground.png",
+          "widthPx": 3107,
+          "heightPx": 1886,
+          "rasterSha256": "5e4d2f056ca6aeed0fd03c0d0445ec70e475b5d59a558faa87d490f33f59ea7a",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.076,
+                0.2030735455543359
+              ],
+              "p2Normalized": [
+                0.8733333333333333,
+                0.2030735455543359
+              ],
+              "lengthMetres": 20.99,
+              "evidenceText": "20,990 OVERALL mm, left wall to rightmost Bedroom 4 wall",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.8733333333333333,
+                0.2030735455543359
+              ],
+              "p2Normalized": [
+                0.8733333333333333,
+                0.9023051591657519
+              ],
+              "lengthMetres": 11.16,
+              "evidenceText": "11,160 OVERALL mm, garage top to main-suite rear wall",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "LAUNDRY",
+              "labelBoxNormalized": [
+                0.13066666666666665,
+                0.31833150384193193,
+                0.18933333333333333,
+                0.34796926454445665
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BATH",
+              "labelBoxNormalized": [
+                0.12733333333333333,
+                0.44017563117453345,
+                0.16266666666666665,
+                0.4698133918770582
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BED. 2",
+              "labelBoxNormalized": [
+                0.2886666666666667,
+                0.4149286498353458,
+                0.3313333333333333,
+                0.45993413830954993
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BED. 3",
+              "labelBoxNormalized": [
+                0.12533333333333332,
+                0.5598243688254665,
+                0.17466666666666666,
+                0.610318331503842
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "LIVING",
+              "labelBoxNormalized": [
+                0.26866666666666666,
+                0.47200878155872666,
+                0.316,
+                0.5181119648737651
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.4633333333333333,
+                0.27332601536772777,
+                0.5133333333333333,
+                0.300768386388584
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING",
+              "labelBoxNormalized": [
+                0.45066666666666666,
+                0.4127332601536773,
+                0.5006666666666667,
+                0.4566410537870472
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DOUBLE GARAGE",
+              "labelBoxNormalized": [
+                0.6186666666666667,
+                0.3699231613611416,
+                0.7173333333333334,
+                0.41931942919868276
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "ENTRY",
+              "labelBoxNormalized": [
+                0.6506666666666666,
+                0.6289791437980241,
+                0.6993333333333334,
+                0.6706915477497256
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "MASTER BEDROOM",
+              "labelBoxNormalized": [
+                0.534,
+                0.6805708013172338,
+                0.6386666666666667,
+                0.7299670691547749
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "WIR",
+              "labelBoxNormalized": [
+                0.6746666666666666,
+                0.7069154774972558,
+                0.7013333333333334,
+                0.7365532381997805
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "ENSUITE",
+              "labelBoxNormalized": [
+                0.6493333333333333,
+                0.8100987925356751,
+                0.6986666666666667,
+                0.8408342480790341
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BED. 4",
+              "labelBoxNormalized": [
+                0.7866666666666666,
+                0.6794731064763996,
+                0.8353333333333334,
+                0.7288693743139407
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "ALFRESCO",
+              "labelBoxNormalized": [
+                0.39466666666666667,
+                0.721185510428101,
+                0.466,
+                0.7694840834248079
+              ],
+              "spatialKind": "outdoor"
+            },
+            {
+              "name": "PORCH",
+              "labelBoxNormalized": [
+                0.78,
+                0.6180021953896817,
+                0.826,
+                0.6454445664105378
+              ],
+              "spatialKind": "outdoor"
+            }
+          ],
+          "caveats": [
+            "Four bedrooms in an irregular footprint. Metric dimensions and fixed furnishings printed in original. Living/dining/kitchen are open zones; bathroom toilet is in same room."
+          ],
+          "expectedNamedSpaceCount": 15,
+          "expectedEnclosedLabelledRoomCount": 8,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "expectedEnclosedRoomsRange": [
+            11,
+            17
+          ],
+          "topologyReviewReason": "Joinery/partition and doorless transition ambiguity: independent count range; do not score an exact topology count or silently treat every named zone as a room.",
+          "topologyGroups": [
+            [
+              "LIVING",
+              "DINING",
+              "KITCHEN",
+              "ENTRY"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "stroud-azalea-252",
+      "split": "development",
+      "publisher": "Stroud Homes",
+      "sourcePageUrl": "https://www.stroudhomes.com.au/home-builder-designs/azalea-252/",
+      "files": [
+        {
+          "relativePath": "originals/stroud-azalea-252/01.pdf",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/252-azalea-252-the-book-of-dreams-qld.pdf",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/252-azalea-252-the-book-of-dreams-qld.pdf",
+          "retrievedUtc": "2026-11-19T08:06:07.133824+00:00",
+          "byteLength": 4044661,
+          "sha256": "626d1588bfb14097fad55975b3f0780f7adc71058244757ba0f463b44c811d34",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 595.2760009765625,
+              "heightPoints": 841.8900146484375,
+              "embeddedImageCount": 6,
+              "textCharacterCount": 386
+            }
+          ]
+        },
+        {
+          "relativePath": "originals/stroud-azalea-252/02.jpg",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/images/azalea-252-classic-floor-plan-no-flyout-high-res-1.jpg",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/images/azalea-252-classic-floor-plan-no-flyout-high-res-1.jpg",
+          "retrievedUtc": "2026-11-19T08:06:10.621408+00:00",
+          "byteLength": 1582080,
+          "sha256": "d8ab42d5d4044a2a276fac0fab3603a81f9fd8481fd50ab7a640d11c92ae406b",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 2800,
+          "heightPx": 2600,
+          "mode": "RGB"
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor",
+          "file": "originals/stroud-azalea-252/02.jpg",
+          "fileIndex": 1,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.02,
+            0.014357501794687724,
+            0.9866666666666667,
+            0.5025125628140703
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/stroud-azalea-252-ground.png",
+          "widthPx": 2707,
+          "heightPx": 1270,
+          "rasterSha256": "b01dd694cf7b449acc016ac32e0ddefeb19939750569ce37d6ee27472035ae6e",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.04758620689655172,
+                0.13529411764705881
+              ],
+              "p2Normalized": [
+                0.9006896551724138,
+                0.13529411764705881
+              ],
+              "lengthMetres": 19.55,
+              "evidenceText": "19,550 OVERALL mm, far left line to porch far right",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.9006896551724138,
+                0.13529411764705881
+              ],
+              "p2Normalized": [
+                0.9006896551724138,
+                0.9176470588235294
+              ],
+              "lengthMetres": 8.39,
+              "evidenceText": "8,390 OVERALL mm, top house wall to garage bottom",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "FAMILY ROOM",
+              "labelBoxNormalized": [
+                0.24344827586206896,
+                0.17941176470588235,
+                0.34344827586206894,
+                0.24558823529411763
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "STUDY",
+              "labelBoxNormalized": [
+                0.5875862068965517,
+                0.2088235294117647,
+                0.636551724137931,
+                0.27647058823529413
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "GARDEN STORAGE",
+              "labelBoxNormalized": [
+                0.7103448275862069,
+                0.17058823529411765,
+                0.7786206896551724,
+                0.2411764705882353
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "ENTRY",
+              "labelBoxNormalized": [
+                0.6717241379310345,
+                0.2867647058823529,
+                0.7220689655172414,
+                0.32794117647058824
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "DOUBLE GARAGE",
+              "labelBoxNormalized": [
+                0.6351724137931034,
+                0.6073529411764705,
+                0.7489655172413793,
+                0.6676470588235294
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "PWD",
+              "labelBoxNormalized": [
+                0.42758620689655175,
+                0.5514705882352942,
+                0.4586206896551724,
+                0.5852941176470589
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "LAUNDRY",
+              "labelBoxNormalized": [
+                0.4806896551724138,
+                0.7073529411764706,
+                0.543448275862069,
+                0.7411764705882353
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "PANTRY",
+              "labelBoxNormalized": [
+                0.4068965517241379,
+                0.7073529411764706,
+                0.46482758620689657,
+                0.7411764705882353
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.2751724137931034,
+                0.7073529411764706,
+                0.33793103448275863,
+                0.7426470588235294
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING",
+              "labelBoxNormalized": [
+                0.1289655172413793,
+                0.7558823529411764,
+                0.17448275862068965,
+                0.8147058823529412
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "AL FRESCO",
+              "labelBoxNormalized": [
+                0.08620689655172414,
+                0.14411764705882352,
+                0.16689655172413792,
+                0.21911764705882353
+              ],
+              "spatialKind": "outdoor"
+            },
+            {
+              "name": "PORCH",
+              "labelBoxNormalized": [
+                0.8186206896551724,
+                0.25735294117647056,
+                0.8682758620689656,
+                0.29411764705882354
+              ],
+              "spatialKind": "outdoor"
+            }
+          ],
+          "caveats": [
+            "Two-storey plan: this crop contains ground floor only, no bedrooms. Stairs, dashed outline of floor above, laundry chute and exterior clothesline retained."
+          ],
+          "expectedNamedSpaceCount": 12,
+          "expectedEnclosedLabelledRoomCount": 4,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "expectedEnclosedRoomsRange": [
+            4,
+            7
+          ],
+          "topologyReviewReason": "Joinery/partition and doorless transition ambiguity: independent count range; do not score an exact topology count or silently treat every named zone as a room.",
+          "topologyGroups": [
+            [
+              "FAMILY ROOM",
+              "DINING",
+              "KITCHEN",
+              "STUDY",
+              "ENTRY"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "stroud-banksia-257",
+      "split": "development",
+      "publisher": "Stroud Homes",
+      "sourcePageUrl": "https://www.stroudhomes.com.au/home-builder-designs/banksia-257/",
+      "files": [
+        {
+          "relativePath": "originals/stroud-banksia-257/01.pdf",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/257-banksia-257-the-book-of-dreams-qld-2026.pdf",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/257-banksia-257-the-book-of-dreams-qld-2026.pdf",
+          "retrievedUtc": "2026-11-19T08:06:07.750514+00:00",
+          "byteLength": 1731307,
+          "sha256": "2b203aae046cdb337469d7164ee8f014cbfe18642ce8951ce1efc9850fb4dc61",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 595.2760009765625,
+              "heightPoints": 841.8900146484375,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 1150
+            }
+          ]
+        },
+        {
+          "relativePath": "originals/stroud-banksia-257/02.jpg",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/images/banksia-257-classic-ncc-floor-plan-high-res.jpg",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/images/banksia-257-classic-ncc-floor-plan-high-res.jpg",
+          "retrievedUtc": "2026-11-19T08:06:10.865782+00:00",
+          "byteLength": 857557,
+          "sha256": "7f5f2d58484741bc85ac7e90e691f3679cce8bfc2ad96decef349bfac2dab153",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 3700,
+          "heightPx": 2300,
+          "mode": "RGB"
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor",
+          "file": "originals/stroud-banksia-257/02.jpg",
+          "fileIndex": 1,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/stroud-banksia-257-ground.png",
+          "widthPx": 3700,
+          "heightPx": 2300,
+          "rasterSha256": "92f41cb28ae424134a6d539ca639fd616d40287eff6a9b26fed05f8465aba243",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.052,
+                0.17167381974248927
+              ],
+              "p2Normalized": [
+                0.902,
+                0.17167381974248927
+              ],
+              "lengthMetres": 26.62,
+              "evidenceText": "26,620 OVERALL mm, garage left to ensuite right",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.902,
+                0.17167381974248927
+              ],
+              "p2Normalized": [
+                0.902,
+                0.8948497854077253
+              ],
+              "lengthMetres": 14.09,
+              "evidenceText": "14,090 OVERALL mm, alfresco top to porch/Bedroom 2 rear",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "DOUBLE GARAGE",
+              "labelBoxNormalized": [
+                0.10666666666666667,
+                0.4796137339055794,
+                0.19866666666666666,
+                0.5160944206008584
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "LAUNDRY",
+              "labelBoxNormalized": [
+                0.258,
+                0.47639484978540775,
+                0.2753333333333333,
+                0.5622317596566524
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BATH",
+              "labelBoxNormalized": [
+                0.32666666666666666,
+                0.5075107296137339,
+                0.3566666666666667,
+                0.5321888412017167
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "WC",
+              "labelBoxNormalized": [
+                0.37733333333333335,
+                0.47854077253218885,
+                0.396,
+                0.5021459227467812
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BUTLER'S PANTRY",
+              "labelBoxNormalized": [
+                0.428,
+                0.4281115879828326,
+                0.4553333333333333,
+                0.5
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.4886666666666667,
+                0.5901287553648069,
+                0.536,
+                0.6115879828326181
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING",
+              "labelBoxNormalized": [
+                0.5653333333333334,
+                0.3626609442060086,
+                0.6026666666666667,
+                0.3969957081545064
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "FAMILY",
+              "labelBoxNormalized": [
+                0.6653333333333333,
+                0.3626609442060086,
+                0.7046666666666667,
+                0.3969957081545064
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "MASTER BEDROOM",
+              "labelBoxNormalized": [
+                0.754,
+                0.4281115879828326,
+                0.8526666666666667,
+                0.4624463519313305
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "WIR",
+              "labelBoxNormalized": [
+                0.7626666666666667,
+                0.7221030042918455,
+                0.7846666666666666,
+                0.7457081545064378
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "ENSUITE",
+              "labelBoxNormalized": [
+                0.8266666666666667,
+                0.73068669527897,
+                0.874,
+                0.7532188841201717
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "MEDIA",
+              "labelBoxNormalized": [
+                0.6313333333333333,
+                0.8068669527896996,
+                0.6686666666666666,
+                0.8433476394849786
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "ENTRY",
+              "labelBoxNormalized": [
+                0.574,
+                0.6952789699570815,
+                0.612,
+                0.7339055793991416
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "BED 2",
+              "labelBoxNormalized": [
+                0.4726666666666667,
+                0.8015021459227468,
+                0.508,
+                0.8401287553648069
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BED. 3",
+              "labelBoxNormalized": [
+                0.37266666666666665,
+                0.76931330472103,
+                0.4073333333333333,
+                0.8068669527896996
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BED. 4",
+              "labelBoxNormalized": [
+                0.29,
+                0.76931330472103,
+                0.32866666666666666,
+                0.8068669527896996
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "ALFRESCO",
+              "labelBoxNormalized": [
+                0.6886666666666666,
+                0.27896995708154504,
+                0.7533333333333333,
+                0.3197424892703863
+              ],
+              "spatialKind": "outdoor"
+            },
+            {
+              "name": "PATIO",
+              "labelBoxNormalized": [
+                0.7933333333333333,
+                0.34549356223175964,
+                0.8313333333333334,
+                0.38090128755364805
+              ],
+              "spatialKind": "outdoor"
+            },
+            {
+              "name": "PORCH",
+              "labelBoxNormalized": [
+                0.5726666666666667,
+                0.8272532188841202,
+                0.6113333333333333,
+                0.8648068669527897
+              ],
+              "spatialKind": "outdoor"
+            }
+          ],
+          "caveats": [
+            "Dimensions are the CLASSIC image version actually frozen here; page marketing summary may differ by facade. Four bedrooms; built-in robes are storage. Broad open kitchen/dining/family area."
+          ],
+          "expectedNamedSpaceCount": 19,
+          "expectedEnclosedLabelledRoomCount": 11,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "expectedEnclosedRoomsRange": [
+            12,
+            18
+          ],
+          "topologyReviewReason": "Joinery/partition and doorless transition ambiguity: independent count range; do not score an exact topology count or silently treat every named zone as a room.",
+          "topologyGroups": [
+            [
+              "KITCHEN",
+              "DINING",
+              "FAMILY"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "stroud-studio-two-50",
+      "split": "development",
+      "publisher": "Stroud Homes",
+      "sourcePageUrl": "https://www.stroudhomes.com.au/home-builder-designs/studio-two-50/",
+      "files": [
+        {
+          "relativePath": "originals/stroud-studio-two-50/01.pdf",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/50-studio-two-50-the-book-of-dreams-qld.pdf",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/pdfs/50-studio-two-50-the-book-of-dreams-qld.pdf",
+          "retrievedUtc": "2026-11-19T08:06:09.726185+00:00",
+          "byteLength": 2604648,
+          "sha256": "58d416317368e1fbacdb37e4a67ff49eaa6e13f39460e7f1d970ce1770f07bc5",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 595.2760009765625,
+              "heightPoints": 841.8900146484375,
+              "embeddedImageCount": 3,
+              "textCharacterCount": 215
+            }
+          ]
+        },
+        {
+          "relativePath": "originals/stroud-studio-two-50/02.jpg",
+          "sourceUrl": "https://portalapi.stroudhomes.com.au/media/images/studio-two-50-classic-ncc-floor-plan-high-res.jpg",
+          "resolvedUrl": "https://portalapi.stroudhomes.com.au/media/images/studio-two-50-classic-ncc-floor-plan-high-res.jpg",
+          "retrievedUtc": "2026-11-19T08:06:11.980543+00:00",
+          "byteLength": 746524,
+          "sha256": "1e4e75a612fb529f1701fac38b035e6e740a8906658df9b23c986fe3e063009e",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 2265,
+          "heightPx": 3026,
+          "mode": "RGB"
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Studio ground floor",
+          "file": "originals/stroud-studio-two-50/02.jpg",
+          "fileIndex": 1,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.1157613535173642,
+            0.06333333333333334,
+            0.9349955476402493,
+            0.9333333333333333
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/stroud-studio-two-50-ground.png",
+          "widthPx": 1856,
+          "heightPx": 2632,
+          "rasterSha256": "35b3d4a2c12766469c9a8757b001d02a53a669f6d944381788ab650cf4f00e6f",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.19130434782608696,
+                0.16398467432950192
+              ],
+              "p2Normalized": [
+                0.9173913043478261,
+                0.16398467432950192
+              ],
+              "lengthMetres": 5.71,
+              "evidenceText": "5,710 OVERALL mm, exterior width",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.19130434782608696,
+                0.16398467432950192
+              ],
+              "p2Normalized": [
+                0.19130434782608696,
+                0.9501915708812261
+              ],
+              "lengthMetres": 8.755,
+              "evidenceText": "8,755 OVERALL mm, exterior depth including alfresco",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "MASTER BEDROOM",
+              "labelBoxNormalized": [
+                0.5293478260869565,
+                0.1946360153256705,
+                0.8217391304347826,
+                0.2421455938697318
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "BATH",
+              "labelBoxNormalized": [
+                0.3293478260869565,
+                0.3302681992337165,
+                0.42391304347826086,
+                0.35325670498084294
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.32608695652173914,
+                0.6168582375478927,
+                0.47608695652173916,
+                0.6743295019157088
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "LIVING",
+              "labelBoxNormalized": [
+                0.5521739130434783,
+                0.6628352490421456,
+                0.7010869565217391,
+                0.7149425287356321
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "ALFRESCO",
+              "labelBoxNormalized": [
+                0.4945652173913043,
+                0.8773946360153256,
+                0.6706521739130434,
+                0.9356321839080459
+              ],
+              "spatialKind": "outdoor"
+            }
+          ],
+          "caveats": [
+            "Small studio: bedroom is divided by feature timber slats, not an enclosed conventional bedroom; kitchen and living are open. Alfresco included in depth dimension."
+          ],
+          "expectedNamedSpaceCount": 5,
+          "expectedEnclosedLabelledRoomCount": 1,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": 2,
+          "topologyGroups": [
+            [
+              "MASTER BEDROOM",
+              "KITCHEN",
+              "LIVING"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "redrow-kensington",
+      "split": "development",
+      "publisher": "Redrow",
+      "sourcePageUrl": "https://www.redrow.co.uk/collections/heritage/four-bedroom-homes/the-kensington/",
+      "files": [
+        {
+          "relativePath": "originals/redrow-kensington/01.pdf",
+          "sourceUrl": "https://www.redrow.co.uk/-/media/redrow/group/collections/heritage-collection/four-bedroom-homes/the-kensington/redrow---the-kensington-end-floor-plan---f-series---eco-now.pdf",
+          "resolvedUrl": "https://www.redrow.co.uk/-/media/redrow/group/collections/heritage-collection/four-bedroom-homes/the-kensington/redrow---the-kensington-end-floor-plan---f-series---eco-now.pdf",
+          "retrievedUtc": "2026-11-19T08:06:11.296756+00:00",
+          "byteLength": 289820,
+          "sha256": "07a8e3cdd2b7a9d370d02953aea2b112a86d307187ee711100b6cea6dfc15302",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 1920.0,
+              "heightPoints": 1080.0,
+              "embeddedImageCount": 3,
+              "textCharacterCount": 1697
+            }
+          ]
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor cutaway",
+          "file": "originals/redrow-kensington/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.03611111111111111,
+            0.10858835143139191,
+            0.2388888888888889,
+            0.7897334649555775
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/redrow-kensington-ground.png",
+          "widthPx": 1168,
+          "heightPx": 2208,
+          "rasterSha256": "7be786e0a21cbbffb7b0348c9919941a6020ba1521c8c2d070a5537fbc495823",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.1232876712328767,
+                0.22318840579710145
+              ],
+              "p2Normalized": [
+                0.9041095890410958,
+                0.22318840579710145
+              ],
+              "lengthMetres": 5.06,
+              "evidenceText": "Kitchen/Dining 5.06 x 3.67 m, white horizontal arrows",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.5342465753424658,
+                0.057971014492753624
+              ],
+              "p2Normalized": [
+                0.5342465753424658,
+                0.35797101449275365
+              ],
+              "lengthMetres": 3.67,
+              "evidenceText": "Kitchen/Dining 5.06 x 3.67 m, white vertical arrows",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "Kitchen/Dining",
+              "labelBoxNormalized": [
+                0.673972602739726,
+                0.21304347826086956,
+                0.7479452054794521,
+                0.25217391304347825
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Cloaks",
+              "labelBoxNormalized": [
+                0.7890410958904109,
+                0.4956521739130435,
+                0.8602739726027397,
+                0.5347826086956522
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Garage",
+              "labelBoxNormalized": [
+                0.29863013698630136,
+                0.6420289855072464,
+                0.3726027397260274,
+                0.6811594202898551
+              ],
+              "spatialKind": "room"
+            }
+          ],
+          "caveats": [
+            "Furnished 3D cutaway with numeric markers: room names and dimensions are in separate printed legend outside floor crop. Arrows identify approximate measured spans; perspective/illustrative rendering can require review."
+          ],
+          "expectedNamedSpaceCount": 3,
+          "expectedEnclosedLabelledRoomCount": 3,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "topologyReviewReason": "Stylized 3D cutaway: exact wall-centerline region count is not independently reliable from this projection.",
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "redrow-highgate",
+      "split": "development",
+      "publisher": "Redrow",
+      "sourcePageUrl": "https://www.redrow.co.uk/collections/heritage/five-bedroom-homes/the-highgate/",
+      "files": [
+        {
+          "relativePath": "originals/redrow-highgate/01.pdf",
+          "sourceUrl": "https://www.redrow.co.uk/-/media/redrow/group/collections/heritage-collection/five-bedroom-homes/the-highgate/redrow---the-highgate-floor-plan---g-series---eco-electric.pdf",
+          "resolvedUrl": "https://www.redrow.co.uk/-/media/redrow/group/collections/heritage-collection/five-bedroom-homes/the-highgate/redrow---the-highgate-floor-plan---g-series---eco-electric.pdf",
+          "retrievedUtc": "2026-11-19T08:06:11.043801+00:00",
+          "byteLength": 232084,
+          "sha256": "f5debe87b165d422176ced8d7d9d59821d6fb5826c98f4dc09a48094cdaf1877",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 1920.0,
+              "heightPoints": 1080.0,
+              "embeddedImageCount": 3,
+              "textCharacterCount": 1984
+            }
+          ]
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor cutaway",
+          "file": "originals/redrow-highgate/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.08888888888888889,
+            0.4165844027640671,
+            0.3477777777777778,
+            0.8440276406712734
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/redrow-highgate-ground.png",
+          "widthPx": 1492,
+          "heightPx": 1386,
+          "rasterSha256": "9f65d2f75f65d896f2f48618c740f40f262d47c617a93fd57ba38ea176295643",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.07510729613733906,
+                0.6420323325635104
+              ],
+              "p2Normalized": [
+                0.41416309012875535,
+                0.6420323325635104
+              ],
+              "lengthMetres": 3.62,
+              "evidenceText": "Lounge 5.03 x 3.62 m, white horizontal arrows",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.24678111587982832,
+                0.4341801385681293
+              ],
+              "p2Normalized": [
+                0.24678111587982832,
+                0.9122401847575058
+              ],
+              "lengthMetres": 5.03,
+              "evidenceText": "Lounge 5.03 x 3.62 m, white vertical arrows",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "Lounge",
+              "labelBoxNormalized": [
+                0.2446351931330472,
+                0.7066974595842956,
+                0.2982832618025751,
+                0.766743648960739
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Family",
+              "labelBoxNormalized": [
+                0.7103004291845494,
+                0.6120092378752887,
+                0.7703862660944206,
+                0.674364896073903
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "Kitchen",
+              "labelBoxNormalized": [
+                0.7446351931330472,
+                0.20785219399538107,
+                0.8004291845493562,
+                0.27251732101616627
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "Dining",
+              "labelBoxNormalized": [
+                0.3948497854077253,
+                0.23094688221709006,
+                0.45064377682403434,
+                0.2909930715935335
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "Utility",
+              "labelBoxNormalized": [
+                0.13948497854077252,
+                0.16166281755196305,
+                0.19527896995708155,
+                0.22170900692840648
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Cloaks",
+              "labelBoxNormalized": [
+                0.13948497854077252,
+                0.3187066974595843,
+                0.19527896995708155,
+                0.3833718244803695
+              ],
+              "spatialKind": "room"
+            }
+          ],
+          "caveats": [
+            "Furnished 3D cutaway with numeric markers: room names and dimensions are in separate printed legend outside floor crop. Arrows identify approximate measured spans; perspective/illustrative rendering can require review."
+          ],
+          "expectedNamedSpaceCount": 6,
+          "expectedEnclosedLabelledRoomCount": 3,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "topologyReviewReason": "Stylized 3D cutaway: exact wall-centerline region count is not independently reliable from this projection.",
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "redrow-lincoln3",
+      "split": "development",
+      "publisher": "Redrow",
+      "sourcePageUrl": "https://www.redrow.co.uk/collections/heritage/three-bedroom-homes/the-lincoln-3/",
+      "files": [
+        {
+          "relativePath": "originals/redrow-lincoln3/01.pdf",
+          "sourceUrl": "https://www.redrow.co.uk/-/media/redrow/group/collections/heritage-collection/three-bedroom-homes/the-lincoln-3/redrow---the-lincoln-3-semi-floor-plan---g-series---eco-electric.pdf",
+          "resolvedUrl": "https://www.redrow.co.uk/-/media/redrow/group/collections/heritage-collection/three-bedroom-homes/the-lincoln-3/redrow---the-lincoln-3-semi-floor-plan---g-series---eco-electric.pdf",
+          "retrievedUtc": "2026-11-19T08:06:12.191720+00:00",
+          "byteLength": 258686,
+          "sha256": "2c20485e7a7d811c82063ddc8feade12f51f7d20eb2dc8f6d1e1cdd03dca3f5d",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 1920.0,
+              "heightPoints": 1080.0,
+              "embeddedImageCount": 3,
+              "textCharacterCount": 1601
+            }
+          ]
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor cutaway",
+          "file": "originals/redrow-lincoln3/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.030555555555555555,
+            0.21224086870681144,
+            0.2388888888888889,
+            0.7601184600197434
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/redrow-lincoln3-ground.png",
+          "widthPx": 1200,
+          "heightPx": 1776,
+          "rasterSha256": "886b60cdfddf15b46ea04ae65fd2161fd731a975383e998ea2c2799b097e3497",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.448,
+                0.6630630630630631
+              ],
+              "p2Normalized": [
+                0.9146666666666666,
+                0.6630630630630631
+              ],
+              "lengthMetres": 3.23,
+              "evidenceText": "Lounge 4.58 x 3.23 m, horizontal white arrows",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.6586666666666666,
+                0.44504504504504505
+              ],
+              "p2Normalized": [
+                0.6586666666666666,
+                0.8918918918918919
+              ],
+              "lengthMetres": 4.58,
+              "evidenceText": "Lounge 4.58 x 3.23 m, vertical white arrows",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "Kitchen/Dining",
+              "labelBoxNormalized": [
+                0.272,
+                0.23783783783783785,
+                0.3413333333333333,
+                0.28468468468468466
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Lounge",
+              "labelBoxNormalized": [
+                0.624,
+                0.7009009009009008,
+                0.6933333333333334,
+                0.7477477477477478
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Cloaks",
+              "labelBoxNormalized": [
+                0.13866666666666666,
+                0.7783783783783784,
+                0.208,
+                0.8252252252252252
+              ],
+              "spatialKind": "room"
+            }
+          ],
+          "caveats": [
+            "Furnished 3D cutaway with numeric markers: room names and dimensions are in separate printed legend outside floor crop. Arrows identify approximate measured spans; perspective/illustrative rendering can require review."
+          ],
+          "expectedNamedSpaceCount": 3,
+          "expectedEnclosedLabelledRoomCount": 3,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "topologyReviewReason": "Stylized 3D cutaway: exact wall-centerline region count is not independently reliable from this projection.",
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "dwh-wilford",
+      "split": "development",
+      "publisher": "David Wilson Homes",
+      "sourcePageUrl": "https://www.dwh.co.uk/range/the-wilford/",
+      "files": [
+        {
+          "relativePath": "originals/dwh-wilford/01.jpg",
+          "sourceUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/wilford-group-standard-ground-floor.jpg",
+          "resolvedUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/wilford-group-standard-ground-floor.jpg",
+          "retrievedUtc": "2026-11-19T08:06:12.586756+00:00",
+          "byteLength": 84942,
+          "sha256": "877a6dd62032c7f2ddb8929c6100190254f39d0098878052531a69ac92cfd3c8",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "mode": "RGB"
+        },
+        {
+          "relativePath": "originals/dwh-wilford/02.jpg",
+          "sourceUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/wilford-group-standard-first-floor.jpg",
+          "resolvedUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/wilford-group-standard-first-floor.jpg",
+          "retrievedUtc": "2026-11-19T08:06:14.367634+00:00",
+          "byteLength": 67896,
+          "sha256": "27651bec5914339a7efe12b6733f2361e8699fa5b3978c79160aab9896cd6188",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "mode": "RGB"
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor",
+          "file": "originals/dwh-wilford/01.jpg",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/dwh-wilford-ground.png",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "rasterSha256": "a390db7196e10d754a17dfb500f90e14b205b1991dd1f5043db4c3e47f3d2b4b",
+          "calibrationSpans": [],
+          "rooms": [
+            {
+              "name": "LOUNGE",
+              "labelBoxNormalized": [
+                0.45703125,
+                0.2265625,
+                0.580078125,
+                0.2578125
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING",
+              "labelBoxNormalized": [
+                0.5908203125,
+                0.4609375,
+                0.6923828125,
+                0.49609375
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "ST",
+              "labelBoxNormalized": [
+                0.3369140625,
+                0.453125,
+                0.380859375,
+                0.4873046875
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "HALL",
+              "labelBoxNormalized": [
+                0.431640625,
+                0.68359375,
+                0.5048828125,
+                0.716796875
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "WC",
+              "labelBoxNormalized": [
+                0.33203125,
+                0.7841796875,
+                0.3837890625,
+                0.8173828125
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.533203125,
+                0.767578125,
+                0.62890625,
+                0.8017578125
+              ],
+              "spatialKind": "room"
+            }
+          ],
+          "caveats": [
+            "Publisher JPEG contains room labels and dimension-location triangles but NO numeric dimensions. Do not infer scale from furniture or fetch dimensions from an unmatched development/version. Correct outcome is explicit user calibration/review."
+          ],
+          "expectedNamedSpaceCount": 6,
+          "expectedEnclosedLabelledRoomCount": 2,
+          "expectedScaleReview": true,
+          "expectedEnclosedRooms": 5,
+          "topologyGroups": [
+            [
+              "LOUNGE",
+              "DINING"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        },
+        {
+          "id": "first",
+          "name": "First floor",
+          "file": "originals/dwh-wilford/02.jpg",
+          "fileIndex": 1,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/dwh-wilford-first.png",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "rasterSha256": "027bb2d75df0be8629645e4ce45d830568f62bfbd9be4339020d03af13246d7c",
+          "calibrationSpans": [],
+          "rooms": [
+            {
+              "name": "BED 1",
+              "labelBoxNormalized": [
+                0.5546875,
+                0.2119140625,
+                0.6533203125,
+                0.25
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "LANDING",
+              "labelBoxNormalized": [
+                0.39453125,
+                0.416015625,
+                0.533203125,
+                0.4541015625
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "BATH",
+              "labelBoxNormalized": [
+                0.576171875,
+                0.5087890625,
+                0.6669921875,
+                0.546875
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BH ST",
+              "labelBoxNormalized": [
+                0.302734375,
+                0.65625,
+                0.3984375,
+                0.6962890625
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "BED 2",
+              "labelBoxNormalized": [
+                0.548828125,
+                0.775390625,
+                0.6484375,
+                0.8154296875
+              ],
+              "spatialKind": "room"
+            }
+          ],
+          "caveats": [
+            "Same-house separate original first-floor JPEG. Two bedrooms; no numeric scale values present in either original."
+          ],
+          "expectedNamedSpaceCount": 5,
+          "expectedEnclosedLabelledRoomCount": 3,
+          "expectedScaleReview": true,
+          "expectedEnclosedRooms": 5,
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "dwh-hollinwood",
+      "split": "development",
+      "publisher": "David Wilson Homes",
+      "sourcePageUrl": "https://www.dwh.co.uk/range/the-hollinwood/",
+      "files": [
+        {
+          "relativePath": "originals/dwh-hollinwood/01.jpg",
+          "sourceUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/hollinwood-group-standard-ground-floor.jpg",
+          "resolvedUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/hollinwood-group-standard-ground-floor.jpg",
+          "retrievedUtc": "2026-11-19T08:06:12.561090+00:00",
+          "byteLength": 95269,
+          "sha256": "8cd2af4ee1e3ca92ce41ee4e9971906228901af9958c0f6b3a914a4efef4154f",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "mode": "RGB"
+        },
+        {
+          "relativePath": "originals/dwh-hollinwood/02.jpg",
+          "sourceUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/hollinwood-group-standard-first-floor.jpg",
+          "resolvedUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/hollinwood-group-standard-first-floor.jpg",
+          "retrievedUtc": "2026-11-19T08:06:12.688905+00:00",
+          "byteLength": 84495,
+          "sha256": "5c34b5503cfb1d1d2e7656d94f80b2b6fe69b7f4e535dc20769e823f3208aa8b",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "mode": "RGB"
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor",
+          "file": "originals/dwh-hollinwood/01.jpg",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/dwh-hollinwood-ground.png",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "rasterSha256": "67a3147948383ed1ec584dc60fb71cf842f289c7f4e651409447d882fcb6aed9",
+          "calibrationSpans": [],
+          "rooms": [
+            {
+              "name": "LOUNGE",
+              "labelBoxNormalized": [
+                0.15234375,
+                0.4521484375,
+                0.259765625,
+                0.4794921875
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "UTILITY",
+              "labelBoxNormalized": [
+                0.419921875,
+                0.2666015625,
+                0.5078125,
+                0.294921875
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "ST",
+              "labelBoxNormalized": [
+                0.4296875,
+                0.427734375,
+                0.466796875,
+                0.455078125
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.6103515625,
+                0.2744140625,
+                0.724609375,
+                0.3017578125
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING",
+              "labelBoxNormalized": [
+                0.6474609375,
+                0.5439453125,
+                0.7373046875,
+                0.5712890625
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "FAMILY",
+              "labelBoxNormalized": [
+                0.798828125,
+                0.55859375,
+                0.890625,
+                0.583984375
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "WC",
+              "labelBoxNormalized": [
+                0.4951171875,
+                0.541015625,
+                0.541015625,
+                0.5703125
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "HALL",
+              "labelBoxNormalized": [
+                0.421875,
+                0.658203125,
+                0.4892578125,
+                0.6875
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "ST",
+              "labelBoxNormalized": [
+                0.34765625,
+                0.74609375,
+                0.390625,
+                0.7783203125
+              ],
+              "spatialKind": "storage"
+            }
+          ],
+          "caveats": [
+            "Publisher JPEG contains room labels and dimension-location triangles but NO numeric dimensions. Do not infer scale from furniture or fetch dimensions from an unmatched development/version. Correct outcome is explicit user calibration/review."
+          ],
+          "expectedNamedSpaceCount": 9,
+          "expectedEnclosedLabelledRoomCount": 3,
+          "expectedScaleReview": true,
+          "expectedEnclosedRooms": 7,
+          "topologyGroups": [
+            [
+              "KITCHEN",
+              "DINING",
+              "FAMILY"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "dwh-holden",
+      "split": "development",
+      "publisher": "David Wilson Homes",
+      "sourcePageUrl": "https://www.dwh.co.uk/range/the-holden/",
+      "files": [
+        {
+          "relativePath": "originals/dwh-holden/01.jpg",
+          "sourceUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/holden-group-standard-ground-floor.jpg",
+          "resolvedUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/holden-group-standard-ground-floor.jpg",
+          "retrievedUtc": "2026-11-19T08:06:15.206677+00:00",
+          "byteLength": 95991,
+          "sha256": "73afcd0abc9a264d6591c004d658c17d6fb0fc5a767a1b28d64277673934176b",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "mode": "RGB"
+        },
+        {
+          "relativePath": "originals/dwh-holden/02.jpg",
+          "sourceUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/holden-group-standard-first-floor.jpg",
+          "resolvedUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/holden-group-standard-first-floor.jpg",
+          "retrievedUtc": "2026-11-19T08:06:18.830077+00:00",
+          "byteLength": 83201,
+          "sha256": "fb4b3cc9ad86c3e39f0ed233b19554014f34178339379297a65ce8c9b720ed0b",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "mode": "RGB"
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor",
+          "file": "originals/dwh-holden/01.jpg",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/dwh-holden-ground.png",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "rasterSha256": "46a6b967bedbdb24578cbb62f8e4305c4e31ca27605f0b76b41cce0068c61019",
+          "calibrationSpans": [],
+          "rooms": [
+            {
+              "name": "LOUNGE",
+              "labelBoxNormalized": [
+                0.263671875,
+                0.7119140625,
+                0.33984375,
+                0.732421875
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "STUDY",
+              "labelBoxNormalized": [
+                0.6689453125,
+                0.734375,
+                0.73046875,
+                0.7568359375
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "HALL",
+              "labelBoxNormalized": [
+                0.53125,
+                0.7109375,
+                0.5771484375,
+                0.7333984375
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "ST",
+              "labelBoxNormalized": [
+                0.7548828125,
+                0.5625,
+                0.7861328125,
+                0.5869140625
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "WC",
+              "labelBoxNormalized": [
+                0.701171875,
+                0.47265625,
+                0.734375,
+                0.49609375
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "UTILITY",
+              "labelBoxNormalized": [
+                0.7080078125,
+                0.3642578125,
+                0.7783203125,
+                0.3857421875
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.26171875,
+                0.2998046875,
+                0.3408203125,
+                0.3232421875
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING",
+              "labelBoxNormalized": [
+                0.4765625,
+                0.2353515625,
+                0.5400390625,
+                0.2587890625
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "FAMILY",
+              "labelBoxNormalized": [
+                0.583984375,
+                0.30859375,
+                0.6474609375,
+                0.330078125
+              ],
+              "spatialKind": "open-zone"
+            }
+          ],
+          "caveats": [
+            "Publisher JPEG contains room labels and dimension-location triangles but NO numeric dimensions. Do not infer scale from furniture or fetch dimensions from an unmatched development/version. Correct outcome is explicit user calibration/review."
+          ],
+          "expectedNamedSpaceCount": 9,
+          "expectedEnclosedLabelledRoomCount": 4,
+          "expectedScaleReview": true,
+          "expectedEnclosedRooms": 7,
+          "topologyGroups": [
+            [
+              "KITCHEN",
+              "DINING",
+              "FAMILY"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "dwh-avondale",
+      "split": "development",
+      "publisher": "David Wilson Homes",
+      "sourcePageUrl": "https://www.dwh.co.uk/range/the-avondale/",
+      "files": [
+        {
+          "relativePath": "originals/dwh-avondale/01.jpg",
+          "sourceUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/avondale-group-standard-ground-floor.jpg",
+          "resolvedUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/avondale-group-standard-ground-floor.jpg",
+          "retrievedUtc": "2026-11-19T08:06:15.208188+00:00",
+          "byteLength": 104581,
+          "sha256": "fa47fd83f06a3ccb34a158e0d435b7441c423a13d3bc47a1b05034e038d38348",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "mode": "RGB"
+        },
+        {
+          "relativePath": "originals/dwh-avondale/02.jpg",
+          "sourceUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/avondale-group-standard-first-floor.jpg",
+          "resolvedUrl": "https://www.dwh.co.uk/-/media/group/david-wilson-homes/dwh-range/january-2023-updates/avondale-group-standard-first-floor.jpg",
+          "retrievedUtc": "2026-11-19T08:06:19.381364+00:00",
+          "byteLength": 86700,
+          "sha256": "ffbf10edc30aab192f4d6e2fc8cb5c0920f2ebcdcbfbc40f7991ba749e8c33ce",
+          "contentType": "image/jpeg",
+          "format": "jpg",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "mode": "RGB"
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor",
+          "file": "originals/dwh-avondale/01.jpg",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/dwh-avondale-ground.png",
+          "widthPx": 1024,
+          "heightPx": 1024,
+          "rasterSha256": "b5dc9d659d9f4e577305b4f00d2844dde9ebe112a37cf608f864951780d2951c",
+          "calibrationSpans": [],
+          "rooms": [
+            {
+              "name": "LOUNGE",
+              "labelBoxNormalized": [
+                0.224609375,
+                0.287109375,
+                0.328125,
+                0.3173828125
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "UTILITY",
+              "labelBoxNormalized": [
+                0.48828125,
+                0.4306640625,
+                0.580078125,
+                0.4609375
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BREAKFAST",
+              "labelBoxNormalized": [
+                0.6220703125,
+                0.4423828125,
+                0.7587890625,
+                0.4736328125
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.6962890625,
+                0.5556640625,
+                0.8017578125,
+                0.5849609375
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING",
+              "labelBoxNormalized": [
+                0.6884765625,
+                0.75390625,
+                0.7783203125,
+                0.78515625
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "HALL",
+              "labelBoxNormalized": [
+                0.453125,
+                0.75390625,
+                0.517578125,
+                0.7861328125
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "STUDY",
+              "labelBoxNormalized": [
+                0.19140625,
+                0.7548828125,
+                0.2724609375,
+                0.787109375
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "WC",
+              "labelBoxNormalized": [
+                0.1494140625,
+                0.59375,
+                0.1953125,
+                0.625
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "ST",
+              "labelBoxNormalized": [
+                0.240234375,
+                0.5078125,
+                0.2744140625,
+                0.5380859375
+              ],
+              "spatialKind": "storage"
+            }
+          ],
+          "caveats": [
+            "Publisher JPEG contains room labels and dimension-location triangles but NO numeric dimensions. Do not infer scale from furniture or fetch dimensions from an unmatched development/version. Correct outcome is explicit user calibration/review."
+          ],
+          "expectedNamedSpaceCount": 9,
+          "expectedEnclosedLabelledRoomCount": 4,
+          "expectedScaleReview": true,
+          "expectedEnclosedRooms": 7,
+          "topologyGroups": [
+            [
+              "BREAKFAST",
+              "KITCHEN",
+              "DINING"
+            ]
+          ],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "sonoma-sample",
+      "split": "development",
+      "publisher": "Permit Sonoma / County of Sonoma",
+      "sourcePageUrl": "https://permitsonoma.org/Microsites/Permit%20Sonoma/Documents/Instructions%20and%20Forms/_BPC%20Building%20Plan%20Check/BPC-022-Sample-House-Plans.pdf",
+      "files": [
+        {
+          "relativePath": "originals/sonoma-sample/01.pdf",
+          "sourceUrl": "https://permitsonoma.org/Microsites/Permit%20Sonoma/Documents/Instructions%20and%20Forms/_BPC%20Building%20Plan%20Check/BPC-022-Sample-House-Plans.pdf",
+          "resolvedUrl": "https://permitsonoma.org/Microsites/Permit%20Sonoma/Documents/Instructions%20and%20Forms/_BPC%20Building%20Plan%20Check/BPC-022-Sample-House-Plans.pdf",
+          "retrievedUtc": "2026-11-19T08:08:32.692427+00:00",
+          "byteLength": 1160144,
+          "sha256": "d03b8cd1babaf88fc1629e6a248c0f52b7adccb7bb6e3f347fb7a79fbdd650de",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 4,
+              "textCharacterCount": 586
+            },
+            {
+              "index": 1,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 3,
+              "textCharacterCount": 145
+            },
+            {
+              "index": 2,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 3,
+              "textCharacterCount": 147
+            },
+            {
+              "index": 3,
+              "widthPoints": 612.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 3,
+              "textCharacterCount": 149
+            }
+          ]
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Permit example ground floor",
+          "file": "originals/sonoma-sample/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.12527233115468409,
+            0.18097643097643099,
+            0.8769063180827886,
+            0.7154882154882155
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/sonoma-sample-ground.png",
+          "widthPx": 1380,
+          "heightPx": 1270,
+          "rasterSha256": "bfbda1fa58182eff7561526c6614729cb54f4942d2624b20d9814b48df996dce",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.17681159420289855,
+                0.29606299212598425
+              ],
+              "p2Normalized": [
+                0.8405797101449275,
+                0.29606299212598425
+              ],
+              "lengthMetres": 14.6304,
+              "evidenceText": "48 ft 0 in overall top dimension",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.8405797101449275,
+                0.29606299212598425
+              ],
+              "p2Normalized": [
+                0.8405797101449275,
+                0.8362204724409449
+              ],
+              "lengthMetres": 10.9728,
+              "evidenceText": "36 ft 0 in overall right depth dimension, garage included",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "BEDROOM #2",
+              "labelBoxNormalized": [
+                0.3144927536231884,
+                0.2283464566929134,
+                0.42028985507246375,
+                0.26456692913385826
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BEDROOM #1",
+              "labelBoxNormalized": [
+                0.21884057971014492,
+                0.552755905511811,
+                0.32028985507246377,
+                0.5874015748031496
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "WALK IN CLOSET",
+              "labelBoxNormalized": [
+                0.20579710144927535,
+                0.31338582677165355,
+                0.2782608695652174,
+                0.36220472440944884
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "ENTRY",
+              "labelBoxNormalized": [
+                0.36231884057971014,
+                0.510236220472441,
+                0.42318840579710143,
+                0.5417322834645669
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "LIVING ROOM",
+              "labelBoxNormalized": [
+                0.5014492753623189,
+                0.4440944881889764,
+                0.6043478260869565,
+                0.47401574803149604
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.6971014492753623,
+                0.42362204724409447,
+                0.7681159420289855,
+                0.45511811023622045
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "GARAGE",
+              "labelBoxNormalized": [
+                0.717391304347826,
+                0.7181102362204724,
+                0.7811594202898551,
+                0.7480314960629921
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "DECK",
+              "labelBoxNormalized": [
+                0.6115942028985507,
+                0.2078740157480315,
+                0.6594202898550725,
+                0.24251968503937008
+              ],
+              "spatialKind": "outdoor"
+            }
+          ],
+          "caveats": [
+            "Scan/image-based 4-page county sample. Unlabelled bathroom is a physical enclosed room; not counted as a matched text label. Source was published by Permit Sonoma; blocked Lake County copy was not substituted or counted."
+          ],
+          "expectedNamedSpaceCount": 8,
+          "expectedEnclosedLabelledRoomCount": 5,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "expectedEnclosedRoomsRange": [
+            6,
+            8
+          ],
+          "topologyReviewReason": "Joinery/partition and doorless transition ambiguity: independent count range; do not score an exact topology count or silently treat every named zone as a room.",
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "transforming-architecture-cd",
+      "split": "development",
+      "publisher": "Transforming Architecture",
+      "sourcePageUrl": "https://transformingarchitecture.com/wp-content/uploads/2022/10/CD-Sample.pdf",
+      "files": [
+        {
+          "relativePath": "originals/transforming-architecture-cd/01.pdf",
+          "sourceUrl": "https://transformingarchitecture.com/wp-content/uploads/2022/10/CD-Sample.pdf",
+          "resolvedUrl": "https://transformingarchitecture.com/wp-content/uploads/2022/10/CD-Sample.pdf",
+          "retrievedUtc": "2026-11-19T08:06:12.689918+00:00",
+          "byteLength": 806393,
+          "sha256": "236e16cc5083a933405d52a597b582c603ea84b289a844a09a9e81ab5c6f81e3",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 2592.0,
+              "heightPoints": 1728.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 18653
+            },
+            {
+              "index": 1,
+              "widthPoints": 2592.0,
+              "heightPoints": 1728.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 1822
+            },
+            {
+              "index": 2,
+              "widthPoints": 2592.0,
+              "heightPoints": 1728.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2180
+            },
+            {
+              "index": 3,
+              "widthPoints": 2592.0,
+              "heightPoints": 1728.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 826
+            },
+            {
+              "index": 4,
+              "widthPoints": 2592.0,
+              "heightPoints": 1728.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 11595
+            },
+            {
+              "index": 5,
+              "widthPoints": 2592.0,
+              "heightPoints": 1728.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 1926
+            },
+            {
+              "index": 6,
+              "widthPoints": 2592.0,
+              "heightPoints": 1728.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2672
+            },
+            {
+              "index": 7,
+              "widthPoints": 2592.0,
+              "heightPoints": 1728.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2545
+            },
+            {
+              "index": 8,
+              "widthPoints": 2592.0,
+              "heightPoints": 1728.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 2724
+            }
+          ]
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor renovation/demolition plan",
+          "file": "originals/transforming-architecture-cd/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 1,
+          "sourceRectNormalized": [
+            0.03888888888888889,
+            0.25,
+            0.8555555555555555,
+            0.9333333333333333
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/transforming-architecture-cd-ground.png",
+          "widthPx": 2401,
+          "heightPx": 1340,
+          "rasterSha256": "83a0eee5fab8233d714cd3526b802d0f7ce4b71fdb9ec2aed55ca90056b7f941",
+          "calibrationSpans": [],
+          "rooms": [
+            {
+              "name": "SUNROOM",
+              "labelBoxNormalized": [
+                0.2972789115646258,
+                0.16097560975609757,
+                0.32789115646258504,
+                0.18292682926829268
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "W.I.C.",
+              "labelBoxNormalized": [
+                0.10340136054421768,
+                0.3207317073170732,
+                0.11972789115646258,
+                0.34146341463414637
+              ],
+              "spatialKind": "storage"
+            },
+            {
+              "name": "MASTER BATH",
+              "labelBoxNormalized": [
+                0.18027210884353742,
+                0.3207317073170732,
+                0.20204081632653062,
+                0.35
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "MASTER BED",
+              "labelBoxNormalized": [
+                0.12176870748299319,
+                0.48292682926829267,
+                0.15578231292517006,
+                0.5060975609756098
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "STUDY",
+              "labelBoxNormalized": [
+                0.12789115646258503,
+                0.625609756097561,
+                0.15034013605442176,
+                0.65
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.3904761904761905,
+                0.32195121951219513,
+                0.4142857142857143,
+                0.3439024390243902
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "CRAFT ROOM",
+              "labelBoxNormalized": [
+                0.5129251700680272,
+                0.348780487804878,
+                0.5544217687074829,
+                0.37317073170731707
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "PANTRY",
+              "labelBoxNormalized": [
+                0.6346938775510204,
+                0.2682926829268293,
+                0.6585034013605442,
+                0.2926829268292683
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "LAUNDRY/MUDROOM",
+              "labelBoxNormalized": [
+                0.7380952380952381,
+                0.2951219512195122,
+                0.7714285714285715,
+                0.32926829268292684
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "GARAGE",
+              "labelBoxNormalized": [
+                0.6829931972789116,
+                0.4292682926829268,
+                0.7095238095238096,
+                0.4524390243902439
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "LIVING ROOM",
+              "labelBoxNormalized": [
+                0.3578231292517007,
+                0.5573170731707318,
+                0.3952380952380952,
+                0.5853658536585366
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING ROOM",
+              "labelBoxNormalized": [
+                0.24285714285714285,
+                0.5951219512195122,
+                0.2829931972789116,
+                0.6207317073170732
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "PORCH",
+              "labelBoxNormalized": [
+                0.2904761904761905,
+                0.7182926829268292,
+                0.3142857142857143,
+                0.7426829268292683
+              ],
+              "spatialKind": "outdoor"
+            }
+          ],
+          "caveats": [
+            "9-page authentic architect renovation set contains ground and basement floor plans on different sheets. This view mixes existing/new/demo line types and numbered details. No linear numeric dimension strings on this floor view; require calibration, do not treat annotation/door numbers as dimensions."
+          ],
+          "expectedNamedSpaceCount": 13,
+          "expectedEnclosedLabelledRoomCount": 7,
+          "expectedScaleReview": true,
+          "expectedEnclosedRooms": null,
+          "expectedEnclosedRoomsRange": [
+            10,
+            16
+          ],
+          "topologyReviewReason": "Joinery/partition and doorless transition ambiguity: independent count range; do not score an exact topology count or silently treat every named zone as a room.",
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    },
+    {
+      "id": "morrison-johnson-chien",
+      "split": "development",
+      "publisher": "Richard Morrison Architect",
+      "sourcePageUrl": "https://www.richardmorrison.com/wp-content/uploads/2012/02/Sample-CDs.pdf",
+      "files": [
+        {
+          "relativePath": "originals/morrison-johnson-chien/01.pdf",
+          "sourceUrl": "https://www.richardmorrison.com/wp-content/uploads/2012/02/Sample-CDs.pdf",
+          "resolvedUrl": "https://www.richardmorrison.com/wp-content/uploads/2012/02/Sample-CDs.pdf",
+          "retrievedUtc": "2026-11-19T08:06:15.332697+00:00",
+          "byteLength": 1323612,
+          "sha256": "a0493b8136abe3a9a59e95cfb3e6cbba49d5c5a50f27346ea54b507b7d2d9465",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 4,
+              "textCharacterCount": 15987
+            },
+            {
+              "index": 1,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 0,
+              "textCharacterCount": 6668
+            },
+            {
+              "index": 2,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 0,
+              "textCharacterCount": 8126
+            },
+            {
+              "index": 3,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 0,
+              "textCharacterCount": 5512
+            },
+            {
+              "index": 4,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 0,
+              "textCharacterCount": 6507
+            },
+            {
+              "index": 5,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 10549
+            },
+            {
+              "index": 6,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 0,
+              "textCharacterCount": 11961
+            },
+            {
+              "index": 7,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 0,
+              "textCharacterCount": 2468
+            },
+            {
+              "index": 8,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 1,
+              "textCharacterCount": 14426
+            },
+            {
+              "index": 9,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 0,
+              "textCharacterCount": 9469
+            },
+            {
+              "index": 10,
+              "widthPoints": 1224.0,
+              "heightPoints": 792.0,
+              "embeddedImageCount": 9,
+              "textCharacterCount": 26404
+            }
+          ]
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "First floor / ground level",
+          "file": "originals/morrison-johnson-chien/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 2,
+          "sourceRectNormalized": [
+            0.09166666666666666,
+            0.33476394849785407,
+            0.38333333333333336,
+            0.9356223175965666
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/morrison-johnson-chien-ground.png",
+          "widthPx": 1072,
+          "heightPx": 1429,
+          "rasterSha256": "beba4f527f65f3cdc7fffcd4320ab13765953fddc1f0598e045bf824fd8aa3ef",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.10285714285714286,
+                0.44142857142857145
+              ],
+              "p2Normalized": [
+                0.2857142857142857,
+                0.44142857142857145
+              ],
+              "lengthMetres": 2.413,
+              "evidenceText": "7 ft 11 in horizontal interior dimension at Family south wall",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.38095238095238093,
+                0.5071428571428571
+              ],
+              "p2Normalized": [
+                0.38095238095238093,
+                0.5685714285714286
+              ],
+              "lengthMetres": 1.0668,
+              "evidenceText": "3 ft 6 in vertical Hall dimension beside stairs",
+              "confidence": "visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "Family",
+              "labelBoxNormalized": [
+                0.24761904761904763,
+                0.32,
+                0.31047619047619046,
+                0.3514285714285714
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Kitchen",
+              "labelBoxNormalized": [
+                0.6095238095238096,
+                0.3414285714285714,
+                0.6838095238095238,
+                0.37142857142857144
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Dining",
+              "labelBoxNormalized": [
+                0.6266666666666667,
+                0.5414285714285715,
+                0.6933333333333334,
+                0.5714285714285714
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Living",
+              "labelBoxNormalized": [
+                0.638095238095238,
+                0.7385714285714285,
+                0.7104761904761905,
+                0.7728571428571429
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Study",
+              "labelBoxNormalized": [
+                0.18285714285714286,
+                0.7485714285714286,
+                0.2438095238095238,
+                0.78
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Bath #1",
+              "labelBoxNormalized": [
+                0.2038095238095238,
+                0.6257142857142857,
+                0.2761904761904762,
+                0.6542857142857142
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "Hall",
+              "labelBoxNormalized": [
+                0.36,
+                0.5157142857142857,
+                0.4095238095238095,
+                0.5471428571428572
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "Entry",
+              "labelBoxNormalized": [
+                0.38666666666666666,
+                0.7585714285714286,
+                0.4533333333333333,
+                0.79
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "Comm. Clos.",
+              "labelBoxNormalized": [
+                0.2819047619047619,
+                0.45285714285714285,
+                0.3352380952380952,
+                0.5014285714285714
+              ],
+              "spatialKind": "storage"
+            }
+          ],
+          "caveats": [
+            "Authentic 2012 architect sample; drawing title is Smith Residence Alterations (100 Anystreet Way), despite the web search title Johnson-Chien Sample. Hand-lettered labels, clouds, note leaders and material hatching retained. Calibrated from visible dimension strings, not paper scale."
+          ],
+          "expectedNamedSpaceCount": 9,
+          "expectedEnclosedLabelledRoomCount": 6,
+          "expectedScaleReview": false,
+          "expectedEnclosedRooms": null,
+          "expectedEnclosedRoomsRange": [
+            7,
+            12
+          ],
+          "topologyReviewReason": "Joinery/partition and doorless transition ambiguity: independent count range; do not score an exact topology count or silently treat every named zone as a room.",
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected",
+      "sourceTitle": "Smith Residence Alterations - publisher Sample-CDs.pdf (2012)"
+    },
+    {
+      "id": "persimmon-souter",
+      "split": "development",
+      "publisher": "Persimmon Homes / Revolution Viewing",
+      "sourcePageUrl": "https://www.revolutionviewing.co.uk/persimmon-homes/south-west/agusta-park/souter/v1b/rv-virtual-tour/local/images/floorplans/",
+      "files": [
+        {
+          "relativePath": "originals/persimmon-souter/01.png",
+          "sourceUrl": "https://www.revolutionviewing.co.uk/persimmon-homes/south-west/agusta-park/souter/v1b/rv-virtual-tour/local/images/floorplans/floorplan-0.png",
+          "resolvedUrl": "https://www.revolutionviewing.co.uk/persimmon-homes/south-west/agusta-park/souter/v1b/rv-virtual-tour/local/images/floorplans/floorplan-0.png",
+          "retrievedUtc": "2026-11-19T08:09:32.480135+00:00",
+          "byteLength": 18578,
+          "sha256": "e54161d3e5f5b420cedf55a6de9ec90594fdf40843bbc1373b5c59b35cfb416f",
+          "contentType": "image/png",
+          "format": "png",
+          "widthPx": 470,
+          "heightPx": 541,
+          "mode": "RGBA"
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Unlabelled ground floor",
+          "file": "originals/persimmon-souter/01.png",
+          "fileIndex": 0,
+          "pageIndex0": 0,
+          "sourceRectNormalized": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/persimmon-souter-ground.png",
+          "widthPx": 470,
+          "heightPx": 541,
+          "rasterSha256": "421fcdc676e7447a189d4633773137c2a2af5f6ed8657d0aada8fc2871d0ac1e",
+          "calibrationSpans": [],
+          "rooms": [],
+          "caveats": [
+            "Authentic publisher PNG with transparency, low resolution, walls/doors/stairs only. NO room labels or numeric scale cues. The empty room-label truth is intentional; invented names or confident automatic scale would be wrong. Geometry supports manual review."
+          ],
+          "expectedNamedSpaceCount": 0,
+          "expectedEnclosedLabelledRoomCount": 0,
+          "expectedScaleReview": true,
+          "expectedEnclosedRooms": null,
+          "expectedEnclosedRoomsRange": [
+            4,
+            5
+          ],
+          "topologyReviewReason": "Joinery/partition and doorless transition ambiguity: independent count range; do not score an exact topology count or silently treat every named zone as a room.",
+          "topologyGroups": [],
+          "countConvention": "Enclosed rooms include circulation and actual enclosed closets; actual door openings virtually closed. Connected open zones count once. Outdoor areas and stair voids excluded. Named label zones are a separate metric."
+        }
+      ],
+      "inspectionStatus": "visually-inspected"
+    }
+  ],
+  "acquisitionErrors": [],
+  "root": "../../inputs/internet-floor-plans",
+  "groundTruthMethod": "Independent visual interpretation of the publisher drawing, authored before production replay; dimensions transcribed from visible dimension strings or identified legend arrows."
+}

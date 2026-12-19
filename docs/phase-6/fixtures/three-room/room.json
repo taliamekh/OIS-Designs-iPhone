@@ -1,0 +1,43 @@
+{
+  "Version": 2,
+  "Revision": 1,
+  "Current": {
+    "Rooms": [
+      {
+        "Id": "living",
+        "Name": "Living room",
+        "Shape": 1,
+        "Center": { "X": 2.4, "Z": 2 },
+        "Interior": {
+          "Width": 4.68, "Depth": 3.88, "Height": 2.72,
+          "ModelRevision": "ois.bench@1", "BenchX": -0.45, "BenchZ": 0.55, "BenchYaw": 15,
+          "Finish": 0
+        }
+      },
+      {
+        "Id": "kitchen",
+        "Name": "Kitchen",
+        "Shape": 2,
+        "Center": { "X": 6.4, "Z": 2 },
+        "Interior": {
+          "Width": 3.08, "Depth": 3.88, "Height": 2.55,
+          "BenchX": 0, "BenchZ": 0, "BenchYaw": 0,
+          "Finish": 1
+        }
+      },
+      {
+        "Id": "entry",
+        "Name": "Entry",
+        "Shape": 1,
+        "Center": { "X": 4, "Z": 4.9 },
+        "Interior": {
+          "Width": 7.88, "Depth": 1.68, "Height": 2.45,
+          "DoorOffset": 1.55, "BenchX": 0, "BenchZ": 0, "BenchYaw": 0,
+          "Finish": 0
+        }
+      }
+    ]
+  },
+  "Undo": [],
+  "Redo": []
+}

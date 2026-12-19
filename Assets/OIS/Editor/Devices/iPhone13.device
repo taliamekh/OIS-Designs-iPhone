@@ -1,0 +1,85 @@
+{
+  "friendlyName": "Apple iPhone 13 (OIS)",
+  "version": 1,
+  "screens": [
+    {
+      "width": 1170,
+      "height": 2532,
+      "dpi": 460,
+      "orientations": [
+        {
+          "orientation": 1,
+          "safeArea": {
+            "serializedVersion": "2",
+            "x": 0,
+            "y": 102,
+            "width": 1170,
+            "height": 2289
+          },
+          "cutouts": [
+            {
+              "serializedVersion": "2",
+              "x": 342,
+              "y": 2431,
+              "width": 486,
+              "height": 101
+            }
+          ]
+        },
+        {
+          "orientation": 3,
+          "safeArea": {
+            "serializedVersion": "2",
+            "x": 141,
+            "y": 63,
+            "width": 2250,
+            "height": 1107
+          },
+          "cutouts": [
+            {
+              "serializedVersion": "2",
+              "x": 0,
+              "y": 342,
+              "width": 101,
+              "height": 486
+            }
+          ]
+        },
+        {
+          "orientation": 4,
+          "safeArea": {
+            "serializedVersion": "2",
+            "x": 141,
+            "y": 63,
+            "width": 2250,
+            "height": 1107
+          },
+          "cutouts": [
+            {
+              "serializedVersion": "2",
+              "x": 2431,
+              "y": 342,
+              "width": 101,
+              "height": 486
+            }
+          ]
+        }
+      ],
+      "presentation": {
+        "overlayPath": "iPhone13-mask.png",
+        "cornerRadius": 185,
+        "borderSize": {
+          "x": 63,
+          "y": 63,
+          "z": 63,
+          "w": 63
+        }
+      }
+    }
+  ],
+  "systemInfo": {
+    "operatingSystem": "iOS",
+    "deviceType": 1,
+    "deviceModel": "iPhone14,5"
+  }
+}

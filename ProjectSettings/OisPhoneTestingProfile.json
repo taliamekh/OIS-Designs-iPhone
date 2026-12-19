@@ -1,0 +1,14 @@
+{
+  "id": "iphone13-remote",
+  "editorBuildTarget": "iOS",
+  "pointWidth": 390,
+  "pointHeight": 844,
+  "pixelsPerPoint": 3,
+  "pixelWidth": 1170,
+  "pixelHeight": 2532,
+  "topPoints": 47,
+  "bottomPoints": 34,
+  "compression": "PNG",
+  "resolution": "Normal",
+  "requireInputCompatibility": true
+}

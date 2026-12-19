@@ -1,0 +1,64 @@
+{
+  "id": "ois.decor.oak-side-table",
+  "version": "1.0.0",
+  "name": "Oak side table",
+  "category": "tables",
+  "subtype": "side-table",
+  "theme": "soft-japandi",
+  "rooms": [
+    "living",
+    "bedroom"
+  ],
+  "aliases": [
+    "end table",
+    "nightstand"
+  ],
+  "materials": [
+    "oak"
+  ],
+  "colours": [],
+  "slots": [
+    "oak"
+  ],
+  "wallMounted": false,
+  "mountElevation": 0,
+  "mountHeightReference": 0,
+  "mountHeightRequired": false,
+  "supportSurfaces": [
+    {
+      "minX": -0.285,
+      "maxX": 0.285,
+      "minZ": -0.16,
+      "maxZ": 0.16,
+      "height": 0.44999998807907104
+    }
+  ],
+  "solids": [
+    {
+      "minX": -0.3,
+      "maxX": 0.3,
+      "minZ": -0.175,
+      "maxZ": 0.175,
+      "bottom": 0.41,
+      "top": 0.45
+    },
+    {
+      "minX": 0.24,
+      "maxX": 0.27,
+      "minZ": -0.15,
+      "maxZ": 0.15,
+      "bottom": 0,
+      "top": 0.41
+    },
+    {
+      "minX": -0.27,
+      "maxX": -0.24,
+      "minZ": -0.15,
+      "maxZ": 0.15,
+      "bottom": 0,
+      "top": 0.41
+    }
+  ],
+  "licence": "LicenseRef-OIS-Original-Project",
+  "source": "docs/examples/oak-table/model.glb"
+}

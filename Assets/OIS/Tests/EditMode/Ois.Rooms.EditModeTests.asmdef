@@ -1,0 +1,9 @@
+{
+  "name": "Ois.Rooms.EditModeTests",
+  "rootNamespace": "Ois.Rooms.Tests",
+  "references": ["Ois.Rooms", "Ois.Recognition"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll", "Newtonsoft.Json.dll"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

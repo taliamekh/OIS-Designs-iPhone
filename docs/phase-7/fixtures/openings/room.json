@@ -1,0 +1,151 @@
+{
+  "Version": 3,
+  "Revision": 1,
+  "Current": {
+    "Rooms": [
+      {
+        "Id": "living",
+        "Name": "Living room",
+        "Shape": 1,
+        "Center": {
+          "X": 0,
+          "Z": 0
+        },
+        "Interior": {
+          "Width": 5,
+          "Depth": 4,
+          "Height": 2.72,
+          "Finish": 0,
+          "ModelRevision": "ois.bench@1",
+          "BenchX": -1.1,
+          "BenchZ": 0.7,
+          "BenchYaw": 15
+        }
+      },
+      {
+        "Id": "kitchen",
+        "Name": "Kitchen",
+        "Shape": 1,
+        "Center": {
+          "X": 4.62,
+          "Z": -0.35
+        },
+        "Interior": {
+          "Width": 4,
+          "Depth": 3,
+          "Height": 2.55,
+          "Finish": 1,
+          "BenchX": 0,
+          "BenchZ": 0,
+          "BenchYaw": 0
+        }
+      },
+      {
+        "Id": "studio",
+        "Name": "Studio",
+        "Shape": 1,
+        "Center": {
+          "X": 0,
+          "Z": 3.62
+        },
+        "Interior": {
+          "Width": 5,
+          "Depth": 3,
+          "Height": 2.45,
+          "Finish": 0,
+          "BenchX": 0,
+          "BenchZ": 0,
+          "BenchYaw": 0
+        }
+      }
+    ],
+    "Openings": [
+      {
+        "Id": "living-kitchen",
+        "RoomId": "living",
+        "Edge": 1,
+        "OtherRoomId": "kitchen",
+        "OtherEdge": 3,
+        "Kind": 0,
+        "Offset": 0.7,
+        "Width": 0.9,
+        "Height": 2.1,
+        "Sill": 0,
+        "AtStart": false,
+        "IntoAnchorRoom": true
+      },
+      {
+        "Id": "living-studio",
+        "RoomId": "living",
+        "Edge": 2,
+        "OtherRoomId": "studio",
+        "OtherEdge": 0,
+        "Kind": 1,
+        "Offset": 0.8,
+        "Width": 1.6,
+        "Height": 2.1,
+        "Sill": 0,
+        "AtStart": true,
+        "IntoAnchorRoom": false
+      },
+      {
+        "Id": "studio-track",
+        "RoomId": "studio",
+        "Edge": 3,
+        "OtherRoomId": null,
+        "OtherEdge": 0,
+        "Kind": 2,
+        "Offset": 1.05,
+        "Width": 0.85,
+        "Height": 2.1,
+        "Sill": 0,
+        "AtStart": false,
+        "IntoAnchorRoom": true
+      },
+      {
+        "Id": "studio-pocket",
+        "RoomId": "studio",
+        "Edge": 2,
+        "OtherRoomId": null,
+        "OtherEdge": 0,
+        "Kind": 3,
+        "Offset": 1.5,
+        "Width": 0.9,
+        "Height": 2.1,
+        "Sill": 0,
+        "AtStart": true,
+        "IntoAnchorRoom": true
+      },
+      {
+        "Id": "studio-exit",
+        "RoomId": "studio",
+        "Edge": 1,
+        "OtherRoomId": null,
+        "OtherEdge": 0,
+        "Kind": 4,
+        "Offset": 0.78,
+        "Width": 0.9,
+        "Height": 2.1,
+        "Sill": 0,
+        "AtStart": true,
+        "IntoAnchorRoom": true
+      },
+      {
+        "Id": "kitchen-light",
+        "RoomId": "kitchen",
+        "Edge": 2,
+        "OtherRoomId": null,
+        "OtherEdge": 0,
+        "Kind": 5,
+        "Offset": 1.18,
+        "Width": 1.2,
+        "Height": 1.05,
+        "Sill": 0.9,
+        "AtStart": true,
+        "IntoAnchorRoom": true
+      }
+    ]
+  },
+  "Undo": [],
+  "Redo": []
+}

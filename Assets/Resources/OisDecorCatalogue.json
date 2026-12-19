@@ -1,0 +1,711 @@
+{
+  "version": "2.1.0",
+  "licence": "LicenseRef-OIS-Original-Project",
+  "source": "Tools/Decor/prepare-decor.py",
+  "sourceSha256": "55f8ae78c1843b063f20b0a891ba07cf26ae20db28897953aaddefbfd79d0eb0",
+  "frozenSource": "Tools/Decor/prepare-decor-v1.py",
+  "frozenSourceSha256": "4594c1b5774d31458d0657655279b7ec5e70cf33bc17f8e08c6968dc21214887",
+  "frozenV2Source": "Tools/Decor/prepare-decor-v2.py",
+  "frozenV2SourceSha256": "524aef3d17d451784e9dd4004548526314bf9d31b9c8d24c108f2b6d4b527d40",
+  "archivedEntries": [
+    {
+      "id": "ois.decor.stoneware-vase",
+      "version": "1.0.0",
+      "file": "ois.decor.stoneware-vase@1.0.0",
+      "name": "Stoneware bud vase",
+      "category": "decor",
+      "subtype": "vase",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "vase"
+      ],
+      "materials": [
+        "stoneware"
+      ],
+      "colours": [],
+      "slots": [
+        "stoneware"
+      ],
+      "width": 0.1599999964237213,
+      "depth": 0.1599999964237213,
+      "height": 0.2800000011920929,
+      "minX": -0.07999999821186066,
+      "maxX": 0.07999999821186066,
+      "minZ": -0.07999999821186066,
+      "maxZ": 0.07999999821186066,
+      "triangles": 704,
+      "modelBytes": 51564,
+      "thumbnailBytes": 20928,
+      "sha256": "47e39fe36b10f2f6f7d524e5e0cdd677666a0586a197ab8a1609e1559996905c",
+      "thumbnailSha256": "3ee237f00451b041f7bac5245c9d0545ec4ddaab04bc299904430d23a9f92d4a",
+      "countEligible": false,
+      "wallMounted": false,
+      "mountElevation": 0.0,
+      "mountHeightReference": 0.0,
+      "mountHeightRequired": false,
+      "supportSurfaces": [],
+      "solids": null,
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    },
+    {
+      "id": "ois.decor.meadow-flowers",
+      "version": "1.0.0",
+      "file": "ois.decor.meadow-flowers@1.0.0",
+      "name": "Meadow flowers in a vase",
+      "category": "decor",
+      "subtype": "flowers",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "flowers"
+      ],
+      "materials": [
+        "porcelain",
+        "stem",
+        "flower-center",
+        "cream-petals",
+        "petals"
+      ],
+      "colours": [],
+      "slots": [
+        "porcelain",
+        "stem",
+        "flower-center",
+        "cream-petals",
+        "petals"
+      ],
+      "width": 0.27642518281936646,
+      "depth": 0.17683640122413635,
+      "height": 0.492000013589859,
+      "minX": -0.13821259140968323,
+      "maxX": 0.13821259140968323,
+      "minZ": -0.08841820061206818,
+      "maxZ": 0.08841820061206818,
+      "triangles": 3404,
+      "modelBytes": 271064,
+      "thumbnailBytes": 46718,
+      "sha256": "dc9635c8b63692d36627be3f513c82203a81c51071546c2e4db414486f712caa",
+      "thumbnailSha256": "33fadb00a8897e34536600db004abdf9f52e2b248d593ca68e0a8a72f50072de",
+      "countEligible": false,
+      "wallMounted": false,
+      "mountElevation": 0.0,
+      "mountHeightReference": 0.0,
+      "mountHeightRequired": false,
+      "supportSurfaces": [],
+      "solids": null,
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    },
+    {
+      "id": "ois.decor.tea-for-two",
+      "version": "1.0.0",
+      "file": "ois.decor.tea-for-two@1.0.0",
+      "name": "Tea for two",
+      "category": "decor",
+      "subtype": "teacup-set",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "teacup set"
+      ],
+      "materials": [
+        "porcelain",
+        "tea"
+      ],
+      "colours": [],
+      "slots": [
+        "porcelain",
+        "tea"
+      ],
+      "width": 0.3700000047683716,
+      "depth": 0.24799999594688416,
+      "height": 0.10199999809265137,
+      "minX": -0.1850000023841858,
+      "maxX": 0.1850000023841858,
+      "minZ": -0.12399999797344208,
+      "maxZ": 0.12399999797344208,
+      "triangles": 2368,
+      "modelBytes": 174900,
+      "thumbnailBytes": 36469,
+      "sha256": "5ba2ae1b4866ef9325dc814e3f351216eae2a18fcdcd75c103ce12a0fccc3929",
+      "thumbnailSha256": "dd573bf9aae8e525e4ea083db70f52e7ea7b82d1ee3e722d8d07ce80f63b7bd1",
+      "countEligible": false,
+      "wallMounted": false,
+      "mountElevation": 0.0,
+      "mountHeightReference": 0.0,
+      "mountHeightRequired": false,
+      "supportSurfaces": [],
+      "solids": null,
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    },
+    {
+      "id": "ois.decor.citrus-bowl",
+      "version": "1.0.0",
+      "file": "ois.decor.citrus-bowl@1.0.0",
+      "name": "Citrus fruit bowl",
+      "category": "decor",
+      "subtype": "fruit-bowl",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "fruit bowl"
+      ],
+      "materials": [
+        "stoneware",
+        "lemon",
+        "orange"
+      ],
+      "colours": [],
+      "slots": [
+        "stoneware",
+        "lemon",
+        "orange"
+      ],
+      "width": 0.2800000011920929,
+      "depth": 0.2800000011920929,
+      "height": 0.14900000393390656,
+      "minX": -0.14000000059604645,
+      "maxX": 0.14000000059604645,
+      "minZ": -0.14000000059604645,
+      "maxZ": 0.14000000059604645,
+      "triangles": 1344,
+      "modelBytes": 99868,
+      "thumbnailBytes": 39941,
+      "sha256": "a78612c6bbc955e827e2197f5ed6497f677a96f5f1f4cb6cdbe3bd4145761c3b",
+      "thumbnailSha256": "663008264c3ee275eba6e7e9ab096ae93bc7413db2507b2c3fc58e35939ab3db",
+      "countEligible": false,
+      "wallMounted": false,
+      "mountElevation": 0.0,
+      "mountHeightReference": 0.0,
+      "mountHeightRequired": false,
+      "supportSurfaces": [],
+      "solids": null,
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    },
+    {
+      "id": "ois.decor.wall-clock",
+      "version": "1.0.0",
+      "file": "ois.decor.wall-clock@1.0.0",
+      "name": "Oak wall clock",
+      "category": "decor",
+      "subtype": "wall-clock",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "wall clock"
+      ],
+      "materials": [
+        "oak",
+        "clock-face",
+        "clock-hands",
+        "brass"
+      ],
+      "colours": [],
+      "slots": [
+        "oak",
+        "clock-face",
+        "clock-hands",
+        "brass"
+      ],
+      "width": 0.30000001192092896,
+      "depth": 0.05999999865889549,
+      "height": 0.30000001192092896,
+      "minX": -0.15000000596046448,
+      "maxX": 0.15000000596046448,
+      "minZ": -0.029999999329447746,
+      "maxZ": 0.029999999329447746,
+      "triangles": 800,
+      "modelBytes": 66736,
+      "thumbnailBytes": 41198,
+      "sha256": "e0c3c330836486e3961ca32188430c71face3925ec21f8703d55cd48cc592195",
+      "thumbnailSha256": "1186b4cd4799e347eb3c3aa5da3bad4490ee5b4dce48f62c83418bab10987841",
+      "countEligible": false,
+      "wallMounted": true,
+      "mountElevation": 1.4,
+      "mountHeightReference": 0.0,
+      "mountHeightRequired": false,
+      "supportSurfaces": [],
+      "solids": null,
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    },
+    {
+      "id": "ois.decor.floating-shelf",
+      "version": "1.0.0",
+      "file": "ois.decor.floating-shelf@1.0.0",
+      "name": "Oak floating shelf",
+      "category": "storage",
+      "subtype": "floating-shelf",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "floating shelf"
+      ],
+      "materials": [
+        "oak"
+      ],
+      "colours": [],
+      "slots": [
+        "oak"
+      ],
+      "width": 0.8999999761581421,
+      "depth": 0.25,
+      "height": 0.05000000074505806,
+      "minX": -0.44999998807907104,
+      "maxX": 0.44999998807907104,
+      "minZ": -0.125,
+      "maxZ": 0.125,
+      "triangles": 12,
+      "modelBytes": 1684,
+      "thumbnailBytes": 9545,
+      "sha256": "eb9943179bf98d8695bd609d17b3c87aa37a3856dd64081df1af0b51d2537b37",
+      "thumbnailSha256": "4ffa7d7f9516abfc9c4492c6d431fe9ad293f9550d52cf5706e04d02da8db519",
+      "countEligible": false,
+      "wallMounted": true,
+      "mountElevation": 1.15,
+      "mountHeightReference": 0.05,
+      "mountHeightRequired": false,
+      "supportSurfaces": [
+        {
+          "minX": -0.435,
+          "maxX": 0.435,
+          "minZ": -0.11,
+          "maxZ": 0.11,
+          "height": 0.05000000074505806
+        }
+      ],
+      "solids": [
+        {
+          "minX": -0.44999998807907104,
+          "maxX": 0.44999998807907104,
+          "minZ": -0.125,
+          "maxZ": 0.125,
+          "bottom": 0,
+          "top": 0.05000000074505806
+        }
+      ],
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    },
+    {
+      "id": "ois.decor.floating-shelf",
+      "version": "2.0.0",
+      "file": "ois.decor.floating-shelf@2.0.0",
+      "name": "Oak floating shelf",
+      "category": "storage",
+      "subtype": "floating-shelf",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "floating shelf"
+      ],
+      "materials": [
+        "oak"
+      ],
+      "colours": [],
+      "slots": [
+        "oak"
+      ],
+      "width": 0.8999999761581421,
+      "depth": 0.25,
+      "height": 0.05000000074505806,
+      "minX": -0.44999998807907104,
+      "maxX": 0.44999998807907104,
+      "minZ": -0.125,
+      "maxZ": 0.125,
+      "triangles": 400,
+      "modelBytes": 155360,
+      "thumbnailBytes": 37960,
+      "sha256": "2273161851d09a8c1d68b4e73f08c603d9b96aba18bdca6339ac28205ad72e84",
+      "thumbnailSha256": "d0f0d50998ae3659e386442f7726de825d4309d6515e7d1aa8f243cf9d503f30",
+      "countEligible": false,
+      "wallMounted": true,
+      "mountElevation": 1.15,
+      "mountHeightReference": 0.05,
+      "mountHeightRequired": false,
+      "supportSurfaces": [
+        {
+          "minX": -0.435,
+          "maxX": 0.435,
+          "minZ": -0.11,
+          "maxZ": 0.11,
+          "height": 0.05000000074505806
+        }
+      ],
+      "solids": [
+        {
+          "minX": -0.44999998807907104,
+          "maxX": 0.44999998807907104,
+          "minZ": -0.125,
+          "maxZ": 0.125,
+          "bottom": 0,
+          "top": 0.05000000074505806
+        }
+      ],
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    }
+  ],
+  "entries": [
+    {
+      "id": "ois.decor.stoneware-vase",
+      "version": "2.0.0",
+      "file": "ois.decor.stoneware-vase@2.0.0",
+      "name": "Stoneware bud vase",
+      "category": "decor",
+      "subtype": "vase",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "vase"
+      ],
+      "materials": [
+        "stoneware"
+      ],
+      "colours": [],
+      "slots": [
+        "stoneware"
+      ],
+      "width": 0.1599999964237213,
+      "depth": 0.1599999964237213,
+      "height": 0.2800000011920929,
+      "minX": -0.07999999821186066,
+      "maxX": 0.07999999821186066,
+      "minZ": -0.07999999821186066,
+      "maxZ": 0.07999999821186066,
+      "triangles": 15360,
+      "modelBytes": 2421252,
+      "thumbnailBytes": 82638,
+      "sha256": "3fc8b3c48b274e1f3440e07e3399a38ed68bd192b0947c6f9eb4fe3145e47227",
+      "thumbnailSha256": "7babf9e130a43bebc19c132a17fa8e28ecdb930834ccf399ae8a081dcb25afbd",
+      "countEligible": false,
+      "wallMounted": false,
+      "mountElevation": 0.0,
+      "mountHeightReference": 0.0,
+      "mountHeightRequired": false,
+      "supportSurfaces": [],
+      "solids": null,
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    },
+    {
+      "id": "ois.decor.meadow-flowers",
+      "version": "2.0.0",
+      "file": "ois.decor.meadow-flowers@2.0.0",
+      "name": "Meadow flowers in a vase",
+      "category": "decor",
+      "subtype": "flowers",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "flowers"
+      ],
+      "materials": [
+        "flower-center",
+        "stem",
+        "porcelain",
+        "cream-petals",
+        "leaf",
+        "petals"
+      ],
+      "colours": [],
+      "slots": [
+        "flower-center",
+        "stem",
+        "porcelain",
+        "cream-petals",
+        "leaf",
+        "petals"
+      ],
+      "width": 0.27642518281936646,
+      "depth": 0.17683640122413635,
+      "height": 0.492000013589859,
+      "minX": -0.13821259140968323,
+      "maxX": 0.13821259140968323,
+      "minZ": -0.08841820061206818,
+      "maxZ": 0.08841820061206818,
+      "triangles": 23300,
+      "modelBytes": 3939864,
+      "thumbnailBytes": 45552,
+      "sha256": "1fc9810bdb20576836d04d921848fbd1f8844a19e5e35291d5f6e3e722a657ff",
+      "thumbnailSha256": "59c7e91c2e4ccc6e50abc0a7cb60677a2911325587b411e1e2c11b17e94d179d",
+      "countEligible": false,
+      "wallMounted": false,
+      "mountElevation": 0.0,
+      "mountHeightReference": 0.0,
+      "mountHeightRequired": false,
+      "supportSurfaces": [],
+      "solids": null,
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    },
+    {
+      "id": "ois.decor.tea-for-two",
+      "version": "2.0.0",
+      "file": "ois.decor.tea-for-two@2.0.0",
+      "name": "Tea for two",
+      "category": "decor",
+      "subtype": "teacup-set",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "teacup set"
+      ],
+      "materials": [
+        "porcelain",
+        "tea",
+        "tea-rim"
+      ],
+      "colours": [],
+      "slots": [
+        "porcelain",
+        "tea",
+        "tea-rim"
+      ],
+      "width": 0.3700000047683716,
+      "depth": 0.24799999594688416,
+      "height": 0.10199999809265137,
+      "minX": -0.1850000023841858,
+      "maxX": 0.1850000023841858,
+      "minZ": -0.12399999797344208,
+      "maxZ": 0.12399999797344208,
+      "triangles": 27456,
+      "modelBytes": 4129072,
+      "thumbnailBytes": 47715,
+      "sha256": "b0f06b6548c49acded5080d37ec79f0a080f620ffd9ea601aa322b9ac6d92152",
+      "thumbnailSha256": "66303f56072ea629533d440a467dd03e1cf45d83be589e0cdc7148a0d1490890",
+      "countEligible": false,
+      "wallMounted": false,
+      "mountElevation": 0.0,
+      "mountHeightReference": 0.0,
+      "mountHeightRequired": false,
+      "supportSurfaces": [],
+      "solids": null,
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    },
+    {
+      "id": "ois.decor.citrus-bowl",
+      "version": "2.0.0",
+      "file": "ois.decor.citrus-bowl@2.0.0",
+      "name": "Citrus fruit bowl",
+      "category": "decor",
+      "subtype": "fruit-bowl",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "fruit bowl"
+      ],
+      "materials": [
+        "stoneware",
+        "lemon",
+        "orange",
+        "stem",
+        "leaf"
+      ],
+      "colours": [],
+      "slots": [
+        "stoneware",
+        "lemon",
+        "orange",
+        "stem",
+        "leaf"
+      ],
+      "width": 0.2800000011920929,
+      "depth": 0.2800000011920929,
+      "height": 0.14900000393390656,
+      "minX": -0.14000000059604645,
+      "maxX": 0.14000000059604645,
+      "minZ": -0.14000000059604645,
+      "maxZ": 0.14000000059604645,
+      "triangles": 14296,
+      "modelBytes": 2650392,
+      "thumbnailBytes": 90167,
+      "sha256": "066f6c87e853c0252b3bea3eb7f9ddaa30291ec348e660343cffb777ff086426",
+      "thumbnailSha256": "8fbb4728092d2af6f5ff7ccd5986a40599f52bb68cf9b9102feccaf2b8b5570c",
+      "countEligible": false,
+      "wallMounted": false,
+      "mountElevation": 0.0,
+      "mountHeightReference": 0.0,
+      "mountHeightRequired": false,
+      "supportSurfaces": [],
+      "solids": null,
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    },
+    {
+      "id": "ois.decor.wall-clock",
+      "version": "2.0.0",
+      "file": "ois.decor.wall-clock@2.0.0",
+      "name": "Oak wall clock",
+      "category": "decor",
+      "subtype": "wall-clock",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "wall clock"
+      ],
+      "materials": [
+        "clock-face",
+        "clock-hands",
+        "brass",
+        "oak"
+      ],
+      "colours": [],
+      "slots": [
+        "clock-face",
+        "clock-hands",
+        "brass",
+        "oak"
+      ],
+      "width": 0.30000001192092896,
+      "depth": 0.05999999865889549,
+      "height": 0.30000001192092896,
+      "minX": -0.15000000596046448,
+      "maxX": 0.15000000596046448,
+      "minZ": -0.029999999329447746,
+      "maxZ": 0.029999999329447746,
+      "triangles": 7400,
+      "modelBytes": 1257428,
+      "thumbnailBytes": 70606,
+      "sha256": "189d7521948d491a58d55ca863e127341aba2b71a475e14e88ba3b9dac85e293",
+      "thumbnailSha256": "17613b675a5ced536013f4d73da4dcf6694cb98df73609af702f7d5c08618806",
+      "countEligible": false,
+      "wallMounted": true,
+      "mountElevation": 1.4,
+      "mountHeightReference": 0.0,
+      "mountHeightRequired": false,
+      "supportSurfaces": [],
+      "solids": null,
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    },
+    {
+      "id": "ois.decor.floating-shelf",
+      "version": "2.1.0",
+      "file": "ois.decor.floating-shelf@2.1.0",
+      "name": "Oak floating shelf",
+      "category": "storage",
+      "subtype": "floating-shelf",
+      "theme": "soft-japandi",
+      "rooms": [
+        "living",
+        "dining",
+        "bedroom",
+        "office"
+      ],
+      "aliases": [
+        "floating shelf"
+      ],
+      "materials": [
+        "oak"
+      ],
+      "colours": [],
+      "slots": [
+        "oak"
+      ],
+      "width": 0.8999999761581421,
+      "depth": 0.25,
+      "height": 0.05000000074505806,
+      "minX": -0.44999998807907104,
+      "maxX": 0.44999998807907104,
+      "minZ": -0.125,
+      "maxZ": 0.125,
+      "triangles": 400,
+      "modelBytes": 155360,
+      "thumbnailBytes": 37740,
+      "sha256": "9b0c394bac2dae6538aad4d481582d598a7c4c3e7b0c2c6a0e0c2115f9974a4a",
+      "thumbnailSha256": "6be667624683157902c5f85a8b57d9d524aca854010da3edc751d6f09426759f",
+      "countEligible": false,
+      "wallMounted": true,
+      "mountElevation": 1.15,
+      "mountHeightReference": 0.05,
+      "mountHeightRequired": false,
+      "supportSurfaces": [
+        {
+          "minX": -0.435,
+          "maxX": 0.435,
+          "minZ": -0.11,
+          "maxZ": 0.11,
+          "height": 0.05000000074505806
+        }
+      ],
+      "solids": [
+        {
+          "minX": -0.44999998807907104,
+          "maxX": 0.44999998807907104,
+          "minZ": -0.125,
+          "maxZ": 0.125,
+          "bottom": 0,
+          "top": 0.05000000074505806
+        }
+      ],
+      "licence": "LicenseRef-OIS-Original-Project",
+      "source": "Tools/Decor/prepare-decor.py"
+    }
+  ]
+}

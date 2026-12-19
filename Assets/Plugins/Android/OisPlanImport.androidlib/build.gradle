@@ -1,0 +1,23 @@
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'ca.ois.planimport'
+    compileSdk getProperty('unity.compileSdkVersion') as int
+
+    compileOptions {
+        sourceCompatibility JavaVersion.valueOf(getProperty('unity.javaCompatibilityVersion'))
+        targetCompatibility JavaVersion.valueOf(getProperty('unity.javaCompatibilityVersion'))
+    }
+
+    defaultConfig {
+        minSdk getProperty('unity.minSdkVersion') as int
+        targetSdk getProperty('unity.targetSdkVersion') as int
+        consumerProguardFiles 'proguard-rules.pro'
+    }
+}
+
+// Bundled Latin model is available on first launch without a model download.
+repositories { google(); mavenCentral() }
+dependencies {
+    implementation 'com.google.mlkit:text-recognition:16.0.1'
+}

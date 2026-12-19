@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OIS · Phone scan</title>
+  <link rel="stylesheet" href="style.css" />
+  <main>
+    <header><strong>OIS</strong> Phone scan</header>
+    <div class="layout">
+      <section>
+        <div class="row">
+          <input
+            id="ip"
+            aria-label="DroidCam WiFi IP"
+            placeholder="DroidCam WiFi IP"
+            autocomplete="off"
+          />
+          <button id="connect" class="primary">Connect</button>
+          <select id="camera" aria-label="Windows camera">
+            <option value="">Default camera</option>
+          </select>
+          <button id="start">Start camera</button>
+          <button id="stop" disabled>Stop &amp; clear</button>
+        </div>
+        <div id="stage">
+          <img id="feed" hidden alt="Phone feed" />
+          <video id="video" muted playsinline hidden></video>
+          <canvas id="frame" hidden></canvas>
+          <div id="intro">
+            Enter the iPhone’s DroidCam IP on trusted Wi-Fi<br />or select a Windows camera.
+          </div>
+        </div>
+        <div class="row">
+          <button id="freeze" disabled class="primary">Freeze</button>
+          <button id="timer" disabled>Freeze in 8 s</button>
+          <button id="undo" disabled>Undo mark</button>
+          <button id="reset">Clear marks</button>
+          <button id="load">Open photo</button
+          ><input type="file" hidden id="file" accept="image/jpeg,image/png,image/webp" />
+          <button id="demo">Try sample</button>
+        </div>
+        <p id="guide"></p>
+        <div id="strip"></div>
+        <p id="status" role="status"></p>
+      </section>
+      <aside>
+        <select id="mode" aria-label="Measurement method">
+          <option value="rectangle">Measured rectangle</option>
+          <option value="floor">Floor projection · one frame</option>
+        </select>
+        <div id="fields">
+          <label
+            ><span id="w">Wall 1–2</span> [m]<input id="width" type="number" step="any" min="0" max="30"
+          /></label>
+          <label
+            ><span id="d">Wall 2–3</span> [m]<input id="depth" type="number" step="any" min="0" max="30"
+          /></label>
+          <label>Height [m]<input id="height" type="number" step="any" min="2.2" max="5" /></label>
+        </div>
+        <canvas id="plan" width="640" height="440" aria-label="Floor plan"></canvas>
+        <div id="summary"></div>
+        <div id="lengths"></div>
+        <div class="row">
+          <button class="primary" disabled id="review">Review in Unity</button>
+          <button disabled id="save">Save JSON</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <script type="module" src="app.mjs"></script>
+</html>

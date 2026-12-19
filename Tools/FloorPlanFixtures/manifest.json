@@ -1,0 +1,1166 @@
+{
+  "schemaVersion": 1,
+  "limits": {
+    "fileBytes": 26214400,
+    "pdfPages": 20,
+    "imagePixels": 24000000,
+    "floors": 2,
+    "previewMaxSidePx": 2048
+  },
+  "pdfReferenceDpi": 144,
+  "cases": [
+    {
+      "path": "fixtures/01-vector-cottage.pdf",
+      "class": "vector",
+      "expected": "preview",
+      "bytes": 2010,
+      "sha256": "8cff460746c1e1714e34a64ebfca63f6f9e18f3196bd06582b2f74747762c4d8",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Cedar cottage",
+          "role": "floor",
+          "frame": "displayed-pdf-at-144dpi",
+          "sizePx": [
+            1200,
+            800
+          ],
+          "calibration": {
+            "startPx": [
+              240,
+              187
+            ],
+            "endPx": [
+              992,
+              187
+            ],
+            "lengthPx": 752.0,
+            "metres": 9.4
+          },
+          "independent": {
+            "startPx": [
+              191,
+              236
+            ],
+            "endPx": [
+              191,
+              654
+            ],
+            "lengthPx": 418.0,
+            "metres": 5.225
+          },
+          "cropBoxInAuthoredPx": [
+            0,
+            0,
+            1200,
+            800
+          ],
+          "clockwiseRotationDegrees": 0
+        }
+      ]
+    },
+    {
+      "path": "fixtures/02-scanned-flat.pdf",
+      "class": "raster",
+      "expected": "preview",
+      "bytes": 1006449,
+      "sha256": "e79ae9b495419d9b5fc16b057af6bbe4d7089ab9e95ac5218d72df689c266e41",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Linden flat",
+          "role": "floor",
+          "frame": "displayed-pdf-at-144dpi",
+          "sizePx": [
+            1200,
+            800
+          ],
+          "calibration": {
+            "startPx": [
+              225,
+              178
+            ],
+            "endPx": [
+              1015,
+              178
+            ],
+            "lengthPx": 790.0,
+            "metres": 7.9
+          },
+          "independent": {
+            "startPx": [
+              176,
+              227
+            ],
+            "endPx": [
+              176,
+              631
+            ],
+            "lengthPx": 404.0,
+            "metres": 4.04
+          },
+          "cropBoxInAuthoredPx": [
+            0,
+            0,
+            1200,
+            800
+          ],
+          "clockwiseRotationDegrees": 0
+        }
+      ]
+    },
+    {
+      "path": "fixtures/03-rotated-annex.pdf",
+      "class": "vector",
+      "expected": "preview",
+      "bytes": 1937,
+      "sha256": "ff9929868bede0afc659a81801eb63b2d629d4bb0a0fe4044aea25bb477f0abb",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Pine annex",
+          "role": "floor",
+          "frame": "displayed-pdf-at-144dpi",
+          "sizePx": [
+            800,
+            1200
+          ],
+          "calibration": {
+            "startPx": [
+              601,
+              282
+            ],
+            "endPx": [
+              601,
+              991
+            ],
+            "lengthPx": 709.0,
+            "metres": 10.635
+          },
+          "independent": {
+            "startPx": [
+              552,
+              233
+            ],
+            "endPx": [
+              162,
+              233
+            ],
+            "lengthPx": 390.0,
+            "metres": 5.85
+          },
+          "cropBoxInAuthoredPx": [
+            0,
+            0,
+            1200,
+            800
+          ],
+          "clockwiseRotationDegrees": 90
+        }
+      ]
+    },
+    {
+      "path": "fixtures/04-offset-crop-rotated.pdf",
+      "class": "vector",
+      "expected": "preview",
+      "bytes": 1960,
+      "sha256": "93055be63bbfb4c06c55bc1d5e8c604565a45e634e528484d47f1de65ae5f7e4",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Ash courtyard",
+          "role": "floor",
+          "frame": "displayed-pdf-at-144dpi",
+          "sizePx": [
+            661,
+            1076
+          ],
+          "calibration": {
+            "startPx": [
+              94,
+              890
+            ],
+            "endPx": [
+              94,
+              196
+            ],
+            "lengthPx": 694.0,
+            "metres": 8.675
+          },
+          "independent": {
+            "startPx": [
+              143,
+              939
+            ],
+            "endPx": [
+              541,
+              939
+            ],
+            "lengthPx": 398.0,
+            "metres": 4.975
+          },
+          "cropBoxInAuthoredPx": [
+            80,
+            100,
+            1156,
+            761
+          ],
+          "clockwiseRotationDegrees": 270
+        }
+      ]
+    },
+    {
+      "path": "fixtures/05-annotated-two-floor-pack.pdf",
+      "class": "vector",
+      "expected": "preview",
+      "bytes": 4109,
+      "sha256": "558f893370ca108720ff5a67af7485c2dd34762dab27e047fe43e80af5392230",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Cover",
+          "role": "non-floor"
+        },
+        {
+          "page": 2,
+          "label": "Row house - ground",
+          "role": "floor",
+          "frame": "displayed-pdf-at-144dpi",
+          "sizePx": [
+            1200,
+            800
+          ],
+          "calibration": {
+            "startPx": [
+              252,
+              197
+            ],
+            "endPx": [
+              989,
+              197
+            ],
+            "lengthPx": 737.0,
+            "metres": 9.2125
+          },
+          "independent": {
+            "startPx": [
+              203,
+              246
+            ],
+            "endPx": [
+              203,
+              656
+            ],
+            "lengthPx": 410.0,
+            "metres": 5.125
+          },
+          "cropBoxInAuthoredPx": [
+            0,
+            0,
+            1200,
+            800
+          ],
+          "clockwiseRotationDegrees": 0
+        },
+        {
+          "page": 3,
+          "label": "Row house - upper",
+          "role": "floor",
+          "frame": "displayed-pdf-at-144dpi",
+          "sizePx": [
+            1200,
+            800
+          ],
+          "calibration": {
+            "startPx": [
+              252,
+              197
+            ],
+            "endPx": [
+              989,
+              197
+            ],
+            "lengthPx": 737.0,
+            "metres": 9.2125
+          },
+          "independent": {
+            "startPx": [
+              203,
+              246
+            ],
+            "endPx": [
+              203,
+              656
+            ],
+            "lengthPx": 410.0,
+            "metres": 5.125
+          },
+          "cropBoxInAuthoredPx": [
+            0,
+            0,
+            1200,
+            800
+          ],
+          "clockwiseRotationDegrees": 0
+        }
+      ],
+      "pdfPageLabels": [
+        "Cover",
+        "Ground",
+        "Upper"
+      ]
+    },
+    {
+      "path": "fixtures/06-duplex-ground.pdf",
+      "class": "vector",
+      "expected": "preview",
+      "bytes": 2004,
+      "sha256": "acd68f778210fd8ebf6e07820c594d0751a0b7cbcfed02d25d29fa5434de4552",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Elm duplex - ground",
+          "role": "floor",
+          "frame": "displayed-pdf-at-144dpi",
+          "sizePx": [
+            1200,
+            800
+          ],
+          "calibration": {
+            "startPx": [
+              220,
+              192
+            ],
+            "endPx": [
+              1008,
+              192
+            ],
+            "lengthPx": 788.0,
+            "metres": 7.88
+          },
+          "independent": {
+            "startPx": [
+              171,
+              241
+            ],
+            "endPx": [
+              171,
+              670
+            ],
+            "lengthPx": 429.0,
+            "metres": 4.29
+          },
+          "cropBoxInAuthoredPx": [
+            0,
+            0,
+            1200,
+            800
+          ],
+          "clockwiseRotationDegrees": 0
+        }
+      ]
+    },
+    {
+      "path": "fixtures/07-duplex-upper.pdf",
+      "class": "vector",
+      "expected": "preview",
+      "bytes": 2012,
+      "sha256": "ccc14c04571fa21de2cdbfdfa2ff04a2c9b5fb57d211cd9f06a79ea866dbcbc6",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Elm duplex - upper",
+          "role": "floor",
+          "frame": "displayed-pdf-at-144dpi",
+          "sizePx": [
+            1200,
+            800
+          ],
+          "calibration": {
+            "startPx": [
+              220,
+              192
+            ],
+            "endPx": [
+              1008,
+              192
+            ],
+            "lengthPx": 788.0,
+            "metres": 7.88
+          },
+          "independent": {
+            "startPx": [
+              171,
+              241
+            ],
+            "endPx": [
+              171,
+              670
+            ],
+            "lengthPx": 429.0,
+            "metres": 4.29
+          },
+          "cropBoxInAuthoredPx": [
+            0,
+            0,
+            1200,
+            800
+          ],
+          "clockwiseRotationDegrees": 0
+        }
+      ]
+    },
+    {
+      "path": "fixtures/08-duplex-upper-24mp.png",
+      "class": "raster",
+      "expected": "preview",
+      "bytes": 171768,
+      "sha256": "c6f34d5edb9053874d59e032846b3e053e7e6b5d08fb7fc416df8a9d5562ceab",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Elm duplex - upper",
+          "role": "floor",
+          "frame": "oriented-image",
+          "sizePx": [
+            6000,
+            4000
+          ],
+          "calibration": {
+            "startPx": [
+              1100,
+              960
+            ],
+            "endPx": [
+              5040,
+              960
+            ],
+            "lengthPx": 3940.0,
+            "metres": 7.88
+          },
+          "independent": {
+            "startPx": [
+              855,
+              1205
+            ],
+            "endPx": [
+              855,
+              3350
+            ],
+            "lengthPx": 2145.0,
+            "metres": 4.29
+          }
+        }
+      ]
+    },
+    {
+      "path": "fixtures/09-clean-studio.jpg",
+      "class": "raster",
+      "expected": "preview",
+      "bytes": 73479,
+      "sha256": "f9397c6213edc88e050be22bad98317f0bbdfced67763d2e1f2a9cb0a485456f",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Birch studio",
+          "role": "floor",
+          "frame": "oriented-image",
+          "sizePx": [
+            1500,
+            1000
+          ],
+          "calibration": {
+            "startPx": [
+              310.0,
+              242.5
+            ],
+            "endPx": [
+              1215.0,
+              242.5
+            ],
+            "lengthPx": 905.0,
+            "metres": 9.05
+          },
+          "independent": {
+            "startPx": [
+              248.75,
+              303.75
+            ],
+            "endPx": [
+              248.75,
+              805.0
+            ],
+            "lengthPx": 501.25,
+            "metres": 5.0125
+          }
+        }
+      ]
+    },
+    {
+      "path": "fixtures/10-straight-photo.png",
+      "class": "photo",
+      "expected": "preview",
+      "bytes": 992032,
+      "sha256": "7f5584cfa77077ee320dce0bf384b40d99d69a1cdb8c06131e2730d49ee6014d",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Oak garden suite",
+          "role": "floor",
+          "frame": "oriented-image",
+          "sizePx": [
+            1430,
+            1040
+          ],
+          "calibration": {
+            "startPx": [
+              344.0,
+              295.0
+            ],
+            "endPx": [
+              1099.0,
+              295.0
+            ],
+            "lengthPx": 755.0,
+            "metres": 7.55
+          },
+          "independent": {
+            "startPx": [
+              295.0,
+              344.0
+            ],
+            "endPx": [
+              295.0,
+              759.0
+            ],
+            "lengthPx": 415.0,
+            "metres": 4.15
+          },
+          "photo": {
+            "orientedImageSizePx": [
+              1430,
+              1040
+            ],
+            "cornersInOrientedImagePx": [
+              [
+                118,
+                117
+              ],
+              [
+                1318,
+                117
+              ],
+              [
+                1318,
+                917
+              ],
+              [
+                118,
+                917
+              ]
+            ],
+            "targetWidthToHeight": [
+              3,
+              2
+            ],
+            "requiresRectification": false,
+            "calibrationInOrientedImage": {
+              "startPx": [
+                344.0,
+                295.0
+              ],
+              "endPx": [
+                1099.0,
+                295.0
+              ],
+              "lengthPx": 755.0,
+              "metres": 7.55
+            },
+            "independentInOrientedImage": {
+              "startPx": [
+                295.0,
+                344.0
+              ],
+              "endPx": [
+                295.0,
+                759.0
+              ],
+              "lengthPx": 415.0,
+              "metres": 4.15
+            }
+          }
+        }
+      ]
+    },
+    {
+      "path": "fixtures/11-exif-orientation-photo.jpg",
+      "class": "photo",
+      "expected": "preview",
+      "bytes": 165266,
+      "sha256": "24dfe72c490bd337ff9070e48bd176be3b6494c2f5018043c6e0ed78ba901ea0",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Maple extension",
+          "role": "floor",
+          "frame": "oriented-image",
+          "sizePx": [
+            1430,
+            1040
+          ],
+          "calibration": {
+            "startPx": [
+              384.0,
+              309.0
+            ],
+            "endPx": [
+              1128.0,
+              309.0
+            ],
+            "lengthPx": 744.0,
+            "metres": 9.3
+          },
+          "independent": {
+            "startPx": [
+              335.0,
+              358.0
+            ],
+            "endPx": [
+              335.0,
+              769.0
+            ],
+            "lengthPx": 411.0,
+            "metres": 5.1375
+          },
+          "photo": {
+            "orientedImageSizePx": [
+              1430,
+              1040
+            ],
+            "cornersInOrientedImagePx": [
+              [
+                118,
+                117
+              ],
+              [
+                1318,
+                117
+              ],
+              [
+                1318,
+                917
+              ],
+              [
+                118,
+                917
+              ]
+            ],
+            "targetWidthToHeight": [
+              3,
+              2
+            ],
+            "requiresRectification": false,
+            "calibrationInOrientedImage": {
+              "startPx": [
+                384.0,
+                309.0
+              ],
+              "endPx": [
+                1128.0,
+                309.0
+              ],
+              "lengthPx": 744.0,
+              "metres": 9.3
+            },
+            "independentInOrientedImage": {
+              "startPx": [
+                335.0,
+                358.0
+              ],
+              "endPx": [
+                335.0,
+                769.0
+              ],
+              "lengthPx": 411.0,
+              "metres": 5.1375
+            }
+          }
+        }
+      ],
+      "exifOrientation": 6,
+      "encodedImageSizePx": [
+        1040,
+        1430
+      ]
+    },
+    {
+      "path": "fixtures/12-keystone-photo.jpg",
+      "class": "photo",
+      "expected": "preview",
+      "bytes": 233727,
+      "sha256": "598b1c776f09a31a4752d8c2b73e5e1eb07bb7b179dd8ba5f2dfc4e04a7ac162",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Willow lane",
+          "role": "floor",
+          "frame": "rectified-paper",
+          "sizePx": [
+            1200,
+            800
+          ],
+          "calibration": {
+            "startPx": [
+              230,
+              201
+            ],
+            "endPx": [
+              984,
+              201
+            ],
+            "lengthPx": 754.0,
+            "metres": 7.54
+          },
+          "independent": {
+            "startPx": [
+              181,
+              250
+            ],
+            "endPx": [
+              181,
+              656
+            ],
+            "lengthPx": 406.0,
+            "metres": 4.06
+          },
+          "photo": {
+            "orientedImageSizePx": [
+              1460,
+              1110
+            ],
+            "cornersInOrientedImagePx": [
+              [
+                228,
+                169
+              ],
+              [
+                1243,
+                69
+              ],
+              [
+                1335,
+                910
+              ],
+              [
+                134,
+                1010
+              ]
+            ],
+            "targetWidthToHeight": [
+              3,
+              2
+            ],
+            "requiresRectification": true,
+            "calibrationInOrientedImage": {
+              "startPx": [
+                406.506,
+                336.082
+              ],
+              "endPx": [
+                1070.196,
+                272.931
+              ],
+              "lengthPx": 666.688,
+              "metres": 7.54
+            },
+            "independentInOrientedImage": {
+              "startPx": [
+                360.136,
+                387.764
+              ],
+              "endPx": [
+                325.604,
+                821.943
+              ],
+              "lengthPx": 435.55,
+              "metres": 4.06
+            }
+          }
+        }
+      ]
+    },
+    {
+      "path": "fixtures/13-oblique-photo.jpg",
+      "class": "photo",
+      "expected": "preview",
+      "bytes": 246306,
+      "sha256": "0d87357cf2c0ce5c2de5ca9bdc3810e3cf443f83047058da2894abf6f23517fc",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Hazel bungalow",
+          "role": "floor",
+          "frame": "rectified-paper",
+          "sizePx": [
+            1200,
+            800
+          ],
+          "calibration": {
+            "startPx": [
+              240,
+              177
+            ],
+            "endPx": [
+              1000,
+              177
+            ],
+            "lengthPx": 760.0,
+            "metres": 7.6
+          },
+          "independent": {
+            "startPx": [
+              191,
+              226
+            ],
+            "endPx": [
+              191,
+              646
+            ],
+            "lengthPx": 420.0,
+            "metres": 4.2
+          },
+          "photo": {
+            "orientedImageSizePx": [
+              1460,
+              1110
+            ],
+            "cornersInOrientedImagePx": [
+              [
+                154,
+                74
+              ],
+              [
+                1297,
+                177
+              ],
+              [
+                1142,
+                1021
+              ],
+              [
+                231,
+                861
+              ]
+            ],
+            "targetWidthToHeight": [
+              3,
+              2
+            ],
+            "requiresRectification": true,
+            "calibrationInOrientedImage": {
+              "startPx": [
+                371.545,
+                300.703
+              ],
+              "endPx": [
+                1058.09,
+                377.921
+              ],
+              "lengthPx": 690.874,
+              "metres": 7.6
+            },
+            "independentInOrientedImage": {
+              "startPx": [
+                333.646,
+                349.827
+              ],
+              "endPx": [
+                357.299,
+                756.179
+              ],
+              "lengthPx": 407.04,
+              "metres": 4.2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "path": "fixtures/14-unmeasured-sketch.png",
+      "class": "raster",
+      "expected": "preview",
+      "bytes": 19146,
+      "sha256": "dcdb8ba98544e4729cf110158410ac5cfa83eb593382ce6a9f62fb679f5f3e2c",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Juniper sketch",
+          "role": "unverified-floor",
+          "frame": "oriented-image",
+          "sizePx": [
+            1200,
+            800
+          ],
+          "calibration": null,
+          "independent": null
+        }
+      ],
+      "expectedScaleState": "unverified",
+      "referenceOnlyMetres": {
+        "horizontal": 10.725,
+        "vertical": 6.27
+      }
+    },
+    {
+      "path": "fixtures/15-page-limit-20.pdf",
+      "class": "vector",
+      "expected": "preview",
+      "bytes": 17850,
+      "sha256": "756734409a646b3522f4552bd3b3822153c1de22657375cb405f71bad5f0a0b1",
+      "pages": [
+        {
+          "page": 1,
+          "label": "Notes 01",
+          "role": "non-floor"
+        },
+        {
+          "page": 2,
+          "label": "Notes 02",
+          "role": "non-floor"
+        },
+        {
+          "page": 3,
+          "label": "Notes 03",
+          "role": "non-floor"
+        },
+        {
+          "page": 4,
+          "label": "Notes 04",
+          "role": "non-floor"
+        },
+        {
+          "page": 5,
+          "label": "Notes 05",
+          "role": "non-floor"
+        },
+        {
+          "page": 6,
+          "label": "Notes 06",
+          "role": "non-floor"
+        },
+        {
+          "page": 7,
+          "label": "Notes 07",
+          "role": "non-floor"
+        },
+        {
+          "page": 8,
+          "label": "Notes 08",
+          "role": "non-floor"
+        },
+        {
+          "page": 9,
+          "label": "Notes 09",
+          "role": "non-floor"
+        },
+        {
+          "page": 10,
+          "label": "Notes 10",
+          "role": "non-floor"
+        },
+        {
+          "page": 11,
+          "label": "Notes 11",
+          "role": "non-floor"
+        },
+        {
+          "page": 12,
+          "label": "Notes 12",
+          "role": "non-floor"
+        },
+        {
+          "page": 13,
+          "label": "Notes 13",
+          "role": "non-floor"
+        },
+        {
+          "page": 14,
+          "label": "Notes 14",
+          "role": "non-floor"
+        },
+        {
+          "page": 15,
+          "label": "Notes 15",
+          "role": "non-floor"
+        },
+        {
+          "page": 16,
+          "label": "Notes 16",
+          "role": "non-floor"
+        },
+        {
+          "page": 17,
+          "label": "Notes 17",
+          "role": "non-floor"
+        },
+        {
+          "page": 18,
+          "label": "Notes 18",
+          "role": "non-floor"
+        },
+        {
+          "page": 19,
+          "label": "Notes 19",
+          "role": "non-floor"
+        },
+        {
+          "page": 20,
+          "label": "Spruce loft",
+          "role": "floor",
+          "frame": "displayed-pdf-at-144dpi",
+          "sizePx": [
+            1200,
+            800
+          ],
+          "calibration": {
+            "startPx": [
+              251,
+              185
+            ],
+            "endPx": [
+              980,
+              185
+            ],
+            "lengthPx": 729.0,
+            "metres": 9.1125
+          },
+          "independent": {
+            "startPx": [
+              202,
+              234
+            ],
+            "endPx": [
+              202,
+              650
+            ],
+            "lengthPx": 416.0,
+            "metres": 5.2
+          },
+          "cropBoxInAuthoredPx": [
+            0,
+            0,
+            1200,
+            800
+          ],
+          "clockwiseRotationDegrees": 0
+        }
+      ],
+      "pdfPageLabels": [
+        "Notes 01",
+        "Notes 02",
+        "Notes 03",
+        "Notes 04",
+        "Notes 05",
+        "Notes 06",
+        "Notes 07",
+        "Notes 08",
+        "Notes 09",
+        "Notes 10",
+        "Notes 11",
+        "Notes 12",
+        "Notes 13",
+        "Notes 14",
+        "Notes 15",
+        "Notes 16",
+        "Notes 17",
+        "Notes 18",
+        "Notes 19",
+        "Loft"
+      ]
+    },
+    {
+      "path": "fixtures/16-truncated.pdf",
+      "class": "invalid",
+      "expected": "reject",
+      "bytes": 1639,
+      "sha256": "7fa096aaa42b71ec970a129a3f41c95fd0f40a002311bfc1db0851c5a98303d1",
+      "reason": "malformed-pdf"
+    },
+    {
+      "path": "fixtures/17-password-required.pdf",
+      "class": "invalid",
+      "expected": "reject",
+      "bytes": 2324,
+      "sha256": "f3857425b7cc749ba7d6052ca4601fbc53d2c5bfdac7dc8837c8f15ae21dee34",
+      "reason": "password-required"
+    },
+    {
+      "path": "generated/18-over-byte.png",
+      "class": "invalid",
+      "expected": "reject",
+      "bytes": 26214401,
+      "sha256": "aae409de9957a221e4d5eda00c6d5a20442b538a216f09b1bbc92149b6106858",
+      "reason": "file-too-large",
+      "encodedImageSizePx": [
+        1200,
+        800
+      ]
+    },
+    {
+      "path": "fixtures/19-over-pages-21.pdf",
+      "class": "invalid",
+      "expected": "reject",
+      "bytes": 23597,
+      "sha256": "2796592f7f049b269b52e070a04fe10dc94acbbc3106da05668c52b52cb9b0ca",
+      "reason": "too-many-pages",
+      "pdfPageCount": 21
+    },
+    {
+      "path": "fixtures/20-over-pixels.png",
+      "class": "invalid",
+      "expected": "reject",
+      "bytes": 97325,
+      "sha256": "cad2f4554f2bb862b5bf10e44237850c14d76e961139806d702aa8da5076011a",
+      "reason": "too-many-pixels",
+      "encodedImageSizePx": [
+        6000,
+        4001
+      ]
+    }
+  ],
+  "floorAssignments": [
+    {
+      "scenario": "Multipage with cover skipped",
+      "lower": [
+        "05",
+        2
+      ],
+      "upper": [
+        "05",
+        3
+      ]
+    },
+    {
+      "scenario": "Two separate PDFs",
+      "lower": [
+        "06",
+        1
+      ],
+      "upper": [
+        "07",
+        1
+      ]
+    },
+    {
+      "scenario": "Mixed PDF and PNG",
+      "lower": [
+        "06",
+        1
+      ],
+      "upper": [
+        "08",
+        1
+      ]
+    }
+  ]
+}

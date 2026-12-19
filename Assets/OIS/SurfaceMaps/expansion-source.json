@@ -1,0 +1,1011 @@
+{
+  "version": "2.0.0",
+  "licence": "LicenseRef-OIS-Original-Project",
+  "source": "Tools/Decor/prepare-surface-expansion.py",
+  "sourceSha256": "1bc761ff40f793145bd9d9ad3626db5797351ac6fa3edef2c7bb451781f2fa9b",
+  "existingWallCount": 7,
+  "existingFloorCount": 10,
+  "addedWallCount": 17,
+  "addedFloorCount": 20,
+  "maps": [
+    {
+      "id": "oak-parquet",
+      "kind": "floor",
+      "recipe": "oak-parquet",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "oak-parquet-colour.png",
+          "sha256": "61f3497d7828232bb97b9baa35a87d240b1085d9605098a1a69404b66de14dae",
+          "guid": "b3a9371dcd21556897dc394de53b0ac9"
+        },
+        "normal": {
+          "file": "oak-parquet-normal.png",
+          "sha256": "597eb44f2bbc1d4f4afa89919bf7dd777c5a22e3fe19440b7bde1466b7a98ab5",
+          "guid": "c72a69a00b0e50938f90def895b43251"
+        },
+        "smoothness": {
+          "file": "oak-parquet-smoothness.png",
+          "sha256": "12896676376a6081664ad2438a80da449983abc8f9a5cfb3d0d009c967ae8048",
+          "guid": "376beb2baf1f57dcbe984c980fe86acf"
+        }
+      },
+      "materialSha256": "4776a1f338b66578804011b14853485d3cd9998f4d700b1760431cc9de7cdc73"
+    },
+    {
+      "id": "ash",
+      "kind": "floor",
+      "recipe": "ash",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "ash-colour.png",
+          "sha256": "afddcc39b9f381d5674855b732a127cabad1c18f9f5d888026f0a02b18230e65",
+          "guid": "827fab0c3bfe5964b33e9bdcfa19edb4"
+        },
+        "normal": {
+          "file": "ash-normal.png",
+          "sha256": "3c204800553157ce0915e7caf3e48431b2e18c86e53dc30551c4014d39ce365e",
+          "guid": "af3b518c786854cd85af71d3d96c03a6"
+        },
+        "smoothness": {
+          "file": "ash-smoothness.png",
+          "sha256": "9dab9f3e8a40825ddd62259506734c1ac36df28881c858615a7c8bdaafb39872",
+          "guid": "a6139ef333655e3bb024874f226dd981"
+        }
+      },
+      "materialSha256": "90db89e22d8a38023f8c034a3a261d6411eeba24620ec367bcf68e767c71f91c"
+    },
+    {
+      "id": "cork",
+      "kind": "floor",
+      "recipe": "cork",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "cork-colour.png",
+          "sha256": "4956b8156f13773475a0636d9260567236d1088ea7fee750345ab5a1a7a1b11c",
+          "guid": "82d4fd8d33d95a358e7771b1aa2bdd09"
+        },
+        "normal": {
+          "file": "cork-normal.png",
+          "sha256": "2f4a03eea70c1ec014bde3769217bd57ede189b275952075b1083cf149615b63",
+          "guid": "5c1b1e9dce1b54a1a0d16d636588032e"
+        },
+        "smoothness": {
+          "file": "cork-smoothness.png",
+          "sha256": "08268673d9662bbde50e419f85ccf6058959dcfa5a565c8a7f1d2d55af36bd7c",
+          "guid": "9aa0cde932d950f9a16ee798e1cf11d1"
+        }
+      },
+      "materialSha256": "9c28d58f692c28815350d8e0fa3ebdc79616589895a0e24b41c3a808946ab9aa"
+    },
+    {
+      "id": "travertine",
+      "kind": "floor",
+      "recipe": "travertine",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "travertine-colour.png",
+          "sha256": "9583cb200b09561ad3d3159352d4299b9a93031ae67442838e712dce8a13b3d5",
+          "guid": "01d294271bb75f12955eba17b8721627"
+        },
+        "normal": {
+          "file": "travertine-normal.png",
+          "sha256": "0a4b2eb8d0e27807ab4e32f9e7dc316675f45cd51ae6507a18d47d8330f9622f",
+          "guid": "50c44ab955835b66b20e178f3c43e7fa"
+        },
+        "smoothness": {
+          "file": "travertine-smoothness.png",
+          "sha256": "931fa7e53d7788ec5c18eca02a1eff5f8431873bc0e69e400db4dfcfce76b584",
+          "guid": "8636f154565b5a52af540150d4ac3296"
+        }
+      },
+      "materialSha256": "7fa7e14b18522982e33403bb22e50ee126c67a95d8246e0c97721092a3499de6"
+    },
+    {
+      "id": "limestone",
+      "kind": "floor",
+      "recipe": "limestone",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "limestone-colour.png",
+          "sha256": "5e8a1d04db02dfe51d7ddca11650f0171d2f1f9dc49aae546e65dad5a92ec8e6",
+          "guid": "cb009a9dc1f05434b5e36e4abb187c28"
+        },
+        "normal": {
+          "file": "limestone-normal.png",
+          "sha256": "11d3b594e687ee92cbc30af47f97ee3c67166e68689b9ddc8d2b309e0b8016e8",
+          "guid": "b8858e45e9395909a236135ea170dff4"
+        },
+        "smoothness": {
+          "file": "limestone-smoothness.png",
+          "sha256": "c6471e162ed2005382f50410b357ff3221e07fdee91599f925ee78c82f2cfa7e",
+          "guid": "3b40e246c5c45a8fa77b83bfdfd785be"
+        }
+      },
+      "materialSha256": "8a00684d2a32e73976fed632f75a0f178763bff1539455fb197e983829d7dc4b"
+    },
+    {
+      "id": "sandstone",
+      "kind": "floor",
+      "recipe": "sandstone",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "sandstone-colour.png",
+          "sha256": "a0956b8e1e9b53eb461f724c5dc897eb4adbaac15ddb03a61abc0681b2024d57",
+          "guid": "445c25f57d1e51fa81002cb788afe240"
+        },
+        "normal": {
+          "file": "sandstone-normal.png",
+          "sha256": "97d595324dee5aed2c47d98331266e5f639b482751d525100262340ed4cbd786",
+          "guid": "8fa956fc80f351dbb925566dfc976d38"
+        },
+        "smoothness": {
+          "file": "sandstone-smoothness.png",
+          "sha256": "b9b5aa3dc4f7ea2696f765a6a6bf67367e24ab925065d80afa7127cd454a7fc4",
+          "guid": "cbe52c34002b57a8ad5c659030013173"
+        }
+      },
+      "materialSha256": "bbd7874864bf3200fbae20ba0c72e62768d0ed18a7b58e70f59272c136456272"
+    },
+    {
+      "id": "granite",
+      "kind": "floor",
+      "recipe": "granite",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "granite-colour.png",
+          "sha256": "05914650ed52b8f8ff90d81c6a21eb634a807d3df11d9d34546a0988dc17b253",
+          "guid": "3b3017fc9c6857b298cc9e243f4c17a5"
+        },
+        "normal": {
+          "file": "granite-normal.png",
+          "sha256": "27ebbbeb918619adefd00b8688f71373664e9d227feb4d41c5fb4783ef67d0f4",
+          "guid": "861481a5bd8558b3bf608cc3e4984786"
+        },
+        "smoothness": {
+          "file": "granite-smoothness.png",
+          "sha256": "611460a451b5ade2e72e7eb1674e664485acb7bd13766b5d339d6b41676271a5",
+          "guid": "f5c7eb03495e5e2781dbf945ba9e37f1"
+        }
+      },
+      "materialSha256": "e5cb24c74bfb8ffb6d6d9a8e14b89659e073a3a5827cd2ad2d6b859ca29d01aa"
+    },
+    {
+      "id": "basalt",
+      "kind": "floor",
+      "recipe": "basalt",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "basalt-colour.png",
+          "sha256": "09ca57f132ca9f27908477606e5711507d2e7fd9817419c832f86c4f0a83b8a1",
+          "guid": "df73962cafb052b1bb12eb0c526b298f"
+        },
+        "normal": {
+          "file": "basalt-normal.png",
+          "sha256": "5338501e3fe5c771e9dff8dfe1adfdb22432bdf98f2afa4471db0fb7afeb0a7c",
+          "guid": "766de36421615cbbb32e3a12fdaef897"
+        },
+        "smoothness": {
+          "file": "basalt-smoothness.png",
+          "sha256": "e2092dc68a002dc0173d6b981d8c75824fc4a7a3cfc54f402e3ca67548d88170",
+          "guid": "ab67592de21153b987a3bf083650236b"
+        }
+      },
+      "materialSha256": "a0e9b910704350037fec9fb7404c2fd7355102394373e82adf21e7b83ba55a89"
+    },
+    {
+      "id": "terracotta",
+      "kind": "floor",
+      "recipe": "terracotta",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "terracotta-colour.png",
+          "sha256": "d2b89bd7081fc61262b0de7b6b7ebe8cb834763be26a0190448443adcc55e9f6",
+          "guid": "14c483780e155ce6b83fa1029660cd36"
+        },
+        "normal": {
+          "file": "terracotta-normal.png",
+          "sha256": "754e773a45796ba5f621295989a9fbee9b7ebc122646a21b723e3d7450605ef0",
+          "guid": "e73ad8a2305657f78cf644cffaac6a51"
+        },
+        "smoothness": {
+          "file": "terracotta-smoothness.png",
+          "sha256": "2da53b8fa98d221b7a9fb3272d315d41c88ca0c056b17487daf3c71010129137",
+          "guid": "ecacb681344457faaaaa30dc58e29075"
+        }
+      },
+      "materialSha256": "7f7f3fb57ba402265ab1324ffc8e19d5957796e6930dd611983f13cdaae59a49"
+    },
+    {
+      "id": "saltillo",
+      "kind": "floor",
+      "recipe": "saltillo",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "saltillo-colour.png",
+          "sha256": "866965af05587f980b70328739e46e5c9c71376c64a52e3994eb10828a7067d6",
+          "guid": "0557e7e4269d552484be50373767407a"
+        },
+        "normal": {
+          "file": "saltillo-normal.png",
+          "sha256": "9905136a766df1b22d502ae3aa4abad266055c305756a9da63af057a8a9ac6a5",
+          "guid": "7e47443f4c29594a963ec04bb33d354a"
+        },
+        "smoothness": {
+          "file": "saltillo-smoothness.png",
+          "sha256": "b44d25b726c810dc1ce1598448a8535317e1301860602356761333adc93b648f",
+          "guid": "feb7542844135afb8116c14bcee0a980"
+        }
+      },
+      "materialSha256": "5d54da3b419095292324baca0023e65b5906112426819f624995a958fd4461c2"
+    },
+    {
+      "id": "cement-tile",
+      "kind": "floor",
+      "recipe": "cement-tile",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "cement-tile-colour.png",
+          "sha256": "b03443df8d37ccb1ecffe2909371602315709bdc35b5c62d4ceb2002aa66d806",
+          "guid": "b91f0583bd8d5d788769b377586b7c14"
+        },
+        "normal": {
+          "file": "cement-tile-normal.png",
+          "sha256": "426b09e8a36c97d75de1f235675abdbf8b2af2976235a6e962880e4e876cad24",
+          "guid": "10f89804254e52fe81ef1cb4d26531d9"
+        },
+        "smoothness": {
+          "file": "cement-tile-smoothness.png",
+          "sha256": "66a53cfa8bfb71734e8e090bd083d9ba976142446e82cb133e720dc20963d7de",
+          "guid": "65a8cade47af53ed80c8e98c9bdea7ac"
+        }
+      },
+      "materialSha256": "754a148248aedc0852ae6cbe21621782e7295d55b92ab57ceaf4ea2d5b404600"
+    },
+    {
+      "id": "hex-tile",
+      "kind": "floor",
+      "recipe": "hex-tile",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "hex-tile-colour.png",
+          "sha256": "a2c9ca1e36e20ad2c72da9eb35dbb74211dbffab760353d9ee76b1a3c39f65a8",
+          "guid": "b73067cef70258898f65f4b2db54ab30"
+        },
+        "normal": {
+          "file": "hex-tile-normal.png",
+          "sha256": "ef14072cc774dd586c9674d25dfa9d695b9f788da44d68de5d5bcac6dd550d83",
+          "guid": "7d5919d58caa503983a9a888d07f8470"
+        },
+        "smoothness": {
+          "file": "hex-tile-smoothness.png",
+          "sha256": "94d6e02f04bdec34181992773db38f8027f04be4b9b5228e20930d9edbeceba7",
+          "guid": "f65dae22ebed5853bd497bcc1ac267c5"
+        }
+      },
+      "materialSha256": "17122b454472eaceaa27cb8a87d760b0e29e957c1fc44544753dbec74f6c4b21"
+    },
+    {
+      "id": "penny-tile",
+      "kind": "floor",
+      "recipe": "penny-tile",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "penny-tile-colour.png",
+          "sha256": "724e451b940a2a5d09aac074e0c53876a03c929ae235a6797f699678961e8570",
+          "guid": "9fd395d775bc5d738be12b3e7883ac35"
+        },
+        "normal": {
+          "file": "penny-tile-normal.png",
+          "sha256": "7fe9ac10aa7d52cd5db04eda1e3867b05d7972f000a941f669a7f480fbf4aad4",
+          "guid": "427745ed9dc652868d8f729a90d7b886"
+        },
+        "smoothness": {
+          "file": "penny-tile-smoothness.png",
+          "sha256": "263fa5d4b32a037e68e1ac9849065235519be4e332af3bcbb50da5569c8d3d82",
+          "guid": "974ce2f0d1ef5d6a8a427aecb7e9e6d1"
+        }
+      },
+      "materialSha256": "7521e64ea0955a86893bd748f6910cf14e786f830b4182126a2d7dddd5997dde"
+    },
+    {
+      "id": "basketweave-tile",
+      "kind": "floor",
+      "recipe": "basketweave-tile",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "basketweave-tile-colour.png",
+          "sha256": "7f1dc928d92613aaace22535de9e7850ff8ce3e9f0202b9451f0fb361bfbe6df",
+          "guid": "d5cf83488aca556f94d2c90d3bc99a15"
+        },
+        "normal": {
+          "file": "basketweave-tile-normal.png",
+          "sha256": "496527b6442a59f1d54ed158528660c6857235f208875caac8537d8eb06cad79",
+          "guid": "b32cc2e4d5f95139a193e1890548cd39"
+        },
+        "smoothness": {
+          "file": "basketweave-tile-smoothness.png",
+          "sha256": "183c22d1e5f57c6ea3932a4ea217207a2a692f8590370b5da0a9306589d48b12",
+          "guid": "6d844b4dd88850fb8298074babc86c9f"
+        }
+      },
+      "materialSha256": "31c162f83e6bafa150481d86439c6ac1b9a7fd5fea4efe91d9f1657be718590e"
+    },
+    {
+      "id": "mosaic",
+      "kind": "floor",
+      "recipe": "mosaic",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "mosaic-colour.png",
+          "sha256": "bcaf68cd170b5c85ab5220a52bb1298199bf5fe3ca4576c04c145bc4e218d996",
+          "guid": "da25500e9b635b738fe90e15e5db8ee8"
+        },
+        "normal": {
+          "file": "mosaic-normal.png",
+          "sha256": "e8a0a8e85575e2c2017e2246bebb525f152c9754037da2e3db74d7ea4a4ae620",
+          "guid": "012982ee21535f1e9df9296669e77616"
+        },
+        "smoothness": {
+          "file": "mosaic-smoothness.png",
+          "sha256": "9a12474c79cd957fd661e3fec52180c450b6a9580b733dcb6d875cdd61324834",
+          "guid": "5ac01740321250c3a8f0d6b4ce6e7f01"
+        }
+      },
+      "materialSha256": "89d473f9c69eb972196f6b170c939eeed107d6fcec68d059a1b9fd58aa0d6f2c"
+    },
+    {
+      "id": "rubber",
+      "kind": "floor",
+      "recipe": "rubber",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "rubber-colour.png",
+          "sha256": "db07b98554b1ed5c5a6c3c14fb693e6807e2ec53173ad8e899b862fd5c601555",
+          "guid": "2fa181c9a1625f2e896354b928ed82b4"
+        },
+        "normal": {
+          "file": "rubber-normal.png",
+          "sha256": "a45c3508b47e7ce4ea795b30c898d28747b2da3cffb6cd7a899af610fdfbb94c",
+          "guid": "d98c7957b82150309b3c7f1a96128d31"
+        },
+        "smoothness": {
+          "file": "rubber-smoothness.png",
+          "sha256": "2b66ae9dcea9a6ff9dd606157332807a87507511fc3e8ffbe97030f7dd911616",
+          "guid": "f4ccf8e564aa57cc88d1b476472775ce"
+        }
+      },
+      "materialSha256": "07c70d96d6481bf7a03683182cf2ef8a825a703e44b5e594ffe95dcf760f1ed3"
+    },
+    {
+      "id": "linoleum",
+      "kind": "floor",
+      "recipe": "linoleum",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "linoleum-colour.png",
+          "sha256": "2ced6963c647eefa4d31167b849a75289f2c09f84d72e391c5572e08c35d3be7",
+          "guid": "1fefeeae9da357759c9223c788f6d27f"
+        },
+        "normal": {
+          "file": "linoleum-normal.png",
+          "sha256": "e4cf8cd1fec5c1417b3dddb1c7b6fea84d251a9436a599ffab245bf88ceefead",
+          "guid": "1de02342e77f5fc99aec3b55a3a9f097"
+        },
+        "smoothness": {
+          "file": "linoleum-smoothness.png",
+          "sha256": "2ec6e8614732b0274c1b607a0b490474258f09379def9401b895818818605a13",
+          "guid": "2c103fac78d55c958cc2f6bf45374963"
+        }
+      },
+      "materialSha256": "2fcf167373594f14c2c7c82f7d7d0cfa9c6470ee9ecd808a3b78956aca505793"
+    },
+    {
+      "id": "sisal",
+      "kind": "floor",
+      "recipe": "sisal",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "sisal-colour.png",
+          "sha256": "f9ffff2bdad638fe5574c0c60067c31d5464c70b8998b456494e5173f94cc070",
+          "guid": "e5d0ed776e5d54418cc95df5ff01214e"
+        },
+        "normal": {
+          "file": "sisal-normal.png",
+          "sha256": "4b8dd5e95035c51d7731c88b6e1a8ab5f6c66911be87eb15b1a24daa58247fa7",
+          "guid": "a2007e63d99a5fdbbb01ebe9e5d79dcf"
+        },
+        "smoothness": {
+          "file": "sisal-smoothness.png",
+          "sha256": "dbc360fa859c60e7b416c4024662dd500c0ac0d341b45fe0a3bde10fdc306be3",
+          "guid": "14268acd114a53c4800f8c70445edf07"
+        }
+      },
+      "materialSha256": "f779e12fa555f7830ef3ec9325e6224519b0fa9614677db8b22d4d50d0d648c4"
+    },
+    {
+      "id": "jute",
+      "kind": "floor",
+      "recipe": "jute",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "jute-colour.png",
+          "sha256": "e0ee9c2c26e51c445810f4639eb54efedb5071b322c7c6581e72a9cce466b50e",
+          "guid": "45dfd462f5875c089875531ec42cb053"
+        },
+        "normal": {
+          "file": "jute-normal.png",
+          "sha256": "3a2afdb81c8e55439d340a0b870ac72c29467426f8beb6816ac4ebafd339bc03",
+          "guid": "5dc843510b9d5790baaad4ab81d303a9"
+        },
+        "smoothness": {
+          "file": "jute-smoothness.png",
+          "sha256": "08af58203bf7e07cfbf1045c641a11bef0c0d9e8d76f3b1d473d26ef05790974",
+          "guid": "8604d53a67e65f28acca26fbe7796544"
+        }
+      },
+      "materialSha256": "e19200de881ff3a909de601236938a89ecf876a3908ed02d17b0edfbb652eb7f"
+    },
+    {
+      "id": "tatami",
+      "kind": "floor",
+      "recipe": "tatami",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "tatami-colour.png",
+          "sha256": "fe8c1bf217aeffe019fe82dec4ef6c0aae15d9930d2a6745fd09739cc4319336",
+          "guid": "512b1494dade5270aa4dbb5f790ee2b5"
+        },
+        "normal": {
+          "file": "tatami-normal.png",
+          "sha256": "9216d2b47d7e9cfd7b146230a8ec6231caab2e9748271118ee92cfe20e620af6",
+          "guid": "fccc92e703b659658c4bdb03ed1b0b74"
+        },
+        "smoothness": {
+          "file": "tatami-smoothness.png",
+          "sha256": "0dd53786cc2e01342574eff3b82b534fc6ccefd03da556f3d3f07f43fdb43bc0",
+          "guid": "b8a4cf72c91a544ca8e9a821ecc7081b"
+        }
+      },
+      "materialSha256": "42e49b136525fbb67298f88bf4e2a071c0c572cf88ffd3c34d69338f996b28a6"
+    },
+    {
+      "id": "wall-board-and-batten",
+      "kind": "wall",
+      "recipe": "wall-board-and-batten",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-board-and-batten-colour.png",
+          "sha256": "54abc0fe2ba03e5f9beb910a4ce2924b6acd28b9989fa4ef6336c67cee7be3f8",
+          "guid": "034d01723d47551fb8c828a10bb54e48"
+        },
+        "normal": {
+          "file": "wall-board-and-batten-normal.png",
+          "sha256": "2a221f28b323100abaa992cdb8be717150168b9f62f90f7dab0a88bd862abad1",
+          "guid": "701fe373e5085ea79a81df9d8b26c8ec"
+        },
+        "smoothness": {
+          "file": "wall-board-and-batten-smoothness.png",
+          "sha256": "5ab2739c888eb855cf684f02d23d488e1d7e30f6e8f778b1b3b588f2b8aa22b2",
+          "guid": "01d6681bd5b0545291dd31781efa55b2"
+        }
+      },
+      "materialSha256": "4ad16e20368843d93f0ffcc203a711933ab0c842ad8bbde3dbefd91af4fedc92"
+    },
+    {
+      "id": "wall-shiplap",
+      "kind": "wall",
+      "recipe": "wall-shiplap",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-shiplap-colour.png",
+          "sha256": "593e6bf904e215ca10ebb56908c70c36250db5c6899b6ecc8a47b2b95a43c43e",
+          "guid": "4701a88d99035eab8dc3a6ad200123ae"
+        },
+        "normal": {
+          "file": "wall-shiplap-normal.png",
+          "sha256": "191c14bf72b7f384d7895aa720fe59ac4a5211b41f99beb70d7e10a481a3718b",
+          "guid": "588d19c610e25ba58d8b8b0aa799f89a"
+        },
+        "smoothness": {
+          "file": "wall-shiplap-smoothness.png",
+          "sha256": "0476babc01728d1c588b1882f36de31b4d039cae259af82d9587c49fea2eea6e",
+          "guid": "8268b030abc45241acbfbf83b6d8d440"
+        }
+      },
+      "materialSha256": "10d643bf074db7ac17672cbf38d48b6201f4c20e425dbdd5b69f661c3e04bc84"
+    },
+    {
+      "id": "wall-beadboard",
+      "kind": "wall",
+      "recipe": "wall-beadboard",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-beadboard-colour.png",
+          "sha256": "915e7dd9a6075353ded1839c6db3559e4d3ae13f2088d3f58c6e02d97ddfb781",
+          "guid": "a1c9a87890f454678c5f7fbd0000ecb3"
+        },
+        "normal": {
+          "file": "wall-beadboard-normal.png",
+          "sha256": "aaa0e95de9e9b5722ccfd313423b5518823503dbb7b82e608633412f4ed11053",
+          "guid": "1252268be8b957f887e454d586a56316"
+        },
+        "smoothness": {
+          "file": "wall-beadboard-smoothness.png",
+          "sha256": "6f8bfca5003a917d147c44a42bd3486ad8ba7f937bd3a56282541c1fac2d420b",
+          "guid": "84459d56ecea5c4a9269b13ba910d6d1"
+        }
+      },
+      "materialSha256": "fd4716b2cde291f3f6c54a266feef56611e2aaf8b259072dcb8c73dad633010b"
+    },
+    {
+      "id": "wall-wainscot-panels",
+      "kind": "wall",
+      "recipe": "wall-wainscot-panels",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-wainscot-panels-colour.png",
+          "sha256": "cc49e9a06861cc81d8962d7fd63fa8da35860da8de8f8dc360f8b4307b01f98b",
+          "guid": "9d5c677d665c5dc1b6df0c171e9e1696"
+        },
+        "normal": {
+          "file": "wall-wainscot-panels-normal.png",
+          "sha256": "ee3fd68bcc466f98b2fbe1fc2f46670d105c73561c585bc322c796a1d942d2f4",
+          "guid": "a3d30213e60f56d78ae047ae8c96e3c5"
+        },
+        "smoothness": {
+          "file": "wall-wainscot-panels-smoothness.png",
+          "sha256": "8126bb55026c8562eebf5edf8af613689cb085c7c2e01835955e5ba63072a4df",
+          "guid": "92b15148c4ad594aa72e273afcd3d57d"
+        }
+      },
+      "materialSha256": "7496afb5af7e7e3a387545eaa5c5d94e0d4c41dc2cae028b05c429b70833f834"
+    },
+    {
+      "id": "wall-fluted-wood",
+      "kind": "wall",
+      "recipe": "wall-fluted-wood",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-fluted-wood-colour.png",
+          "sha256": "11642a71ab44e7cea73969025719904ad8c5306c6ad39c0c2742272b1efae942",
+          "guid": "26240adec0405f85870cc3a67e25c264"
+        },
+        "normal": {
+          "file": "wall-fluted-wood-normal.png",
+          "sha256": "8e666cbb408fb81b94d919770b18b79ef5234963be818b5493937a7b0d536057",
+          "guid": "eb7ab3208b04502cb2b88ca18dfea435"
+        },
+        "smoothness": {
+          "file": "wall-fluted-wood-smoothness.png",
+          "sha256": "cdae414c7a9a4e84c7cd719fbe6fecbf6a406e4b05636cff120bee8b0bb2dd6e",
+          "guid": "e7e2066a60765be9ab6aed71889b1936"
+        }
+      },
+      "materialSha256": "f228c76a2b431cda3738a6a76204f7523caacff27c0cf8b847da77863af730f3"
+    },
+    {
+      "id": "wall-concrete",
+      "kind": "wall",
+      "recipe": "wall-concrete",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-concrete-colour.png",
+          "sha256": "ca825f66b98b4faa11b36a4a6fd4d328b9fa789adc355dff54ff11d70e4af195",
+          "guid": "9aaf2d6f7348560abf6614a5a23b2c43"
+        },
+        "normal": {
+          "file": "wall-concrete-normal.png",
+          "sha256": "fb971973759b362a4bb484df3d48c6fa58465db1afbd4c1f7b5dca8720230c82",
+          "guid": "9f88c9ad066b55c99b11d769b11c4ce4"
+        },
+        "smoothness": {
+          "file": "wall-concrete-smoothness.png",
+          "sha256": "38aadff74fce817d418712012182c7f70d9c0c5c4c8934e2de982c1c495df9eb",
+          "guid": "e707bb2beaa254099767c52419b67057"
+        }
+      },
+      "materialSha256": "47e0aaae82accf5282752d30c4506a737916e0011d8fb0d8f0771fa2ee00a187"
+    },
+    {
+      "id": "wall-stucco",
+      "kind": "wall",
+      "recipe": "wall-stucco",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-stucco-colour.png",
+          "sha256": "975ab4ec0f8f2ccd288200701d0d13cfa3a79eabe4a9510dbd4f2343f808d9b2",
+          "guid": "b3d8dcb4941a566f93e022bbeece2a00"
+        },
+        "normal": {
+          "file": "wall-stucco-normal.png",
+          "sha256": "c43a7ecedda3e12c4a1b0adae2c17e3ca95f64e518a3b093cf4d0c8947970921",
+          "guid": "2e52caa0f20e5a1288ce569f1d36a7a6"
+        },
+        "smoothness": {
+          "file": "wall-stucco-smoothness.png",
+          "sha256": "faec46316d6309fbbbffd5017935ce5c7ad76e81e21cd5598946f79e06d24251",
+          "guid": "95f19f0654ae5233838d9bd0d67006e8"
+        }
+      },
+      "materialSha256": "16b5f7e19dcb912dbc9c9a694485c362bf1413469a04d7f7f576e9cd58a69462"
+    },
+    {
+      "id": "wall-sandstone",
+      "kind": "wall",
+      "recipe": "wall-sandstone",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-sandstone-colour.png",
+          "sha256": "68a583c3259e819c5a26faefc914343ac582de6adc4541c3c5335a5658ab0ccd",
+          "guid": "3d8e7e500ac350e7b4d8c03204a2d289"
+        },
+        "normal": {
+          "file": "wall-sandstone-normal.png",
+          "sha256": "cbd46751eb05a39969776f8b26eef5c29aa87e457d528f2b6815b94f5c93b0c4",
+          "guid": "23a1ab1c79ed5a88acba1831b2665820"
+        },
+        "smoothness": {
+          "file": "wall-sandstone-smoothness.png",
+          "sha256": "2ed11d3e9348a0226c3b4824f70d5f6da2e97b35a851f2e24d2842274129c435",
+          "guid": "ab6fc71086035b8abb616bcc65dd6dd9"
+        }
+      },
+      "materialSha256": "3b087355f13627c3387c2ee011df37b740db2d65a3121f318cf6417676b27a9b"
+    },
+    {
+      "id": "wall-limestone",
+      "kind": "wall",
+      "recipe": "wall-limestone",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-limestone-colour.png",
+          "sha256": "a61a7cb0d925c08a4d93be5db98d53b201abb91b7bec3a70a03cf28f425f8420",
+          "guid": "9e30e3abc3fa5beb9a460cf65867f8c3"
+        },
+        "normal": {
+          "file": "wall-limestone-normal.png",
+          "sha256": "a5161e024ab5d92714afe0e77ce94782824140ccfbcbdc8c5fe7bd1be20b832a",
+          "guid": "ccf11be059775837a006fd9716f8174e"
+        },
+        "smoothness": {
+          "file": "wall-limestone-smoothness.png",
+          "sha256": "5277c2110e3af972b009228a3b6e24b54f99eac95dff31a5956b09b1ff5a67ee",
+          "guid": "8bdbd16fdc0956d1bb4b15b201d19774"
+        }
+      },
+      "materialSha256": "ff82febb52a0422da659cce5d2a718c6059c2c56e74c5f442e1f9b9f7ce328c4"
+    },
+    {
+      "id": "wall-travertine",
+      "kind": "wall",
+      "recipe": "wall-travertine",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-travertine-colour.png",
+          "sha256": "b33d407cddc81be6a7d784e9ebc5cd44d3f9701ea154ff42aea1539b547577ad",
+          "guid": "1a385b7be07f56419a621d0641acb2f6"
+        },
+        "normal": {
+          "file": "wall-travertine-normal.png",
+          "sha256": "c540439b65c3524f671cc9f903dd90dfc8d080c88a525cc6c7eaf89c25bf1cf9",
+          "guid": "b32ca77c47c7539daaed66655b9689a5"
+        },
+        "smoothness": {
+          "file": "wall-travertine-smoothness.png",
+          "sha256": "a716087403ac7034bfa95f04c84ccf023e89e399f7bdf16ad370b2dda0ebb4c6",
+          "guid": "d7e67321861b57c888d1e3d8825fa3f8"
+        }
+      },
+      "materialSha256": "dcce3ff6cc05d12f27d38f6d8e8b7d5cf51deacdf7ce727eb7417757e687566a"
+    },
+    {
+      "id": "wall-slate",
+      "kind": "wall",
+      "recipe": "wall-slate",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-slate-colour.png",
+          "sha256": "75406c11174eb2995504b2333c6b7a01030090927f8d2607fba8a6ec6c419cc7",
+          "guid": "3716448a0783501bad259e6dfeca6f9c"
+        },
+        "normal": {
+          "file": "wall-slate-normal.png",
+          "sha256": "7fa3031480b427bd52ad85092f43d0cc7cf4cbaaa96690f11e5587b834092a4f",
+          "guid": "a0c739d906775d0bab0397670e3f0b13"
+        },
+        "smoothness": {
+          "file": "wall-slate-smoothness.png",
+          "sha256": "b9e7cecfe465d4dbe7eb0f854b2e3e18388838c050256b86f0ff17618485ef02",
+          "guid": "eecac786e1115d88a395adb8a9ed0e7e"
+        }
+      },
+      "materialSha256": "51d354cc28bf4bfaf0f7d36501e39aac15a489afb34e904698d51cd77855566d"
+    },
+    {
+      "id": "wall-stacked-stone",
+      "kind": "wall",
+      "recipe": "wall-stacked-stone",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-stacked-stone-colour.png",
+          "sha256": "41a9a8bdad1d5445860252592f53550bbeb347ef3212e55cb1671b0067584d95",
+          "guid": "0898847ceb855e50a90eb7ebdade3bea"
+        },
+        "normal": {
+          "file": "wall-stacked-stone-normal.png",
+          "sha256": "562c4329141b58f01fdb6854b578c99179bdd11aa5bea54ea1f13b83eeff77ae",
+          "guid": "b60f5dc2d15555f786a90a5d108dcc70"
+        },
+        "smoothness": {
+          "file": "wall-stacked-stone-smoothness.png",
+          "sha256": "82c97a477007563fbf520c2c0fa261f082a7aca8700244578efb829034b219f1",
+          "guid": "4f07129f15b75c2395b37934a1b6a5fb"
+        }
+      },
+      "materialSha256": "2350f6e21d580a60a8c07c1145d482f430ebaa56fe3fd2d5696144c5dd714444"
+    },
+    {
+      "id": "wall-terrazzo",
+      "kind": "wall",
+      "recipe": "wall-terrazzo",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-terrazzo-colour.png",
+          "sha256": "248e657a6f2e330d40bc5d73354d63836e7dbf0becffbe1753325ad8ba97c3c2",
+          "guid": "91cde5299fb75302a7b2d18ba5e5627e"
+        },
+        "normal": {
+          "file": "wall-terrazzo-normal.png",
+          "sha256": "d30724c7c33c13422986f556de9e397756cb8495b14263c796690206540a6b86",
+          "guid": "56083799203f5960b47d9a38507a6e82"
+        },
+        "smoothness": {
+          "file": "wall-terrazzo-smoothness.png",
+          "sha256": "cd25f5a7066ec4a98486ab6c40e5a83bb7381847fee35820cf9fedfd3d8804ad",
+          "guid": "d9cedc245a2b5a30a4d194add28aa1cd"
+        }
+      },
+      "materialSha256": "59682c10f83f968dd300f82a1ebc0c67236240a11297f784c6cb961740444ed8"
+    },
+    {
+      "id": "wall-zellige",
+      "kind": "wall",
+      "recipe": "wall-zellige",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-zellige-colour.png",
+          "sha256": "024a7227a47a155246004d83c842b80d61c5c0f4fd55517594c71d0b6ffdd378",
+          "guid": "47ab7e988060578f966919df98615997"
+        },
+        "normal": {
+          "file": "wall-zellige-normal.png",
+          "sha256": "aa4304892b169d0ff4c5e7db7b9ae9a68252feafb92e5d73f2aaed82878c180a",
+          "guid": "b5c7fa219fab5e5997a345eaecd922b7"
+        },
+        "smoothness": {
+          "file": "wall-zellige-smoothness.png",
+          "sha256": "a5fbeac7f1c22e83687450962b2cce0f59f369326f6bf50678ab49935f159d43",
+          "guid": "273bde1c4b575251a094bc4b9e8d7544"
+        }
+      },
+      "materialSha256": "875d09ae4b2ba2554ccf67b72ba490030ae5775f4b29b50848c6cb13ea746076"
+    },
+    {
+      "id": "wall-mosaic",
+      "kind": "wall",
+      "recipe": "wall-mosaic",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-mosaic-colour.png",
+          "sha256": "d82623fa63ad241d78e3df9842cde195ccd05f73f7aa89132f6140cecd95b94a",
+          "guid": "b0561cac963452b49c3e3f9002c13b91"
+        },
+        "normal": {
+          "file": "wall-mosaic-normal.png",
+          "sha256": "4764c25a20555288825f917ddad3bb579af6d59c248a10e8654e5da1b9bca83c",
+          "guid": "6a1c3316682d580b95da7721c20b4298"
+        },
+        "smoothness": {
+          "file": "wall-mosaic-smoothness.png",
+          "sha256": "9a12474c79cd957fd661e3fec52180c450b6a9580b733dcb6d875cdd61324834",
+          "guid": "a35f2919b9d8577b867ae1962a21a012"
+        }
+      },
+      "materialSha256": "a97aa9e2ed3be216d04516b1d925213ef9bda94b65008737ffb2d14f725ae482"
+    },
+    {
+      "id": "wall-grasscloth",
+      "kind": "wall",
+      "recipe": "wall-grasscloth",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-grasscloth-colour.png",
+          "sha256": "f6383d8e8d2bf5a40aac41b9cd3d553e13d719767fb85afd0e20ecbd06bb80f8",
+          "guid": "0018e217b3865cbea187d61c973c3873"
+        },
+        "normal": {
+          "file": "wall-grasscloth-normal.png",
+          "sha256": "2b986cfce0eb1c070b674f4daf8fb7102b3a8ebc5cb749415dc04f3e5dc5a2dc",
+          "guid": "d6ebc90d2cb1573f85e4d9ae2f06cbfe"
+        },
+        "smoothness": {
+          "file": "wall-grasscloth-smoothness.png",
+          "sha256": "2b0c536c7296f59a5e6c4e927890c63dadd94d6abe3e841cb07cd826493e86a6",
+          "guid": "e67c087c4fc55ff2b1557dc6326ad3db"
+        }
+      },
+      "materialSha256": "ee2ae02446d084feed2fb303154e2f6a1a024fb7bbc0bd1648372e62de360cdd"
+    },
+    {
+      "id": "wall-acoustic-felt",
+      "kind": "wall",
+      "recipe": "wall-acoustic-felt",
+      "pixels": [
+        512,
+        512
+      ],
+      "maps": {
+        "colour": {
+          "file": "wall-acoustic-felt-colour.png",
+          "sha256": "40803a032942db54c5a22a577a710d271fa528c66f4460343576ea8603e5c2fa",
+          "guid": "c4a90fa2524e5cec942462b69090cff8"
+        },
+        "normal": {
+          "file": "wall-acoustic-felt-normal.png",
+          "sha256": "4820956b2da20646895ed3523d80c5075ec4927cd59ab1b3cfc3a70b4a2810f6",
+          "guid": "4c10743bbc655c7ba59adbb55a70ac28"
+        },
+        "smoothness": {
+          "file": "wall-acoustic-felt-smoothness.png",
+          "sha256": "ba88148974e07ebbded5d34d65e2f9cfa4575e7d414b7d9f3ace2e52ea61fe95",
+          "guid": "2edca96c87c4506a8be631d6e159937c"
+        }
+      },
+      "materialSha256": "46d386c1bfc89aa17eff8f548691d55e79da3f54acaa83dd1dc57d5c81c39fea"
+    }
+  ]
+}

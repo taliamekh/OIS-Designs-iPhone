@@ -1,0 +1,643 @@
+{
+  "schemaVersion": 1,
+  "root": "../../inputs/internet-floor-plans",
+  "coordinateConvention": "source crop normalized on unrotated displayed PDF page; ruler and label coordinates normalized within final crop",
+  "corpusPolicy": "Supplemental source for already-counted dwh-wilford design; frozen 21/3 corpus manifests are unchanged.",
+  "cases": [
+    {
+      "id": "dwh-wilford-measured-exact-markers-proportions-pdf",
+      "distinctDesignKey": "dwh-wilford",
+      "countedAsNewDesign": false,
+      "split": "supplemental",
+      "publisher": "David Wilson Homes / Barratt official assets",
+      "sourcePageUrl": "https://assets.barratthomes.co.uk/pdfbrochures/dev000940.pdf",
+      "sourceTitle": "Nant Y Castell brochure - Wilford house type",
+      "sourceVersionCode": "DWH-5_P204-EC5DS00/SP433361",
+      "brochureVersion": "BDW003789/OCT23",
+      "files": [
+        {
+          "relativePath": "originals/dwh-wilford-measured/01.pdf",
+          "sourceUrl": "https://assets.barratthomes.co.uk/pdfbrochures/dev000940.pdf",
+          "resolvedUrl": "https://assets.barratthomes.co.uk/pdfbrochures/dev000940.pdf",
+          "retrievedUtc": "2026-11-19T08:22:38.522181+00:00",
+          "byteLength": 7500739,
+          "sha256": "f81cdef3b03dec03a0851f511570aa5860838d1f2b08fe971d90a0bdae59c694",
+          "contentType": "application/pdf",
+          "format": "pdf",
+          "pages": [
+            {
+              "index": 0,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 0,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 1,
+              "widthPoints": 2383.478515625,
+              "heightPoints": 1682.370849609375,
+              "embeddedImageCount": 4,
+              "textCharacterCount": 2466
+            },
+            {
+              "index": 2,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 14,
+              "textCharacterCount": 426
+            },
+            {
+              "index": 3,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 8,
+              "textCharacterCount": 1478
+            },
+            {
+              "index": 4,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 14,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 5,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 8,
+              "textCharacterCount": 193
+            },
+            {
+              "index": 6,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 14,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 7,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 8,
+              "textCharacterCount": 193
+            },
+            {
+              "index": 8,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 14,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 9,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 8,
+              "textCharacterCount": 193
+            },
+            {
+              "index": 10,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 14,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 11,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 8,
+              "textCharacterCount": 193
+            },
+            {
+              "index": 12,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 14,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 13,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 8,
+              "textCharacterCount": 193
+            },
+            {
+              "index": 14,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 14,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 15,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 8,
+              "textCharacterCount": 193
+            },
+            {
+              "index": 16,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 10,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 17,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 8,
+              "textCharacterCount": 193
+            },
+            {
+              "index": 18,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 14,
+              "textCharacterCount": 0
+            },
+            {
+              "index": 19,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 8,
+              "textCharacterCount": 193
+            },
+            {
+              "index": 20,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 14,
+              "textCharacterCount": 587
+            },
+            {
+              "index": 21,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 8,
+              "textCharacterCount": 1687
+            },
+            {
+              "index": 22,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 14,
+              "textCharacterCount": 722
+            },
+            {
+              "index": 23,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 8,
+              "textCharacterCount": 1061
+            },
+            {
+              "index": 24,
+              "widthPoints": 841.8900146484375,
+              "heightPoints": 595.2760009765625,
+              "embeddedImageCount": 0,
+              "textCharacterCount": 0
+            }
+          ],
+          "pdfMetadata": {
+            "format": "PDF 1.6",
+            "title": "Layout 1",
+            "author": "",
+            "subject": "",
+            "keywords": "",
+            "creator": "QuarkXPress(R) 11.2r6",
+            "producer": "QuarkXPress(R) 11.2r6",
+            "creationDate": "D:20221102154237Z",
+            "modDate": "D:20231030204940Z",
+            "trapped": "",
+            "encryption": null
+          },
+          "selectedVersionCode": "DWH-5_P204-EC5DS00/SP433361",
+          "brochureVersion": "BDW003789/OCT23",
+          "selectedPageIndex0": 3
+        }
+      ],
+      "floors": [
+        {
+          "id": "ground",
+          "name": "Ground floor",
+          "file": "originals/dwh-wilford-measured/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 3,
+          "sourceRectNormalized": [
+            0.1514251781472684,
+            0.15533165407220823,
+            0.3859857482185273,
+            0.743073047858942
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/dwh-wilford-measured-ground.png",
+          "widthPx": 1186,
+          "heightPx": 2101,
+          "rasterSha256": "4972aea38529b24fc148bda38856a5a366d770a3e5b725313bc2ceea1a33f442",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.17899660879202678,
+                0.19966856835286767
+              ],
+              "p2Normalized": [
+                0.7950798150459791,
+                0.19966856835286767
+              ],
+              "lengthMetres": 3.923,
+              "evidenceText": "Lounge/Dining 4362 x 3923 mm: exact horizontal red-marker apex contacts at inner wall faces",
+              "evidenceBoxNormalized": [
+                0.3594936708860759,
+                0.8928571428571429,
+                0.6658227848101266,
+                0.92
+              ],
+              "sourceVersionCode": "DWH-5_P204-EC5DS00/SP433361",
+              "sourcePointsPdf": [
+                [
+                  162.71499633789062,
+                  162.2506103515625
+                ],
+                [
+                  284.4941101074219,
+                  162.2506103515625
+                ]
+              ],
+              "endpointPixels": [
+                [
+                  212.28997802734375,
+                  419.503662109375
+                ],
+                [
+                  942.9646606445312,
+                  419.503662109375
+                ]
+              ],
+              "endpointBasis": "Exact source vector apex contacting room inner face; not inset triangle centre.",
+              "confidence": "native-vector-tip-and-visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.5594001499838612,
+                0.481068294766629
+              ],
+              "p2Normalized": [
+                0.5594001499838612,
+                0.7545391447710912
+              ],
+              "lengthMetres": 3.083,
+              "evidenceText": "Kitchen 3083 x 1780 mm: exact vertical red-marker apex contacts at inner wall faces",
+              "evidenceBoxNormalized": [
+                0.3594936708860759,
+                0.9185714285714286,
+                0.6658227848101266,
+                0.9428571428571428
+              ],
+              "sourceVersionCode": "DWH-5_P204-EC5DS00/SP433361",
+              "sourcePointsPdf": [
+                [
+                  237.90809631347656,
+                  260.78741455078125
+                ],
+                [
+                  237.90809631347656,
+                  356.54779052734375
+                ]
+              ],
+              "endpointPixels": [
+                [
+                  663.4485778808594,
+                  1010.7244873046875
+                ],
+                [
+                  663.4485778808594,
+                  1585.2867431640625
+                ]
+              ],
+              "endpointBasis": "Exact source vector apex contacting room inner face; not inset triangle centre.",
+              "confidence": "native-vector-tip-and-visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "LOUNGE",
+              "labelBoxNormalized": [
+                0.4278481012658228,
+                0.18571428571428572,
+                0.5873417721518988,
+                0.21714285714285714
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "DINING",
+              "labelBoxNormalized": [
+                0.620253164556962,
+                0.35714285714285715,
+                0.7518987341772152,
+                0.38857142857142857
+              ],
+              "spatialKind": "open-zone"
+            },
+            {
+              "name": "HALL",
+              "labelBoxNormalized": [
+                0.369620253164557,
+                0.5685714285714286,
+                0.47848101265822784,
+                0.6042857142857143
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "KITCHEN",
+              "labelBoxNormalized": [
+                0.5316455696202531,
+                0.6257142857142857,
+                0.7113924050632912,
+                0.6614285714285715
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "WC",
+              "labelBoxNormalized": [
+                0.21772151898734177,
+                0.65,
+                0.29620253164556964,
+                0.69
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "ST",
+              "labelBoxNormalized": [
+                0.22278481012658227,
+                0.38571428571428573,
+                0.28860759493670884,
+                0.42142857142857143
+              ],
+              "spatialKind": "storage"
+            }
+          ],
+          "topologyGroups": [
+            [
+              "LOUNGE",
+              "DINING"
+            ]
+          ],
+          "expectedEnclosedRooms": 5,
+          "expectedNamedSpaceCount": 6,
+          "expectedScaleReview": false,
+          "countConvention": "Virtually close real door openings; keep doorless passages connected. Include enclosed store and landing. Exclude furniture rectangles.",
+          "caveats": [
+            "Rulers apply only to this exact measured PDF variant. Dimension values are read from the printed table; red triangles identify drawing endpoints. The crop retains the applicable table below the plan.",
+            "A hinged door separates Kitchen and Hall; the thin door leaf lies horizontally above the dishwasher, with a curved swing arc returning to the upper jamb. Kitchen and Hall are separate physical regions. Lounge and dining share one open room. The L-shaped Lounge/Dining 4362 mm maximum length is not used as a check ruler."
+          ],
+          "alignmentPointNormalized": [
+            0.12609194261830733,
+            0.0844003204389279
+          ],
+          "alignmentPointPixels": [
+            149.5450439453125,
+            177.3250732421875
+          ],
+          "alignmentPointSourcePdf": [
+            152.25750732421875,
+            121.88751220703125
+          ],
+          "alignmentReference": {
+            "name": "Common rear-left exterior wall corner",
+            "definition": "Intersection of exterior face of the left/west long wall with exterior face of the rear/main top wall. Excludes opening door leaves, window frames and other projecting ink.",
+            "sourcePageIndex0": 3,
+            "sourceFilledWallRectanglePdf": [
+              152.25750732421875,
+              121.88751220703125,
+              155.5574951171875,
+              288.0765075683594
+            ],
+            "sourceDrawingIndex": 8,
+            "method": "Human-reviewed source correspondence for ordinary SetOrigin alignment; not automatic floor matching."
+          },
+          "topologyVerification": {
+            "sourcePageIndex0": 3,
+            "nativePdfDetailRectPoints": [
+              200,
+              275,
+              285,
+              350
+            ],
+            "inspectionRenderScale": 12,
+            "finding": "Quarter-circle swing arc plus horizontal open door leaf across the Kitchen/Hall partition opening unambiguously identifies a hinged door. Virtually closing this actual door creates a separate Kitchen polygon; total ground-floor physical regions = 5."
+          }
+        },
+        {
+          "id": "first",
+          "name": "First floor",
+          "file": "originals/dwh-wilford-measured/01.pdf",
+          "fileIndex": 0,
+          "pageIndex0": 3,
+          "sourceRectNormalized": [
+            0.6116389548693587,
+            0.17632241813602015,
+            0.8580760095011877,
+            0.743073047858942
+          ],
+          "clockwiseQuarterTurns": 0,
+          "rasterPath": "floors/dwh-wilford-measured-first.png",
+          "widthPx": 1246,
+          "heightPx": 2026,
+          "rasterSha256": "cf666f58c5ec58cb43797a55efe6a276fce3cb7792d00bb29be183660ded1963",
+          "calibrationSpans": [
+            {
+              "p1Normalized": [
+                0.17402592593173155,
+                0.1991181896092979
+              ],
+              "p2Normalized": [
+                0.7609756494219001,
+                0.1991181896092979
+              ],
+              "lengthMetres": 3.923,
+              "evidenceText": "Bedroom 1 3923 x 2491 mm: exact horizontal red-marker apex contacts at inner wall faces",
+              "evidenceBoxNormalized": [
+                0.344578313253012,
+                0.8888888888888888,
+                0.6433734939759036,
+                0.917037037037037
+              ],
+              "sourceVersionCode": "DWH-5_P204-EC5DS00/SP433361",
+              "sourcePointsPdf": [
+                [
+                  550.9727172851562,
+                  172.06890869140625
+                ],
+                [
+                  672.8626098632812,
+                  172.06890869140625
+                ]
+              ],
+              "endpointPixels": [
+                [
+                  216.8363037109375,
+                  403.4134521484375
+                ],
+                [
+                  948.1756591796875,
+                  403.4134521484375
+                ]
+              ],
+              "endpointBasis": "Exact source vector apex contacting room inner face; not inset triangle centre.",
+              "confidence": "native-vector-tip-and-visually-verified",
+              "independentOfProduction": true
+            },
+            {
+              "p1Normalized": [
+                0.4875956576670345,
+                0.08110174421967548
+              ],
+              "p2Normalized": [
+                0.4875956576670345,
+                0.31622859732655173
+              ],
+              "lengthMetres": 2.491,
+              "evidenceText": "Bedroom 1 3923 x 2491 mm: exact vertical red-marker apex contacts at inner wall faces",
+              "evidenceBoxNormalized": [
+                0.344578313253012,
+                0.8888888888888888,
+                0.6433734939759036,
+                0.917037037037037
+              ],
+              "sourceVersionCode": "DWH-5_P204-EC5DS00/SP433361",
+              "sourcePointsPdf": [
+                [
+                  616.0906982421875,
+                  132.21868896484375
+                ],
+                [
+                  616.0906982421875,
+                  211.61318969726562
+                ]
+              ],
+              "endpointPixels": [
+                [
+                  607.544189453125,
+                  164.3121337890625
+                ],
+                [
+                  607.544189453125,
+                  640.6791381835938
+                ]
+              ],
+              "endpointBasis": "Exact source vector apex contacting room inner face; not inset triangle centre.",
+              "confidence": "native-vector-tip-and-visually-verified",
+              "independentOfProduction": true
+            }
+          ],
+          "rooms": [
+            {
+              "name": "BEDROOM 1",
+              "labelBoxNormalized": [
+                0.5060240963855421,
+                0.18074074074074073,
+                0.7253012048192771,
+                0.21777777777777776
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "LANDING",
+              "labelBoxNormalized": [
+                0.3301204819277108,
+                0.4,
+                0.4987951807228916,
+                0.44
+              ],
+              "spatialKind": "circulation"
+            },
+            {
+              "name": "BATHROOM",
+              "labelBoxNormalized": [
+                0.5228915662650603,
+                0.41185185185185186,
+                0.744578313253012,
+                0.45037037037037037
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "BEDROOM 2",
+              "labelBoxNormalized": [
+                0.5060240963855421,
+                0.597037037037037,
+                0.7253012048192771,
+                0.6370370370370371
+              ],
+              "spatialKind": "room"
+            },
+            {
+              "name": "ST",
+              "labelBoxNormalized": [
+                0.23132530120481928,
+                0.5407407407407407,
+                0.30120481927710846,
+                0.5777777777777777
+              ],
+              "spatialKind": "storage"
+            }
+          ],
+          "topologyGroups": [],
+          "expectedEnclosedRooms": 5,
+          "expectedNamedSpaceCount": 5,
+          "expectedScaleReview": false,
+          "countConvention": "Virtually close real door openings; keep doorless passages connected. Include enclosed store and landing. Exclude furniture rectangles.",
+          "caveats": [
+            "Rulers apply only to this exact measured PDF variant. Dimension values are read from the printed table; red triangles identify drawing endpoints. The crop retains the applicable table below the plan.",
+            "Exact inner-face red-marker tips reveal approximately 2.58 percent horizontal/vertical scale disagreement against the printed Bedroom 1 dimensions. Do not move the marks or change printed values to force an application result; require honest scale review if outside tolerance."
+          ],
+          "alignmentPointNormalized": [
+            0.12427208473364768,
+            0.050508851242442004
+          ],
+          "alignmentPointPixels": [
+            154.843017578125,
+            102.3309326171875
+          ],
+          "alignmentPointSourcePdf": [
+            540.6405029296875,
+            121.88848876953125
+          ],
+          "alignmentReference": {
+            "name": "Common rear-left exterior wall corner",
+            "definition": "Intersection of exterior face of the left/west long wall with exterior face of the rear/main top wall. Excludes opening door leaves, window frames and other projecting ink.",
+            "sourcePageIndex0": 3,
+            "sourceFilledWallRectanglePdf": [
+              540.6405029296875,
+              121.88848876953125,
+              543.8095092773438,
+              363.7124938964844
+            ],
+            "sourceDrawingIndex": 108,
+            "method": "Human-reviewed source correspondence for ordinary SetOrigin alignment; not automatic floor matching."
+          },
+          "sourceScaleDiscrepancy": {
+            "basis": "Independent PDF vector red tips divided by the unchanged printed dimensions.",
+            "horizontalPointsPerMetre": 31.070581845048434,
+            "verticalPointsPerMetre": 31.872541442160525,
+            "relativeAxisDifference": 0.025810897301876468,
+            "disposition": "Preserve this source discrepancy for review; no automatic aspect correction is authorized by this manifest."
+          },
+          "correctAnisotropyFromSpans": true
+        }
+      ],
+      "inspectionStatus": "visually-inspected",
+      "comparisonWithFrozenJpegs": "Similar house wall topology, but changed furniture/captions (BED 1 versus BEDROOM 1; BH ST versus ST) and no explicit matching version identity. Do not transfer this supplement's dimensions to the earlier JPEGs."
+    }
+  ],
+  "workflowVariant": "Use the exact audited marker tips. Preserve the initial upstairs scale mismatch, then exercise the existing user-facing two-axis drawing-proportions correction."
+}

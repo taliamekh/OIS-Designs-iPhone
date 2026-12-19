@@ -1,0 +1,62 @@
+{
+  "friendlyName": "Samsung Galaxy Tab S9 11-inch (OIS layout)",
+  "version": 1,
+  "screens": [
+    {
+      "width": 1600,
+      "height": 2560,
+      "dpi": 274,
+      "navigationBarHeight": 0,
+      "orientations": [
+        {
+          "orientation": 1,
+          "safeArea": {
+            "serializedVersion": "2",
+            "x": 0,
+            "y": 0,
+            "width": 1600,
+            "height": 2560
+          },
+          "cutouts": []
+        },
+        {
+          "orientation": 3,
+          "safeArea": {
+            "serializedVersion": "2",
+            "x": 0,
+            "y": 0,
+            "width": 2560,
+            "height": 1600
+          },
+          "cutouts": []
+        },
+        {
+          "orientation": 4,
+          "safeArea": {
+            "serializedVersion": "2",
+            "x": 0,
+            "y": 0,
+            "width": 2560,
+            "height": 1600
+          },
+          "cutouts": []
+        }
+      ],
+      "presentation": {
+        "overlayPath": "GalaxyTabS9-mask.png",
+        "cornerRadius": 63,
+        "borderSize": {
+          "x": 94,
+          "y": 92,
+          "z": 94,
+          "w": 92
+        }
+      }
+    }
+  ],
+  "systemInfo": {
+    "operatingSystem": "Android 13",
+    "deviceType": 1,
+    "deviceModel": "SM-X710"
+  }
+}

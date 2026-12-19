@@ -1,0 +1,81 @@
+{
+  "Version": 4,
+  "Revision": 1,
+  "Current": {
+    "Rooms": [
+      {
+        "Id": "living",
+        "Name": "Living room",
+        "Shape": 1,
+        "Center": {
+          "X": 0,
+          "Z": 0
+        },
+        "Interior": {
+          "Width": 4,
+          "Depth": 3.6,
+          "Height": 2.6,
+          "ModelRevision": "ois.bench@1",
+          "BenchX": -1.1,
+          "BenchZ": 0.75,
+          "BenchYaw": 15,
+          "Finish": 0
+        },
+        "Furniture": [
+          {
+            "Id": "review-table",
+            "Revision": "ois.side-table@1",
+            "Center": {
+              "X": 0.95,
+              "Z": 0.65
+            },
+            "Yaw": 0,
+            "Locked": false
+          },
+          {
+            "Id": "review-stool",
+            "Revision": "ois.stool@1",
+            "Center": {
+              "X": 1.15,
+              "Z": -0.65
+            },
+            "Yaw": 25,
+            "Locked": true
+          }
+        ]
+      }
+    ],
+    "Openings": [
+      {
+        "Id": "entry",
+        "RoomId": "living",
+        "Edge": 0,
+        "OtherRoomId": null,
+        "OtherEdge": 0,
+        "Kind": 0,
+        "Offset": 0.5,
+        "Width": 0.9,
+        "Height": 2.1,
+        "Sill": 0,
+        "AtStart": true,
+        "IntoAnchorRoom": true
+      },
+      {
+        "Id": "north-window",
+        "RoomId": "living",
+        "Edge": 2,
+        "OtherRoomId": null,
+        "OtherEdge": 0,
+        "Kind": 5,
+        "Offset": 1.05,
+        "Width": 1.25,
+        "Height": 1.05,
+        "Sill": 0.86,
+        "AtStart": true,
+        "IntoAnchorRoom": true
+      }
+    ]
+  },
+  "Undo": [],
+  "Redo": []
+}

@@ -1,0 +1,734 @@
+{
+  "coordinateFrame": "Imported Unity model local metres; glTFast X handedness conversion; Y up",
+  "audit": "Exact revision vertex/node audit. Fixture intensity is total output, shared by practicalPositions where present. Core charges actual real-Light count against the level budget. Globe-branch uses its existing opal surface emission; other assets retain aligned markers. No ambient/exposure/Glass changes.",
+  "emitters": [
+    {
+      "revision": "ois.design.arc-shade-floor@0.7.0#5e9e95e6999e17672aeedbd94c42d80dc345c521047e8b89ed7d3817562a32b7",
+      "position": [
+        -0.55,
+        1.6,
+        0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lightType": "Point",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 2.8,
+      "intensity": 0.5,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          -0.55,
+          1.6,
+          0
+        ]
+      ],
+      "sourceMaterial": "linen",
+      "sourceMesh": "open shade",
+      "sourceComponentIndex": 0,
+      "sourceBounds": {
+        "minimum": [
+          -0.77,
+          1.47,
+          -0.22
+        ],
+        "maximum": [
+          -0.33,
+          1.85,
+          0.22
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.banker-desk-light@0.7.0#a2ca0ea289c68006f8dcadaaf22f76f9edc8e48b62283c1eb8ded12d3064aa19",
+      "position": [
+        0,
+        0.29,
+        0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lightType": "Spot",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 1.8,
+      "intensity": 0.3,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          0,
+          0.29,
+          0
+        ]
+      ],
+      "sourceMaterial": "accent",
+      "sourceMesh": "Cube",
+      "sourceComponentIndex": 0,
+      "sourceBounds": {
+        "minimum": [
+          -0.21,
+          0.265,
+          -0.095
+        ],
+        "maximum": [
+          0.21,
+          0.415,
+          0.095
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.bowl-uplighter@0.7.0#fab34c0c3d933b83ccc10144df8beb7be2a0ea9a6a097561e52f20b314dd575a",
+      "position": [
+        0,
+        1.64,
+        0
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "lightType": "Spot",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 2.8,
+      "intensity": 0.5,
+      "spotAngle": 120,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          0,
+          1.64,
+          0
+        ]
+      ],
+      "sourceMaterial": "ceramic",
+      "sourceMesh": "uplight bowl",
+      "sourceComponentIndex": 0,
+      "sourceBounds": {
+        "minimum": [
+          -0.2,
+          1.48,
+          -0.2
+        ],
+        "maximum": [
+          0.2,
+          1.7,
+          0.2
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.cage-table-light@0.7.10#e86f8911c435c425ad1fd9b25d5de630f01ebaac52c8b32f61f5cfd79a78618a",
+      "position": [
+        0,
+        0.36,
+        0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lightType": "Point",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 1.8,
+      "intensity": 0.3,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          0,
+          0.36,
+          0
+        ]
+      ],
+      "sourceMaterial": "opal",
+      "sourceMesh": "Sphere",
+      "sourceComponentIndex": 0,
+      "sourceBounds": {
+        "minimum": [
+          -0.06,
+          0.265,
+          -0.06
+        ],
+        "maximum": [
+          0.06,
+          0.455,
+          0.06
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.ceramic-bedside-light@0.7.0#deee3c2c135fed68d9fa174e408c9d95e1f3c036a920eca444ed614ae32008a6",
+      "position": [
+        0,
+        0.47,
+        0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lightType": "Point",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 2.0,
+      "intensity": 0.3,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          0,
+          0.47,
+          0
+        ]
+      ],
+      "sourceMaterial": "linen",
+      "sourceMesh": "open shade",
+      "sourceComponentIndex": 0,
+      "sourceBounds": {
+        "minimum": [
+          -0.22,
+          0.28,
+          -0.22
+        ],
+        "maximum": [
+          0.22,
+          0.66,
+          0.22
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.globe-branch-floor@0.7.10#7862c5ea0d1ac809ea9357fc29a2dfd9af7273f0ff955672c5de983e93e95822",
+      "position": [
+        -0.22,
+        1.65,
+        0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lightType": "Point",
+      "colour": [
+        1,
+        0.87,
+        0.69
+      ],
+      "temperatureKelvin": 3000,
+      "range": 1.65,
+      "intensity": 0.18,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "practicalPositions": [
+        [-0.22, 1.65, 0],
+        [-0.136754, 1.4, -0.172332],
+        [0.219625, 1.2, 0.012842]
+      ],
+      "glowSurfaceMaterial": "opal",
+      "glowEmission": 0.18,
+      "glowColour": [1, 0.93, 0.82],
+      "glowPositions": [
+        [
+          -0.22,
+          1.65,
+          0
+        ],
+        [
+          -0.136754,
+          1.4,
+          -0.172332
+        ],
+        [
+          0.219625,
+          1.2,
+          0.012842
+        ]
+      ],
+      "sourceMaterial": "opal",
+      "sourceMesh": "Sphere",
+      "sourceComponentIndex": 0,
+      "sourceBounds": {
+        "minimum": [
+          -0.33,
+          1.54,
+          -0.11
+        ],
+        "maximum": [
+          -0.11,
+          1.76,
+          0.11
+        ]
+      },
+      "glowSourceComponentIndices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "revision": "ois.design.jointed-task-floor@0.7.0#5f15b577992dcc917d894b23870cb0292e9c3e7b76b3bc6edffaec6363b726f8",
+      "position": [
+        -0.13,
+        1.435,
+        0
+      ],
+      "direction": [
+        -0.2955202,
+        -0.9553365,
+        0
+      ],
+      "lightType": "Spot",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 2.6,
+      "intensity": 0.45,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          -0.13,
+          1.435,
+          0
+        ]
+      ],
+      "sourceMaterial": "metal",
+      "sourceMesh": "Cone",
+      "sourceComponentIndex": 2,
+      "sourceBounds": {
+        "minimum": [
+          -0.256015,
+          1.342646,
+          -0.13
+        ],
+        "maximum": [
+          -0.001717,
+          1.526631,
+          0.13
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.mushroom-bedside@0.7.0#b7de65b83ef25f52aa3f146090be1a4c8f18a86b25d74fc1570f0667ec83cd8b",
+      "position": [
+        0,
+        0.385,
+        0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lightType": "Point",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 1.8,
+      "intensity": 0.25,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          0,
+          0.385,
+          0
+        ]
+      ],
+      "sourceMaterial": "metal",
+      "sourceMesh": "Cone",
+      "sourceComponentIndex": 2,
+      "sourceBounds": {
+        "minimum": [
+          -0.23,
+          0.33,
+          -0.23
+        ],
+        "maximum": [
+          0.23,
+          0.48,
+          0.23
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.open-cage-floor@0.7.10#0d1ef92ba5b09591c79a4cb82ed3c90f66b4e8d6f4e286a6ff9d7b1e06ee991d",
+      "position": [
+        0,
+        1.4,
+        0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lightType": "Point",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 2.8,
+      "intensity": 0.5,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          0,
+          1.4,
+          0
+        ]
+      ],
+      "sourceMaterial": "opal",
+      "sourceMesh": "Sphere",
+      "sourceComponentIndex": 0,
+      "sourceBounds": {
+        "minimum": [
+          -0.06,
+          1.305,
+          -0.06
+        ],
+        "maximum": [
+          0.06,
+          1.495,
+          0.06
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.paper-rib-floor@0.7.0#308d5debe8ddcb5e0951327673d02e8541d398cd0af4696bd69dd906cd7bb5c3",
+      "position": [
+        0,
+        1.25,
+        0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lightType": "Point",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 2.8,
+      "intensity": 0.5,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          0,
+          1.25,
+          0
+        ]
+      ],
+      "sourceMaterial": "linen",
+      "sourceMesh": "paper lantern",
+      "sourceComponentIndex": 0,
+      "sourceBounds": {
+        "minimum": [
+          -0.239556,
+          1.0,
+          -0.239556
+        ],
+        "maximum": [
+          0.239556,
+          1.5,
+          0.239556
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.paper-table-light@0.7.0#f938cd6912467977836f08cd5ff6417024cec832f2ce1d8f6908fd04b661de90",
+      "position": [
+        0,
+        0.32,
+        0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lightType": "Point",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 1.8,
+      "intensity": 0.25,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          0,
+          0.32,
+          0
+        ]
+      ],
+      "sourceMaterial": "linen",
+      "sourceMesh": "paper lantern",
+      "sourceComponentIndex": 0,
+      "sourceBounds": {
+        "minimum": [
+          -0.239556,
+          0.07,
+          -0.239556
+        ],
+        "maximum": [
+          0.239556,
+          0.57,
+          0.239556
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.shelf-floor-light@0.7.0#088456b2b5c3f2ab919ca23fb9adc6a05d8288c674447a0cdb478f4658442aaf",
+      "position": [
+        0,
+        1.36,
+        0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lightType": "Point",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 2.8,
+      "intensity": 0.5,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          0,
+          1.36,
+          0
+        ]
+      ],
+      "sourceMaterial": "linen",
+      "sourceMesh": "open shade",
+      "sourceComponentIndex": 0,
+      "sourceBounds": {
+        "minimum": [
+          -0.22,
+          1.17,
+          -0.22
+        ],
+        "maximum": [
+          0.22,
+          1.55,
+          0.22
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.task-desk-light@0.7.0#0fa429cb460a033e3d304494377257c979ee472aa7ae83cec37ac8462dbf4f55",
+      "position": [
+        -0.13,
+        0.535,
+        0
+      ],
+      "direction": [
+        -0.2955202,
+        -0.9553365,
+        0
+      ],
+      "lightType": "Spot",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 1.8,
+      "intensity": 0.25,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          -0.13,
+          0.535,
+          0
+        ]
+      ],
+      "sourceMaterial": "metal",
+      "sourceMesh": "Cone",
+      "sourceComponentIndex": 2,
+      "sourceBounds": {
+        "minimum": [
+          -0.256015,
+          0.442646,
+          -0.13
+        ],
+        "maximum": [
+          -0.001717,
+          0.626631,
+          0.13
+        ]
+      }
+    },
+    {
+      "revision": "ois.design.tree-torchiere@0.7.0#877c23d72b0ae2b8d95ab93e0593355fa1348333a779618564ae4b77063381c2",
+      "position": [
+        -0.16,
+        1.6,
+        0
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "lightType": "Spot",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 2.8,
+      "intensity": 0.5,
+      "spotAngle": 120,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          -0.16,
+          1.6,
+          0
+        ],
+        [
+          0.15,
+          1.3,
+          0
+        ],
+        [
+          -0.05,
+          1.0,
+          0
+        ]
+      ],
+      "sourceMaterial": "metal",
+      "sourceMesh": "Cone",
+      "sourceComponentIndex": 4,
+      "sourceBounds": {
+        "minimum": [
+          -0.29,
+          1.52,
+          -0.13
+        ],
+        "maximum": [
+          -0.03,
+          1.68,
+          0.13
+        ]
+      },
+      "glowSourceComponentIndices": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "revision": "ois.design.tripod-linen-floor@0.7.0#61c7a7041df33c07cd7ec6a2d4afdc420acbfd7d58fdc72304e4d91b07c68eca",
+      "position": [
+        0,
+        1.394148,
+        0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "lightType": "Point",
+      "colour": [
+        1,
+        0.79,
+        0.53
+      ],
+      "temperatureKelvin": 2700,
+      "range": 2.8,
+      "intensity": 0.5,
+      "spotAngle": 100,
+      "glowRadius": 0.018,
+      "glowPositions": [
+        [
+          0,
+          1.394148,
+          0
+        ]
+      ],
+      "sourceMaterial": "linen",
+      "sourceMesh": "open shade",
+      "sourceComponentIndex": 0,
+      "sourceBounds": {
+        "minimum": [
+          -0.22,
+          1.204148,
+          -0.22
+        ],
+        "maximum": [
+          0.22,
+          1.584148,
+          0.22
+        ]
+      }
+    }
+  ]
+}

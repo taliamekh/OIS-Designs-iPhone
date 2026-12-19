@@ -1,0 +1,122 @@
+{
+  "sourceCommit": "8608f9c94039874ba1cd6fe99f26af7fc1580b5c",
+  "licence": "LicenseRef-OIS-Original-Project",
+  "floorManifestSha256": "f4de64dd560902b353b69bf4cbd3fd78df1d2e14c28cea7c8ab6ebcad7ce0560",
+  "maps": [
+    {
+      "path": "mobile/assets/materials/plaster-colour.png",
+      "sha256": "a7246cbe3e33c8fc1dcc71bf84f37916c311d970e6d5f9e3ac9227400c3e8bf8",
+      "output": "plaster-colour.png",
+      "outputSha256": "a7246cbe3e33c8fc1dcc71bf84f37916c311d970e6d5f9e3ac9227400c3e8bf8"
+    },
+    {
+      "path": "mobile/assets/materials/plaster-normal.png",
+      "sha256": "65a5728b9b30731427b0075bfc70663490973b4b1d92b8f59d32b1de7b6b97f5",
+      "output": "plaster-normal.png",
+      "outputSha256": "65a5728b9b30731427b0075bfc70663490973b4b1d92b8f59d32b1de7b6b97f5"
+    },
+    {
+      "path": "mobile/assets/materials/plaster-rough.png",
+      "sha256": "8c9500f12ef3b9be5512efee0b70e099f2465375824e45d39467ddb9786e63f6",
+      "conversion": "URP metallic channel 0, smoothness alpha 1 - roughness",
+      "output": "plaster-smoothness.png",
+      "outputSha256": "e2ad09cd16d85733eb02cb36c98944994022e4a1a69421a205e0becf0f71b13d"
+    },
+    {
+      "path": "mobile/assets/materials/limewash-colour.png",
+      "sha256": "92edaca43340694f689274bb0a3fe6bb0005d44f561f20ddfa49eef8b8dc81b4",
+      "output": "limewash-colour.png",
+      "outputSha256": "92edaca43340694f689274bb0a3fe6bb0005d44f561f20ddfa49eef8b8dc81b4"
+    },
+    {
+      "path": "mobile/assets/materials/limewash-normal.png",
+      "sha256": "9cdf92bb5553c3da811fe748bed3bac61d10ea41e58a13edf34db44419c3650e",
+      "output": "limewash-normal.png",
+      "outputSha256": "9cdf92bb5553c3da811fe748bed3bac61d10ea41e58a13edf34db44419c3650e"
+    },
+    {
+      "path": "mobile/assets/materials/limewash-rough.png",
+      "sha256": "f0084d7c7bf4631e3ade09eb9b1933eb205c9fdd65e0bd1f1aa3d0608cd750e4",
+      "conversion": "URP metallic channel 0, smoothness alpha 1 - roughness",
+      "output": "limewash-smoothness.png",
+      "outputSha256": "6f3a09b072af6b7578ab3719c716ebd69e234d3682d2c2951c80ed22367a9cd6"
+    },
+    {
+      "path": "mobile/assets/materials/brick-colour.png",
+      "sha256": "d29901bb3b54cf201a5bf8d60c7e1c86917c5939f6ef27da471edf0eed260dd1",
+      "output": "brick-colour.png",
+      "outputSha256": "d29901bb3b54cf201a5bf8d60c7e1c86917c5939f6ef27da471edf0eed260dd1"
+    },
+    {
+      "path": "mobile/assets/materials/brick-normal.png",
+      "sha256": "251526a678ee1dd679a57bd740f5745b7a2564301378722179501b3f6d4f40b7",
+      "output": "brick-normal.png",
+      "outputSha256": "251526a678ee1dd679a57bd740f5745b7a2564301378722179501b3f6d4f40b7"
+    },
+    {
+      "path": "mobile/assets/materials/brick-rough.png",
+      "sha256": "f1ccabb4f7c4ddbeef965a691aff700c63042911beb9b124a7f5c88f153aad8a",
+      "conversion": "URP metallic channel 0, smoothness alpha 1 - roughness",
+      "output": "brick-smoothness.png",
+      "outputSha256": "6ca6fcbceac153cf508e9ae35e0dfd9e04fe47438cb389507eabbd4d45efda26"
+    },
+    {
+      "path": "mobile/assets/materials/slats-colour.png",
+      "sha256": "3c1cf49f546e8970fe3abb68eb4261f9154e3b3cd018db8c19ad7c4a436dce4a",
+      "output": "slats-colour.png",
+      "outputSha256": "3c1cf49f546e8970fe3abb68eb4261f9154e3b3cd018db8c19ad7c4a436dce4a"
+    },
+    {
+      "path": "mobile/assets/materials/slats-normal.png",
+      "sha256": "ced42717bd6fc9cb961e08eccef0c711826e49fad2036003eb9cf2a354d9d2b0",
+      "output": "slats-normal.png",
+      "outputSha256": "ced42717bd6fc9cb961e08eccef0c711826e49fad2036003eb9cf2a354d9d2b0"
+    },
+    {
+      "path": "mobile/assets/materials/slats-rough.png",
+      "sha256": "2b9e94c47fb4ad8fc23e4957b05bd67588a11ca44f642aa843b9efbab6019e73",
+      "conversion": "URP metallic channel 0, smoothness alpha 1 - roughness",
+      "output": "slats-smoothness.png",
+      "outputSha256": "411beb7d31ababd0e2ce062442f6e6138f01ff7cb2d8c6daa1c5d3f9c6a32317"
+    },
+    {
+      "path": "mobile/assets/materials/wallpaper-colour.png",
+      "sha256": "014182673ddf33babe3326c6323876cefef2b7e71ee262d2217daaf4491c2685",
+      "output": "wallpaper-colour.png",
+      "outputSha256": "014182673ddf33babe3326c6323876cefef2b7e71ee262d2217daaf4491c2685"
+    },
+    {
+      "path": "mobile/assets/materials/wallpaper-normal.png",
+      "sha256": "1af5362760f08ae60f7803a34d9141d6ca0bec95195ef32754299784bbcd7f88",
+      "output": "wallpaper-normal.png",
+      "outputSha256": "1af5362760f08ae60f7803a34d9141d6ca0bec95195ef32754299784bbcd7f88"
+    },
+    {
+      "path": "mobile/assets/materials/wallpaper-rough.png",
+      "sha256": "f88956991e8f7fc63a7dd6448258821d3cbf74cd9525f06e898c33221d98be05",
+      "conversion": "URP metallic channel 0, smoothness alpha 1 - roughness",
+      "output": "wallpaper-smoothness.png",
+      "outputSha256": "3a1786d3f6fe749fad2502eb6f6f9361126ca3a349a8fb3b852f6107f20cde05"
+    },
+    {
+      "path": "mobile/assets/materials/tile-colour.png",
+      "sha256": "0e1acc2083262e3933b333a3aa0b254d4bdbe0ef7c4a52d69682eb07f561d52a",
+      "output": "tile-colour.png",
+      "outputSha256": "0e1acc2083262e3933b333a3aa0b254d4bdbe0ef7c4a52d69682eb07f561d52a"
+    },
+    {
+      "path": "mobile/assets/materials/tile-normal.png",
+      "sha256": "a58f64f0f674f7bac3e30f9333ce226d8d4fc18f565f71e11cc49d0f49beff05",
+      "output": "tile-normal.png",
+      "outputSha256": "a58f64f0f674f7bac3e30f9333ce226d8d4fc18f565f71e11cc49d0f49beff05"
+    },
+    {
+      "path": "mobile/assets/materials/tile-rough.png",
+      "sha256": "25185c430965fef07aefe5ae577d9ca70df090047ceca99a25094747a140f309",
+      "conversion": "URP metallic channel 0, smoothness alpha 1 - roughness",
+      "output": "tile-smoothness.png",
+      "outputSha256": "09ed186bb8a96d2686b99b66f48e67c8b02a60a29c4d133a439816f8c63b7e55"
+    }
+  ],
+  "scope": "Original OIS wall maps only. Floor replacements and their converted bytes are pinned in wood-source.json and mineral-source.json."
+}

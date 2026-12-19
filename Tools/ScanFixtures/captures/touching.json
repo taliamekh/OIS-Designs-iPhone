@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "captureId": "touching",
+  "sessionId": "synthetic-scan-session",
+  "generation": 2,
+  "sequence": 7,
+  "timestamp": 12.5,
+  "sourceRevision": "d73c8abfd6024fff2b312c7d063096c33de95c9c",
+  "units": "m",
+  "coordinateSystem": "arkit-gravity-right-handed",
+  "boundaryKind": "clear-interior",
+  "scaleStatus": "unverified",
+  "origin": {
+    "x": 10,
+    "y": 1.2,
+    "z": -3
+  },
+  "roomId": "synthetic-room",
+  "roomName": "Scanned room",
+  "raw": {
+    "height": 2.6,
+    "corners": [
+      {
+        "id": "c0",
+        "x": 10,
+        "y": 1.2,
+        "z": -3
+      },
+      {
+        "id": "c1",
+        "x": 14,
+        "y": 1.2,
+        "z": -3
+      },
+      {
+        "id": "c2",
+        "x": 14,
+        "y": 1.2,
+        "z": 0
+      },
+      {
+        "id": "c3",
+        "x": 12,
+        "y": 1.2,
+        "z": -3
+      },
+      {
+        "id": "c4",
+        "x": 10,
+        "y": 1.2,
+        "z": 0
+      }
+    ],
+    "walls": [
+      {
+        "id": "w0",
+        "startCornerId": "c0",
+        "endCornerId": "c1"
+      },
+      {
+        "id": "w1",
+        "startCornerId": "c1",
+        "endCornerId": "c2"
+      },
+      {
+        "id": "w2",
+        "startCornerId": "c2",
+        "endCornerId": "c3"
+      },
+      {
+        "id": "w3",
+        "startCornerId": "c3",
+        "endCornerId": "c4"
+      },
+      {
+        "id": "w4",
+        "startCornerId": "c4",
+        "endCornerId": "c0"
+      }
+    ]
+  },
+  "reviewed": {
+    "accepted": true,
+    "method": "manual",
+    "height": 2.6,
+    "corners": [
+      {
+        "id": "c0",
+        "x": 10,
+        "y": 1.2,
+        "z": -3
+      },
+      {
+        "id": "c1",
+        "x": 14,
+        "y": 1.2,
+        "z": -3
+      },
+      {
+        "id": "c2",
+        "x": 14,
+        "y": 1.2,
+        "z": 0
+      },
+      {
+        "id": "c3",
+        "x": 12,
+        "y": 1.2,
+        "z": -3
+      },
+      {
+        "id": "c4",
+        "x": 10,
+        "y": 1.2,
+        "z": 0
+      }
+    ],
+    "walls": [
+      {
+        "id": "w0",
+        "startCornerId": "c0",
+        "endCornerId": "c1"
+      },
+      {
+        "id": "w1",
+        "startCornerId": "c1",
+        "endCornerId": "c2"
+      },
+      {
+        "id": "w2",
+        "startCornerId": "c2",
+        "endCornerId": "c3"
+      },
+      {
+        "id": "w3",
+        "startCornerId": "c3",
+        "endCornerId": "c4"
+      },
+      {
+        "id": "w4",
+        "startCornerId": "c4",
+        "endCornerId": "c0"
+      }
+    ]
+  }
+}

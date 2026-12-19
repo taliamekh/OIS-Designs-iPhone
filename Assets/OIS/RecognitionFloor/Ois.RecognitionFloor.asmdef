@@ -1,0 +1,6 @@
+{
+  "name": "Ois.RecognitionFloor",
+  "rootNamespace": "Ois.RecognitionFloor",
+  "references": ["Ois.Recognition", "Ois.Rooms"],
+  "noEngineReferences": true
+}

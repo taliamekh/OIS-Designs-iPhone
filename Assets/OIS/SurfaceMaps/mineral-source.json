@@ -1,0 +1,400 @@
+{
+  "licenceUrls": [
+    "https://polyhaven.com/license",
+    "https://docs.ambientcg.com/license/"
+  ],
+  "conversion": "Source PNG decoded to 8-bit RGB; 16-bit grayscale divided by 257. Roughness inverted into URP smoothness alpha with metallic RGB zero. Original image aspect retained. Marble has authored 2 m repeat because source gives no physical dimensions.",
+  "licence": "CC0-1.0",
+  "maps": [
+    {
+      "asset": "slate_floor",
+      "role": "Diffuse",
+      "page": "https://polyhaven.com/a/slate_floor",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/slate_floor/slate_floor_diff_1k.png",
+      "bytes": 5408249,
+      "md5": "0512e9db06cf5d0a831d4b6aa69a9df4",
+      "sha256": "47897792f4eeb88914114f3ba68b2edf06fd3b98bc9397512dde9a4ee268f5ce",
+      "physicalDimensionsMillimetres": [
+        2289.9999618530273,
+        2290.0002002716064
+      ],
+      "author": {
+        "Dimitrios Savva": "All"
+      },
+      "license": "CC0-1.0",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "output": "slate-colour.png",
+      "outputSha256": "6bfc368f04c2cff82a9f07b29daaf2bc27613cf9b904ec00d51d981c3f820ffd"
+    },
+    {
+      "asset": "slate_floor",
+      "role": "nor_gl",
+      "page": "https://polyhaven.com/a/slate_floor",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/slate_floor/slate_floor_nor_gl_1k.png",
+      "bytes": 5495224,
+      "md5": "7c65bd27433aaff9c676ed79b1a9ab8f",
+      "sha256": "255914c3dcfe71541ba037b84bd73c59b82a800a1a8e5b1013305efcb0dc2725",
+      "physicalDimensionsMillimetres": [
+        2289.9999618530273,
+        2290.0002002716064
+      ],
+      "author": {
+        "Dimitrios Savva": "All"
+      },
+      "license": "CC0-1.0",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "output": "slate-normal.png",
+      "outputSha256": "6e97f60f8a72470135898a060fcb583eab61760eca891b9bfedeb88948e837dc"
+    },
+    {
+      "asset": "slate_floor",
+      "role": "Rough",
+      "page": "https://polyhaven.com/a/slate_floor",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/slate_floor/slate_floor_rough_1k.png",
+      "bytes": 2586033,
+      "md5": "70e509a79fdd160babe73f537a748802",
+      "sha256": "d63a43f0644e3fbfcd8514fc833b46a454d5ed5f99b2d5095d19b9b36dbe54d5",
+      "physicalDimensionsMillimetres": [
+        2289.9999618530273,
+        2290.0002002716064
+      ],
+      "author": {
+        "Dimitrios Savva": "All"
+      },
+      "license": "CC0-1.0",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "output": "slate-smoothness.png",
+      "outputSha256": "118bcc6444f8bfcd5c0ff2e07843c71bc09816bc51ab1a38c809dec7ebfaa68b"
+    },
+    {
+      "asset": "terrazzo_tiles",
+      "role": "Diffuse",
+      "page": "https://polyhaven.com/a/terrazzo_tiles",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/terrazzo_tiles/terrazzo_tiles_diff_1k.png",
+      "bytes": 6866893,
+      "md5": "3dc90d103a5d528169d703fbb7101847",
+      "sha256": "6da235a5985e5939a21961037d17bcfde0faa5e962758d4197f56443e8124636",
+      "physicalDimensionsMillimetres": [
+        2000,
+        2000
+      ],
+      "author": {
+        "Amal Kumar": "All"
+      },
+      "license": "CC0-1.0",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "output": "terrazzo-colour.png",
+      "outputSha256": "40052ce5a96e32d5593261f14e5bffaf68cf7aedf42b0758d9279ffff8811437"
+    },
+    {
+      "asset": "terrazzo_tiles",
+      "role": "nor_gl",
+      "page": "https://polyhaven.com/a/terrazzo_tiles",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/terrazzo_tiles/terrazzo_tiles_nor_gl_1k.png",
+      "bytes": 4070081,
+      "md5": "6f15863e9728ea32210b114f1e526b6d",
+      "sha256": "b422d25688f2f18d700e517fe37287254b7173e707b8d19c78fd53b08c979420",
+      "physicalDimensionsMillimetres": [
+        2000,
+        2000
+      ],
+      "author": {
+        "Amal Kumar": "All"
+      },
+      "license": "CC0-1.0",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "output": "terrazzo-normal.png",
+      "outputSha256": "dd98199d60b88683e83d56239e7678b86815c454e3cea140325ea927cd248c92"
+    },
+    {
+      "asset": "terrazzo_tiles",
+      "role": "Rough",
+      "page": "https://polyhaven.com/a/terrazzo_tiles",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/terrazzo_tiles/terrazzo_tiles_rough_1k.png",
+      "bytes": 1745856,
+      "md5": "f306a279a38425401a733a51b838da0e",
+      "sha256": "f0490b4d2befea205b14bbd96a2242c6f0e54b2c2a73af9b40558015c7fb8434",
+      "physicalDimensionsMillimetres": [
+        2000,
+        2000
+      ],
+      "author": {
+        "Amal Kumar": "All"
+      },
+      "license": "CC0-1.0",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "output": "terrazzo-smoothness.png",
+      "outputSha256": "bce204f575057ecb4e147d572aedf777c67ed91e5410ee6680c9f931075eafd2"
+    },
+    {
+      "asset": "Marble021",
+      "role": "Diffuse",
+      "page": "https://ambientcg.com/view?id=Marble021",
+      "url": "https://ambientcg.com/get?file=Marble021_1K-PNG.zip",
+      "archive": "Marble021_1K-PNG.zip",
+      "archiveBytes": 10844852,
+      "archiveSha256": "cc49df2832077b7b192127b5a40f7af53e439fbb6409728fef52cfc5269b5131",
+      "archiveEntry": "Marble021_1K-PNG_Color.png",
+      "bytes": 1258544,
+      "sha256": "4e16107a8cceb82bffa93fa1f1103b8c3fcceba666d43d8812640c4c92d7ccb0",
+      "physicalDimensionsMillimetres": null,
+      "author": "ambientCG.com",
+      "license": "CC0-1.0",
+      "verification": "Publisher archive byte count, ZIP CRC, PNG decode; source API does not publish a file digest",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "sourceCreationMethod": "PBRProcedural",
+      "sourceTechniqueLabel": "Prodedural",
+      "output": "marble-colour.png",
+      "outputSha256": "ec902de88b8f83cdb3b2efa7adec609ec42afa920db6e6218ac054bead1fdb6f",
+      "technique": "Procedural",
+      "techniqueVerification": "Verified official asset page Technique and API creationMethod on 2026-11-16. API creationMethodName/Description are inconsistent generic photogrammetry labels for these assets; do not use them."
+    },
+    {
+      "asset": "Marble021",
+      "role": "nor_gl",
+      "page": "https://ambientcg.com/view?id=Marble021",
+      "url": "https://ambientcg.com/get?file=Marble021_1K-PNG.zip",
+      "archive": "Marble021_1K-PNG.zip",
+      "archiveBytes": 10844852,
+      "archiveSha256": "cc49df2832077b7b192127b5a40f7af53e439fbb6409728fef52cfc5269b5131",
+      "archiveEntry": "Marble021_1K-PNG_NormalGL.png",
+      "bytes": 3027309,
+      "sha256": "11acb2b2c3634d4d8b27d0e8547e0b14555a8b93867d2367bf2ca4ff4935a41f",
+      "physicalDimensionsMillimetres": null,
+      "author": "ambientCG.com",
+      "license": "CC0-1.0",
+      "verification": "Publisher archive byte count, ZIP CRC, PNG decode; source API does not publish a file digest",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "sourceCreationMethod": "PBRProcedural",
+      "sourceTechniqueLabel": "Prodedural",
+      "output": "marble-normal.png",
+      "outputSha256": "d4b9708286b844389ac673049bbefb84765152145e7bceb888a9bdc286552d16",
+      "technique": "Procedural",
+      "techniqueVerification": "Verified official asset page Technique and API creationMethod on 2026-11-16. API creationMethodName/Description are inconsistent generic photogrammetry labels for these assets; do not use them."
+    },
+    {
+      "asset": "Marble021",
+      "role": "Rough",
+      "page": "https://ambientcg.com/view?id=Marble021",
+      "url": "https://ambientcg.com/get?file=Marble021_1K-PNG.zip",
+      "archive": "Marble021_1K-PNG.zip",
+      "archiveBytes": 10844852,
+      "archiveSha256": "cc49df2832077b7b192127b5a40f7af53e439fbb6409728fef52cfc5269b5131",
+      "archiveEntry": "Marble021_1K-PNG_Roughness.png",
+      "bytes": 329787,
+      "sha256": "23f7e8c91773bcaaa6991625f125a373ab44af49ba2283ae4e52e5b40f77aa9f",
+      "physicalDimensionsMillimetres": null,
+      "author": "ambientCG.com",
+      "license": "CC0-1.0",
+      "verification": "Publisher archive byte count, ZIP CRC, PNG decode; source API does not publish a file digest",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "sourceCreationMethod": "PBRProcedural",
+      "sourceTechniqueLabel": "Prodedural",
+      "output": "marble-smoothness.png",
+      "outputSha256": "a362d131f203b6647c00ca460b5a1d37b049a46cd94217a3b178f975e2624123",
+      "technique": "Procedural",
+      "techniqueVerification": "Verified official asset page Technique and API creationMethod on 2026-11-16. API creationMethodName/Description are inconsistent generic photogrammetry labels for these assets; do not use them."
+    },
+    {
+      "asset": "Concrete034",
+      "role": "Diffuse",
+      "page": "https://ambientcg.com/view?id=Concrete034",
+      "url": "https://ambientcg.com/get?file=Concrete034_1K-PNG.zip",
+      "archive": "Concrete034_1K-PNG.zip",
+      "archiveBytes": 8081290,
+      "archiveSha256": "d79cbba91fa35bcd491400baf69e4428f60c33522e0221e17b2c0431025d0ecc",
+      "archiveEntry": "Concrete034_1K-PNG_Color.png",
+      "bytes": 288279,
+      "sha256": "dffbbd0fd7249e938a30b650675262034fe0face516b0d036e9c34cae5a99190",
+      "physicalDimensionsMillimetres": [
+        1100,
+        550
+      ],
+      "author": "ambientCG.com",
+      "license": "CC0-1.0",
+      "verification": "Publisher archive byte count, ZIP CRC, PNG decode; source API does not publish a file digest",
+      "pixels": [
+        1024,
+        512
+      ],
+      "sourceCreationMethod": "PBRApproximated",
+      "sourceTechniqueLabel": "Approximation",
+      "output": "concrete-colour.png",
+      "outputSha256": "b6100e2bba9e0a080d77eb46b912f49c970073b047e9ae7773a88e1ead3592e8",
+      "technique": "Approximation",
+      "techniqueVerification": "Verified official asset page Technique and API creationMethod on 2026-11-16. API creationMethodName/Description are inconsistent generic photogrammetry labels for these assets; do not use them."
+    },
+    {
+      "asset": "Concrete034",
+      "role": "nor_gl",
+      "page": "https://ambientcg.com/view?id=Concrete034",
+      "url": "https://ambientcg.com/get?file=Concrete034_1K-PNG.zip",
+      "archive": "Concrete034_1K-PNG.zip",
+      "archiveBytes": 8081290,
+      "archiveSha256": "d79cbba91fa35bcd491400baf69e4428f60c33522e0221e17b2c0431025d0ecc",
+      "archiveEntry": "Concrete034_1K-PNG_NormalGL.png",
+      "bytes": 2715117,
+      "sha256": "7378313b5e38d138a2048d0a300194444ba7b205b062751a93a91bde8dfbccf9",
+      "physicalDimensionsMillimetres": [
+        1100,
+        550
+      ],
+      "author": "ambientCG.com",
+      "license": "CC0-1.0",
+      "verification": "Publisher archive byte count, ZIP CRC, PNG decode; source API does not publish a file digest",
+      "pixels": [
+        1024,
+        512
+      ],
+      "sourceCreationMethod": "PBRApproximated",
+      "sourceTechniqueLabel": "Approximation",
+      "output": "concrete-normal.png",
+      "outputSha256": "94af43923f9d1739516e20623e757f9dab88b2e84179c4ab2121e0880b3158c0",
+      "technique": "Approximation",
+      "techniqueVerification": "Verified official asset page Technique and API creationMethod on 2026-11-16. API creationMethodName/Description are inconsistent generic photogrammetry labels for these assets; do not use them."
+    },
+    {
+      "asset": "Concrete034",
+      "role": "Rough",
+      "page": "https://ambientcg.com/view?id=Concrete034",
+      "url": "https://ambientcg.com/get?file=Concrete034_1K-PNG.zip",
+      "archive": "Concrete034_1K-PNG.zip",
+      "archiveBytes": 8081290,
+      "archiveSha256": "d79cbba91fa35bcd491400baf69e4428f60c33522e0221e17b2c0431025d0ecc",
+      "archiveEntry": "Concrete034_1K-PNG_Roughness.png",
+      "bytes": 206202,
+      "sha256": "b2f8b937d4c9d1d305fc30b915b28712d166939bba1c3823ad39767dd22e1f07",
+      "physicalDimensionsMillimetres": [
+        1100,
+        550
+      ],
+      "author": "ambientCG.com",
+      "license": "CC0-1.0",
+      "verification": "Publisher archive byte count, ZIP CRC, PNG decode; source API does not publish a file digest",
+      "pixels": [
+        1024,
+        512
+      ],
+      "sourceCreationMethod": "PBRApproximated",
+      "sourceTechniqueLabel": "Approximation",
+      "output": "concrete-smoothness.png",
+      "outputSha256": "0b342b2244f0f06c897bdb9073e4099a52c13d5dfec9148920af2aa8a8c42ca3",
+      "technique": "Approximation",
+      "techniqueVerification": "Verified official asset page Technique and API creationMethod on 2026-11-16. API creationMethodName/Description are inconsistent generic photogrammetry labels for these assets; do not use them."
+    },
+    {
+      "asset": "Carpet016",
+      "role": "Diffuse",
+      "page": "https://ambientcg.com/view?id=Carpet016",
+      "url": "https://ambientcg.com/get?file=Carpet016_1K-PNG.zip",
+      "archive": "Carpet016_1K-PNG.zip",
+      "archiveBytes": 18012836,
+      "archiveSha256": "aa80ddd641605afcb7e6616b7d4682c189b15ee5cc7522ea7cbeea5963a424c5",
+      "archiveEntry": "Carpet016_1K-PNG_Color.png",
+      "bytes": 1565765,
+      "sha256": "285ce2dc070c93dd538c77a857913cb977669174ffcfca2272bcbe22d4158c03",
+      "physicalDimensionsMillimetres": [
+        1700,
+        1700
+      ],
+      "author": "ambientCG.com",
+      "license": "CC0-1.0",
+      "verification": "Publisher archive byte count, ZIP CRC, PNG decode; source API does not publish a file digest",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "sourceCreationMethod": "PBRPhotogrammetry",
+      "sourceTechniqueLabel": "Surface Photogrammetry",
+      "output": "carpet-colour.png",
+      "outputSha256": "ec48fd97f3688b29274e4ef770e54bce6e925b72907c4155107542236effea4e",
+      "technique": "Surface Photogrammetry",
+      "techniqueVerification": "Verified official asset page Technique and API creationMethod on 2026-11-16. API creationMethodName/Description are inconsistent generic photogrammetry labels for these assets; do not use them."
+    },
+    {
+      "asset": "Carpet016",
+      "role": "nor_gl",
+      "page": "https://ambientcg.com/view?id=Carpet016",
+      "url": "https://ambientcg.com/get?file=Carpet016_1K-PNG.zip",
+      "archive": "Carpet016_1K-PNG.zip",
+      "archiveBytes": 18012836,
+      "archiveSha256": "aa80ddd641605afcb7e6616b7d4682c189b15ee5cc7522ea7cbeea5963a424c5",
+      "archiveEntry": "Carpet016_1K-PNG_NormalGL.png",
+      "bytes": 5790608,
+      "sha256": "ec054d12d1eaeea07c704c3307ef7ee6b0d6608ebf1f042a3b248124dc86c56b",
+      "physicalDimensionsMillimetres": [
+        1700,
+        1700
+      ],
+      "author": "ambientCG.com",
+      "license": "CC0-1.0",
+      "verification": "Publisher archive byte count, ZIP CRC, PNG decode; source API does not publish a file digest",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "sourceCreationMethod": "PBRPhotogrammetry",
+      "sourceTechniqueLabel": "Surface Photogrammetry",
+      "output": "carpet-normal.png",
+      "outputSha256": "fb5089bbbccdcee603c75a9eb0fc6307314d11142c34b531ff879f04f2179824",
+      "technique": "Surface Photogrammetry",
+      "techniqueVerification": "Verified official asset page Technique and API creationMethod on 2026-11-16. API creationMethodName/Description are inconsistent generic photogrammetry labels for these assets; do not use them."
+    },
+    {
+      "asset": "Carpet016",
+      "role": "Rough",
+      "page": "https://ambientcg.com/view?id=Carpet016",
+      "url": "https://ambientcg.com/get?file=Carpet016_1K-PNG.zip",
+      "archive": "Carpet016_1K-PNG.zip",
+      "archiveBytes": 18012836,
+      "archiveSha256": "aa80ddd641605afcb7e6616b7d4682c189b15ee5cc7522ea7cbeea5963a424c5",
+      "archiveEntry": "Carpet016_1K-PNG_Roughness.png",
+      "bytes": 643792,
+      "sha256": "a6d5e9853b1ef840634873cb1f8443e8338993c47853949ddf08cf8c4dd7c887",
+      "physicalDimensionsMillimetres": [
+        1700,
+        1700
+      ],
+      "author": "ambientCG.com",
+      "license": "CC0-1.0",
+      "verification": "Publisher archive byte count, ZIP CRC, PNG decode; source API does not publish a file digest",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "sourceCreationMethod": "PBRPhotogrammetry",
+      "sourceTechniqueLabel": "Surface Photogrammetry",
+      "output": "carpet-smoothness.png",
+      "outputSha256": "afd309eb5c4ffdbb53fad8eaa78c56bd8ae09a53d4e1ede13dac10801548ccd1",
+      "technique": "Surface Photogrammetry",
+      "techniqueVerification": "Verified official asset page Technique and API creationMethod on 2026-11-16. API creationMethodName/Description are inconsistent generic photogrammetry labels for these assets; do not use them."
+    }
+  ]
+}

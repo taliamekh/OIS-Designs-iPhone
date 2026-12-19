@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "captureId": "synthetic-asymmetric-v1",
+  "sessionId": "5ec951b1-728b-4330-b4ad-fdbd49c61221",
+  "generation": 0,
+  "sequence": 9,
+  "timestamp": 12.0,
+  "sourceRevision": "d73c8abfd6024fff2b312c7d063096c33de95c9c",
+  "units": "m",
+  "coordinateSystem": "arkit-gravity-right-handed",
+  "boundaryKind": "clear-interior",
+  "scaleStatus": "unverified",
+  "origin": {
+    "x": 10,
+    "y": 0.4,
+    "z": -3
+  },
+  "roomId": "asymmetric",
+  "roomName": "Replay room",
+  "raw": {
+    "height": 2.7,
+    "corners": [
+      {
+        "id": "c0",
+        "x": 10,
+        "y": 0.4,
+        "z": -3
+      },
+      {
+        "id": "c1",
+        "x": 16,
+        "y": 0.4,
+        "z": -3
+      },
+      {
+        "id": "c2",
+        "x": 15,
+        "y": 0.4,
+        "z": 2
+      },
+      {
+        "id": "c3",
+        "x": 10,
+        "y": 0.4,
+        "z": 2
+      }
+    ],
+    "walls": [
+      {
+        "id": "w0",
+        "startCornerId": "c0",
+        "endCornerId": "c1"
+      },
+      {
+        "id": "w1",
+        "startCornerId": "c1",
+        "endCornerId": "c2"
+      },
+      {
+        "id": "w2",
+        "startCornerId": "c2",
+        "endCornerId": "c3"
+      },
+      {
+        "id": "w3",
+        "startCornerId": "c3",
+        "endCornerId": "c0"
+      }
+    ]
+  },
+  "reviewed": {
+    "accepted": true,
+    "method": "capture-review",
+    "height": 2.7,
+    "corners": [
+      {
+        "id": "c0",
+        "x": 10,
+        "y": 0.4,
+        "z": -3
+      },
+      {
+        "id": "c1",
+        "x": 16,
+        "y": 0.4,
+        "z": -3
+      },
+      {
+        "id": "c2",
+        "x": 15,
+        "y": 0.4,
+        "z": 2
+      },
+      {
+        "id": "c3",
+        "x": 10,
+        "y": 0.4,
+        "z": 2
+      }
+    ],
+    "walls": [
+      {
+        "id": "w0",
+        "startCornerId": "c0",
+        "endCornerId": "c1"
+      },
+      {
+        "id": "w1",
+        "startCornerId": "c1",
+        "endCornerId": "c2"
+      },
+      {
+        "id": "w2",
+        "startCornerId": "c2",
+        "endCornerId": "c3"
+      },
+      {
+        "id": "w3",
+        "startCornerId": "c3",
+        "endCornerId": "c0"
+      }
+    ]
+  }
+}

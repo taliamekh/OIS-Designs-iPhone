@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "captureId": "reversed-winding",
+  "sessionId": "synthetic-scan-session",
+  "generation": 2,
+  "sequence": 7,
+  "timestamp": 12.5,
+  "sourceRevision": "d73c8abfd6024fff2b312c7d063096c33de95c9c",
+  "units": "m",
+  "coordinateSystem": "arkit-gravity-right-handed",
+  "boundaryKind": "clear-interior",
+  "scaleStatus": "unverified",
+  "origin": {
+    "x": 10,
+    "y": 1.2,
+    "z": -3
+  },
+  "roomId": "synthetic-room",
+  "roomName": "Scanned room",
+  "raw": {
+    "height": 2.6,
+    "corners": [
+      {
+        "id": "c3",
+        "x": 10,
+        "y": 1.2,
+        "z": -1
+      },
+      {
+        "id": "c2",
+        "x": 14,
+        "y": 1.2,
+        "z": 0
+      },
+      {
+        "id": "c1",
+        "x": 15,
+        "y": 1.2,
+        "z": -3
+      },
+      {
+        "id": "c0",
+        "x": 10,
+        "y": 1.2,
+        "z": -3
+      }
+    ],
+    "walls": [
+      {
+        "id": "w0",
+        "startCornerId": "c1",
+        "endCornerId": "c0"
+      },
+      {
+        "id": "w1",
+        "startCornerId": "c2",
+        "endCornerId": "c1"
+      },
+      {
+        "id": "w2",
+        "startCornerId": "c3",
+        "endCornerId": "c2"
+      },
+      {
+        "id": "w3",
+        "startCornerId": "c0",
+        "endCornerId": "c3"
+      }
+    ]
+  },
+  "reviewed": {
+    "accepted": true,
+    "method": "manual",
+    "height": 2.6,
+    "corners": [
+      {
+        "id": "c3",
+        "x": 10,
+        "y": 1.2,
+        "z": -1
+      },
+      {
+        "id": "c2",
+        "x": 14,
+        "y": 1.2,
+        "z": 0
+      },
+      {
+        "id": "c1",
+        "x": 15,
+        "y": 1.2,
+        "z": -3
+      },
+      {
+        "id": "c0",
+        "x": 10,
+        "y": 1.2,
+        "z": -3
+      }
+    ],
+    "walls": [
+      {
+        "id": "w0",
+        "startCornerId": "c1",
+        "endCornerId": "c0"
+      },
+      {
+        "id": "w1",
+        "startCornerId": "c2",
+        "endCornerId": "c1"
+      },
+      {
+        "id": "w2",
+        "startCornerId": "c3",
+        "endCornerId": "c2"
+      },
+      {
+        "id": "w3",
+        "startCornerId": "c0",
+        "endCornerId": "c3"
+      }
+    ]
+  },
+  "floorFinish": "Walnut",
+  "openings": [
+    {
+      "id": "door-a",
+      "wallId": "w0",
+      "kind": "Doorway",
+      "offset": 3.6999999999999997,
+      "width": 0.9,
+      "height": 2.1,
+      "sill": 0,
+      "atStart": false,
+      "intoRoom": true
+    },
+    {
+      "id": "window-a",
+      "wallId": "w2",
+      "kind": "Window",
+      "offset": 2.4231056256176604,
+      "width": 1,
+      "height": 0.8,
+      "sill": 1,
+      "atStart": true,
+      "intoRoom": true
+    }
+  ],
+  "wallFinishes": [
+    {
+      "wallId": "w2",
+      "coating": {
+        "material": "Plaster",
+        "colour": "AABBCC",
+        "sheen": "Matte"
+      }
+    }
+  ],
+  "removedSpans": [
+    {
+      "wallId": "w1",
+      "start": 0.6,
+      "end": 0.8
+    }
+  ],
+  "furniture": [
+    {
+      "id": "stool-a",
+      "category": "stool",
+      "accepted": true,
+      "catalogueRevision": "ois.stool@1",
+      "center": {
+        "x": 11.1,
+        "y": 1.2,
+        "z": -2.2
+      },
+      "headingRadians": 0.5235987755982988,
+      "width": 0.4,
+      "depth": 0.38,
+      "height": 0.44,
+      "locked": true,
+      "slotColours": {
+        "finish": "A1B2C3"
+      }
+    }
+  ]
+}

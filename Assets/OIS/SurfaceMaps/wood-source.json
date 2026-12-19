@@ -1,0 +1,235 @@
+{
+  "licence": "CC0-1.0",
+  "maps": [
+    {
+      "asset": "white_oak_veneer",
+      "role": "Diffuse",
+      "page": "https://polyhaven.com/a/white_oak_veneer",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/white_oak_veneer/white_oak_veneer_diff_1k.png",
+      "bytes": 5315771,
+      "md5": "b2c996fac7848e3e5b3cc946035db834",
+      "sha256": "1119b9b1d162329aca226d5e94dcafa0218b2617ee6c0bc22744c0d998ad2788",
+      "physicalDimensionsMillimetres": [
+        500,
+        500
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "white-oak-colour.png",
+      "outputSha256": "9f3ca1c6da3fb5c042c08c3432d5db60ce41f0e31a85022f3e2afcb9ebee3f39"
+    },
+    {
+      "asset": "white_oak_veneer",
+      "role": "nor_gl",
+      "page": "https://polyhaven.com/a/white_oak_veneer",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/white_oak_veneer/white_oak_veneer_nor_gl_1k.png",
+      "bytes": 5219279,
+      "md5": "feb1b9eaac31aef143b299b06cbcc10b",
+      "sha256": "aba4a04e10eab36cf0d17b19d5c95323e74dfc62d187f916aa2026fd4dc1cc2c",
+      "physicalDimensionsMillimetres": [
+        500,
+        500
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "white-oak-normal.png",
+      "outputSha256": "6f4a57782e511a6a7449c810687f58f054d71699c41202bf3a62522960af7170"
+    },
+    {
+      "asset": "white_oak_veneer",
+      "role": "Rough",
+      "page": "https://polyhaven.com/a/white_oak_veneer",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/white_oak_veneer/white_oak_veneer_rough_1k.png",
+      "bytes": 1783855,
+      "md5": "3db8700b01604e52c4e53a72110c77f9",
+      "sha256": "4b1d9d6daee0490b0afa449389510914ecc845eb3cc6bc0b2f6c92e204e9fd66",
+      "physicalDimensionsMillimetres": [
+        500,
+        500
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "white-oak-smoothness.png",
+      "outputSha256": "a2a1dd12a3416ad983edcdb4874045f065ecf4e0f1b6be8467dffe3c76595fcc"
+    },
+    {
+      "asset": "white_maple_veneer",
+      "role": "Diffuse",
+      "page": "https://polyhaven.com/a/white_maple_veneer",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/white_maple_veneer/white_maple_veneer_diff_1k.png",
+      "bytes": 4995336,
+      "md5": "36b01d453fcfd09903468d420b717dcd",
+      "sha256": "1ac9e39e67e12d97c73ac8a87b7d964a3b010f9c5229287255eba62682978723",
+      "physicalDimensionsMillimetres": [
+        1000,
+        1000
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "maple-colour.png",
+      "outputSha256": "6a7608efd49282bd5714acfde5a7e632ff5b660d0ed75b5d8da032352f18f491"
+    },
+    {
+      "asset": "white_maple_veneer",
+      "role": "nor_gl",
+      "page": "https://polyhaven.com/a/white_maple_veneer",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/white_maple_veneer/white_maple_veneer_nor_gl_1k.png",
+      "bytes": 4309857,
+      "md5": "f87d9a09c774965b3ca6e87062cc8d9d",
+      "sha256": "18d3b27c04e358ffffc0db231fe5c4f3250832ea1bdcece7f60f1892396043d7",
+      "physicalDimensionsMillimetres": [
+        1000,
+        1000
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "maple-normal.png",
+      "outputSha256": "c96093697ca11234356de963a71ebf9f39a07ef29a35f4a0fddf1f565b2d6024"
+    },
+    {
+      "asset": "white_maple_veneer",
+      "role": "Rough",
+      "page": "https://polyhaven.com/a/white_maple_veneer",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/white_maple_veneer/white_maple_veneer_rough_1k.png",
+      "bytes": 1889226,
+      "md5": "959f6fa34beadaa3832c8787ab1d23bd",
+      "sha256": "e4276f886708cdeb71565db99150180fa291dc4810752399d9e23df9f43a717e",
+      "physicalDimensionsMillimetres": [
+        1000,
+        1000
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "maple-smoothness.png",
+      "outputSha256": "8a179b9ad070108f820f4902b47c7c0dba135d923911d3d6b09f6045a8d18e4a"
+    },
+    {
+      "asset": "bamboo_veneer",
+      "role": "Diffuse",
+      "page": "https://polyhaven.com/a/bamboo_veneer",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/bamboo_veneer/bamboo_veneer_diff_1k.png",
+      "bytes": 5033288,
+      "md5": "ec92030b5d171bb4ef18b1f47d6d8835",
+      "sha256": "1bae8013c45515e754acb767cff0c5eaa702a2db428cac9dba96a61fce493dca",
+      "physicalDimensionsMillimetres": [
+        1000,
+        1000
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "bamboo-colour.png",
+      "outputSha256": "3f746b7401ce100b3807c5f71c3b4e8b3f28848b18257e233518f267e9986d2c"
+    },
+    {
+      "asset": "bamboo_veneer",
+      "role": "nor_gl",
+      "page": "https://polyhaven.com/a/bamboo_veneer",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/bamboo_veneer/bamboo_veneer_nor_gl_1k.png",
+      "bytes": 4240773,
+      "md5": "2d9bfabc078b66a61556ea18a5cebc55",
+      "sha256": "f5b47bcc20d2ba5cd29ac87d8e61162bfa977a72624d0d26f90f952314b55010",
+      "physicalDimensionsMillimetres": [
+        1000,
+        1000
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "bamboo-normal.png",
+      "outputSha256": "45351eea80494259c92a0df01566fd15c902d421324eb92a611e8b9b4152ab7d"
+    },
+    {
+      "asset": "bamboo_veneer",
+      "role": "Rough",
+      "page": "https://polyhaven.com/a/bamboo_veneer",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/bamboo_veneer/bamboo_veneer_rough_1k.png",
+      "bytes": 1828024,
+      "md5": "7b29b193681fe76414db3527c457a785",
+      "sha256": "1af9f32a76bec5884c32630fd41706a6c9b42415002c924515a8df40bfb7c59d",
+      "physicalDimensionsMillimetres": [
+        1000,
+        1000
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "bamboo-smoothness.png",
+      "outputSha256": "852f07cdaf57fc3cfa476939126858996e15d962afc9dbc9d32789e746db3fe6"
+    },
+    {
+      "asset": "walnut_veneer_02",
+      "role": "Diffuse",
+      "page": "https://polyhaven.com/a/walnut_veneer_02",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/walnut_veneer_02/walnut_veneer_02_diff_1k.png",
+      "bytes": 5195978,
+      "md5": "09a519b3b5197e565657075dcdfb3052",
+      "sha256": "336aaf9efad45a4791ffaa92a1cc2a7e7f61caf9116c398d5cd17dabaf99764e",
+      "physicalDimensionsMillimetres": [
+        1000,
+        1000
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "walnut-colour.png",
+      "outputSha256": "bcd4c3058f385e2f3625c168fea510bfed54cecfb228fd77255c6caaced365fd"
+    },
+    {
+      "asset": "walnut_veneer_02",
+      "role": "nor_gl",
+      "page": "https://polyhaven.com/a/walnut_veneer_02",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/walnut_veneer_02/walnut_veneer_02_nor_gl_1k.png",
+      "bytes": 4703928,
+      "md5": "e8aa37f008d89e7c4699cbb16b774054",
+      "sha256": "c14fde8c287ea3b14766d6cd5a5c032451f11fc1be2b5f1c0c7645a3fc668d7b",
+      "physicalDimensionsMillimetres": [
+        1000,
+        1000
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "walnut-normal.png",
+      "outputSha256": "2fe5312ed00f4728fbc8e0f43e1dd63a8b2686f8c9a354e87e4385c77221c383"
+    },
+    {
+      "asset": "walnut_veneer_02",
+      "role": "Rough",
+      "page": "https://polyhaven.com/a/walnut_veneer_02",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/walnut_veneer_02/walnut_veneer_02_rough_1k.png",
+      "bytes": 1888973,
+      "md5": "f92528667f89ee20c8965f17a3b6aa02",
+      "sha256": "072fcf14864c1ac7184c4b997cb107e64d2b624b6c0b909b7e25d0b5d245da7f",
+      "physicalDimensionsMillimetres": [
+        1000,
+        1000
+      ],
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "output": "walnut-smoothness.png",
+      "outputSha256": "ef4313a192ef0c57fbc898ee0cee7d78e0521d8abda0f2d41087baac488042f7"
+    }
+  ],
+  "conversion": "16-bit source PNG decoded to 8-bit RGB; roughness inverted into URP smoothness alpha, metallic RGB zero. No image synthesis or recolouring. Herringbone uses the same white oak maps, aligned to each board.",
+  "licenceUrl": "https://polyhaven.com/license"
+}

@@ -1,0 +1,67 @@
+﻿{
+    "repository":  "ois-designs/ois.mobile.app",
+    "revision":  "d73c8abfd6024fff2b312c7d063096c33de95c9c",
+    "copied":  [
+                   {
+                       "source":  "Room Scanner OIS Designs/Models/RoomPoint.swift",
+                       "sha256":  "2e5d6792432bb88cbc1b490051200a4b613eabd3f57703822812fb849ea5ca19",
+                       "destination":  "Sources/OISRoomScanner/Models/RoomPoint.swift"
+                   },
+                   {
+                       "source":  "Room Scanner OIS Designs/Models/WallSegment.swift",
+                       "sha256":  "4560b34f17798c1df3e1f96503137bb5c45257e3027731534e2b9376402f4598",
+                       "destination":  "Sources/OISRoomScanner/Models/WallSegment.swift"
+                   },
+                   {
+                       "source":  "Room Scanner OIS Designs/Models/FurnitureModel.swift",
+                       "sha256":  "bd3faea4e6e8d9dbacac17a4a59fb91fc72f00ca5b0e3c2424ada7868d87d423",
+                       "destination":  "Sources/OISRoomScanner/Models/FurnitureModel.swift"
+                   },
+                   {
+                       "source":  "Room Scanner OIS Designs/Models/DetectedFurniture.swift",
+                       "sha256":  "8afbcf42e0df1115aeec226fa5cabcce7f83b0b3972a4bcce2eb6fb3ad8f7dd6",
+                       "destination":  "Sources/OISRoomScanner/Models/DetectedFurniture.swift"
+                   },
+                   {
+                       "source":  "Room Scanner OIS Designs/Geometry/FloorPlanProjector.swift",
+                       "sha256":  "2c6a011e7bca051cc1e6885ab9c0006971f0ffa2926f0b715c434d9fcbdd07f4",
+                       "destination":  "Sources/OISRoomScanner/Geometry/FloorPlanProjector.swift"
+                   },
+                   {
+                       "source":  "Room Scanner OIS Designs/Geometry/MeasurementOverride.swift",
+                       "sha256":  "2eaf4d6e4a91fb5655d0c93df465be1cd6e234df14f07c5a7843c66b021ec599",
+                       "destination":  "Sources/OISRoomScanner/Geometry/MeasurementOverride.swift"
+                   },
+                   {
+                       "source":  "Room Scanner OIS Designs/Geometry/PolygonCleaner.swift",
+                       "sha256":  "8aa4c96bd9ef041a313f55785b163e98dca9864e233d2376da76878829aa1d28",
+                       "destination":  "Sources/OISRoomScanner/Geometry/PolygonCleaner.swift"
+                   },
+                   {
+                       "source":  "Room Scanner OIS Designs/Capture/FurnitureDetectionService.swift",
+                       "sha256":  "bf359fcbc2eebce5c32042ad4337651c2eb1339b51c9a8f0084e091166fad9bd",
+                       "destination":  "Sources/OISRoomScanner/Capture/FurnitureDetectionService.swift"
+                   },
+                   {
+                       "source":  "Room Scanner OIS Designs/Capture/RoomCaptureCoordinator.swift",
+                       "sha256":  "b130bfbf77741e40484340cd65f072b388b5dbc153e0dedd717eea10b250343f",
+                       "destination":  "Sources/OISRoomScanner/Capture/RoomCaptureCoordinator.swift"
+                   },
+                   {
+                       "source":  "Room Scanner OIS Designs/Capture/ARHitTestHelper.swift",
+                       "sha256":  "764a1c06d5a2a800d7dfca0b79a25fea9431756f233ab13ae333022645e04cf8",
+                       "destination":  "Sources/OISRoomScanner/Capture/ARHitTestHelper.swift"
+                   },
+                   {
+                       "source":  "Room Scanner OIS Designs/Rendering/RoomMeshBuilder.swift",
+                       "sha256":  "e7ba055d9b499e0af30c634323a27b15abd0dc8a026654cbe37d689e9fd34fb7",
+                       "destination":  "Sources/OISRoomScanner/Rendering/RoomMeshBuilder.swift"
+                   },
+                   {
+                       "source":  "Room Scanner OIS Designs/Rendering/ScenePalette.swift",
+                       "sha256":  "0885faf7db98efe5572b06549a3885f83b69deb03fa82fa213ee28e6db71837e",
+                       "destination":  "Sources/OISRoomScanner/Rendering/ScenePalette.swift"
+                   }
+               ],
+    "policy":  "Local only. Original snapshot unchanged. No model payload copied."
+}

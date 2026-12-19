@@ -1,0 +1,85 @@
+{
+  "friendlyName": "Apple iPhone 15 Pro (OIS)",
+  "version": 1,
+  "screens": [
+    {
+      "width": 1179,
+      "height": 2556,
+      "dpi": 460,
+      "orientations": [
+        {
+          "orientation": 1,
+          "safeArea": {
+            "serializedVersion": "2",
+            "x": 0,
+            "y": 102,
+            "width": 1179,
+            "height": 2277
+          },
+          "cutouts": [
+            {
+              "serializedVersion": "2",
+              "x": 400,
+              "y": 2411,
+              "width": 378,
+              "height": 111
+            }
+          ]
+        },
+        {
+          "orientation": 3,
+          "safeArea": {
+            "serializedVersion": "2",
+            "x": 177,
+            "y": 63,
+            "width": 2202,
+            "height": 1116
+          },
+          "cutouts": [
+            {
+              "serializedVersion": "2",
+              "x": 34,
+              "y": 400,
+              "width": 111,
+              "height": 378
+            }
+          ]
+        },
+        {
+          "orientation": 4,
+          "safeArea": {
+            "serializedVersion": "2",
+            "x": 177,
+            "y": 63,
+            "width": 2202,
+            "height": 1116
+          },
+          "cutouts": [
+            {
+              "serializedVersion": "2",
+              "x": 2411,
+              "y": 401,
+              "width": 111,
+              "height": 378
+            }
+          ]
+        }
+      ],
+      "presentation": {
+        "overlayPath": "iPhone15Pro-mask.png",
+        "cornerRadius": 180,
+        "borderSize": {
+          "x": 50,
+          "y": 49,
+          "z": 50,
+          "w": 49
+        }
+      }
+    }
+  ],
+  "systemInfo": {
+    "operatingSystem": "iOS",
+    "deviceType": 1,
+    "deviceModel": "iPhone16,1"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Ois.RoomPreview",
+  "rootNamespace": "Ois.RoomPreview",
+  "references": ["Ois.Rooms", "Ois.Recognition", "Ois.RecognitionFloor", "Unity.InputSystem", "Unity.TextMeshPro", "UnityEngine.UI", "glTFast", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime", "Unity.InferenceEngine"]
+}

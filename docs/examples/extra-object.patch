@@ -1,0 +1,126 @@
+--- a/Assets/OIS/Editor/CatalogueBuild.cs
++++ b/Assets/OIS/Editor/CatalogueBuild.cs
+@@ -38,15 +38,25 @@
+                 throw new BuildFailedException("The additive decor resource metadata differs from its source manifest.");
+             var additions = JsonConvert.DeserializeObject<CatalogueIndex>(manifest);
+             var archived = JObject.Parse(manifest)["archivedEntries"]?.ToObject<CatalogueEntry[]>();
+-            if (additions.Version != "2.1.0" || additions.Entries.Length != 6 || archived?.Length != 7 ||
++            if (additions.Version != "2.2.0" || additions.Entries.Length != 7 || archived?.Length != 7 ||
+                 additions.Entries.Any(entry => !entry.Id.StartsWith("ois.decor.", StringComparison.Ordinal)))
+-                throw new BuildFailedException("The six additive original decor entries are required.");
++                throw new BuildFailedException("Expected the original six objects and one approved addition.");
+             var frozenV2 = JsonConvert.DeserializeObject<CatalogueIndex>(File.ReadAllText(Path.Combine(decorFolder, "manifest-2.0.0.json")));
+             var frozenV1 = JsonConvert.DeserializeObject<CatalogueIndex>(File.ReadAllText(Path.Combine(decorFolder, "manifest-1.0.0.json")));
++            var approved = JObject.Parse(File.ReadAllText("Tools/Decor/approved-object.json"));
++            string newId = (string)approved["id"];
++            var active = (JArray)JObject.Parse(manifest)["entries"];
++            var stock = additions.Entries.Where(entry => entry.Id != newId).ToArray();
++            if (stock.Length != 6 || archived.Any(entry => entry.Id == newId) ||
++                !stock.Select(entry => entry.Id).OrderBy(id => id).SequenceEqual(frozenV1.Entries.Select(entry => entry.Id).OrderBy(id => id)) ||
++                !JToken.DeepEquals(approved, active.Single(entry => (string)entry["id"] == newId)) ||
++                (string)approved["file"] != newId + "@" + (string)approved["version"] ||
++                additions.Entries.Concat(archived).Select(entry => entry.File).Distinct(StringComparer.OrdinalIgnoreCase).Count() != 14)
++                throw new BuildFailedException("The extra object must match its reviewed entry and have a new ID and filenames.");
+             var oldShelf = archived.SingleOrDefault(entry => entry.Id == "ois.decor.floating-shelf" && entry.Version == "2.0.0");
+             if (JsonConvert.SerializeObject(archived.Where(entry => entry.Version == "1.0.0")) != JsonConvert.SerializeObject(frozenV1.Entries) || oldShelf == null ||
+                 JsonConvert.SerializeObject(oldShelf) != JsonConvert.SerializeObject(frozenV2.Entries.Single(entry => entry.Id == oldShelf.Id)) ||
+-                additions.Entries.Where(entry => entry.Id != oldShelf.Id).Any(entry =>
++                stock.Where(entry => entry.Id != oldShelf.Id).Any(entry =>
+                     JsonConvert.SerializeObject(entry) != JsonConvert.SerializeObject(frozenV2.Entries.Single(old => old.Id == entry.Id))))
+                 throw new BuildFailedException("The immutable decor v2 revisions differ from their frozen manifest.");
+             foreach (var entry in additions.Entries.Concat(archived))
+@@ -54,7 +64,7 @@
+                 VerifyDecor(entry.File + ".model", entry.ModelBytes, entry.Sha256);
+                 VerifyDecor(entry.File + ".preview", entry.ThumbnailBytes, entry.ThumbnailSha256);
+             }
+-            foreach (var entry in additions.Entries)
++            foreach (var entry in stock)
+             {
+                 var previous = archived.SingleOrDefault(old => old.Id == entry.Id && old.Version == "1.0.0");
+                 string expectedVersion = entry.Id == "ois.decor.floating-shelf" ? "2.1.0" : "2.0.0";
+@@ -67,7 +77,7 @@
+                     JsonConvert.SerializeObject(entry.Solids) != JsonConvert.SerializeObject(previous.Solids))
+                     throw new BuildFailedException("Decor placement compatibility differs for " + entry.Id);
+             }
+-            Debug.Log("Verified six current PBR decor models, derived previews and seven immutable saved revisions.");
++            Debug.Log("Verified seven current objects and seven saved revisions.");
+
+             void VerifyDecor(string name, int size, string digest)
+             {
+--- a/Assets/OIS/Tests/EditMode/PreparedDecorDomainTests.cs
++++ b/Assets/OIS/Tests/EditMode/PreparedDecorDomainTests.cs
+@@ -19,9 +19,9 @@
+         }
+         [TearDown] public void TearDown() => FurnitureAsset.InstallCatalogue(previous);
+
+-        [Test] public void SixPreparedEntriesHaveValidFloorOrWallPoses()
++        [Test] public void SevenPreparedEntriesHaveValidFloorOrWallPoses()
+         {
+-            Assert.That(decor.Length, Is.EqualTo(6));
++            Assert.That(decor.Length, Is.EqualTo(7));
+             var room = PlanRoom.FromMeasured(new RoomState(6, 6, 3));
+             foreach (var entry in decor)
+             {
+--- a/Assets/OIS/Tests/PlayMode/DecorWorkflowTests.cs
++++ b/Assets/OIS/Tests/PlayMode/DecorWorkflowTests.cs
+@@ -36,7 +36,7 @@
+         {
+             yield return SceneManager.LoadSceneAsync("MeasuredRoom");
+             var entries = FurnitureAsset.Browse.Where(asset => asset.CatalogueId.StartsWith("ois.decor.", StringComparison.Ordinal)).ToArray();
+-            Assert.That(entries.Length, Is.EqualTo(6));
++            Assert.That(entries.Length, Is.EqualTo(7));
+             Assert.That(FurnitureAsset.Browse.Count(asset => asset.Entry != null && !asset.CatalogueId.StartsWith("ois.decor.", StringComparison.Ordinal)), Is.EqualTo(439));
+             var preview = Object.FindAnyObjectByType<RoomPreview>();
+             var canvas = preview.Overlay.GetComponent<Canvas>();
+--- a/Tools/Decor/verify-prepared-decor.py
++++ b/Tools/Decor/verify-prepared-decor.py
+@@ -1,4 +1,4 @@
+-"""Verify only the six additive prepared assets and their exact source binding."""
++"""Verify the original six objects and one approved addition."""
+ import hashlib
+ import importlib.util
+ import io
+@@ -33,7 +33,23 @@
+ def main():
+     manifest_data=(OUT/'manifest.json').read_bytes();manifest=json.loads(manifest_data)
+     assert hashlib.sha256((ROOT/manifest['source']).read_text().encode()).hexdigest()==manifest['sourceSha256']
+-    assert len(manifest['entries'])==6 and manifest['version']=='2.1.0'
++    assert len(manifest['entries'])==7 and manifest['version']=='2.2.0'
++    extra=json.loads((ROOT/'Tools/Decor/approved-object.json').read_bytes())
++    assert extra['id'].startswith('ois.decor.') and extra['file']==extra['id']+'@'+extra['version']
++    assert Path(extra['file']).name==extra['file'] and extra['countEligible'] is False
++    assert [e for e in manifest['entries'] if e['id']==extra['id']]==[extra]
++    stock=[e for e in manifest['entries'] if e['id']!=extra['id']]
++    assert all(e['id']!=extra['id'] for e in manifest['archivedEntries'])
++    assert len({e['file'].lower() for e in manifest['entries']+manifest['archivedEntries']})==14
++    for suffix,size,key in (('.model','modelBytes','sha256'),('.preview','thumbnailBytes','thumbnailSha256')):
++        raw=(OUT/(extra['file']+suffix)).read_bytes()
++        assert len(raw)==extra[size] and hashlib.sha256(raw).hexdigest()==extra[key]
++        if suffix=='.model':
++            assert struct.unpack_from('<4sII',raw)==(b'glTF',2,len(raw))
++        else:
++            with Image.open(io.BytesIO(raw)) as card:
++                assert card.format=='PNG' and card.size==(512,512)
++                card.verify()
+     assert manifest_data==(ROOT/'Assets/Resources/OisDecorCatalogue.json').read_bytes()
+     frozen=json.loads((OUT/'manifest-1.0.0.json').read_bytes())
+     frozen_v2=json.loads((OUT/'manifest-2.0.0.json').read_bytes())
+@@ -52,7 +68,8 @@
+     spec=importlib.util.spec_from_file_location('decor_frozen_v2',ROOT/manifest['frozenV2Source'])
+     previous_generator=importlib.util.module_from_spec(spec);spec.loader.exec_module(previous_generator)
+     evidence=[]
+-    for entry in manifest['entries']:
++    assert sorted(e['id'] for e in stock)==sorted(old_by_id)
++    for entry in stock:
+         data=(OUT/(entry['file']+'.model')).read_bytes();preview=(OUT/(entry['file']+'.preview')).read_bytes()
+         previous=old_by_id[entry['id']]
+         changed={'version','file','triangles','modelBytes','thumbnailBytes','sha256','thumbnailSha256','materials','slots'}
+@@ -127,7 +144,7 @@
+     result=dict(pass_=True,manifestSha256=hashlib.sha256(manifest_data).hexdigest(),entries=evidence,
+         archivedRevisionsVerified=7,placementMetadataExact=True,sourceOnly=True,unityImported=False,nativeOrDeviceAccepted=False)
+     (ROOT/'docs/editor-redesign/decor/verification-v2.1.json').write_text(json.dumps(result,indent=2)+'\n')
+-    print('PASS: six PBR GLBs, seven archived revisions, exact placement metadata, outward shelf winding, signed normals/tangents, UVs, embedded maps and reproducible previews')
++    print('PASS: new object and card match the approved entry, six PBR GLBs, seven archived revisions, exact placement metadata, outward shelf winding, signed normals/tangents, UVs, embedded maps and reproducible previews')
+
+
+ if __name__=='__main__':main()
